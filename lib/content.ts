@@ -1,5 +1,5 @@
 import site from '@/content/site.json';
-import productsRaw from '@/content/products.json';
+import { cache } from 'react';
 import categoriesRaw from '@/content/categories.json';
 import seoRaw from '@/content/seo.json';
 
@@ -20,10 +20,9 @@ export type Product = {
   brand: string; brandSlug: string; type: string; typeSlug: string; cond: string; condSlug: string; model: string;
   title: L; dia: string; channel: string; specs: Spec[]; imgs: Img[];
   acc: { de: { name: string; desc: string; img: Img | null }[]; en: { name: string; desc: string; img: Img | null }[] };
-  desc: { de: [string, string][]; en: [string, string][] };
-  path: L; price: number | null; hidden: boolean; sortkey: unknown;
+  desc: { de: unknown; en: unknown }; // Lexical rich text
+  path: L; price: number | null; hidden: boolean;
 };
-export const PRODUCTS = productsRaw as unknown as Product[];
 export const CATEGORIES = categoriesRaw as Record<string, Record<Lang, { h1: string; lead: string }>>;
 export const SEO = seoRaw as Record<string, { title: string | null; description: string | null }>;
 
@@ -47,5 +46,10 @@ export function fmtEur(v: number, lang: Lang): string {
   return v.toLocaleString('en-US').replace(/,/g, '\u202f') + '\u00a0€';
 }
 
-export const company = S.company;
+/** Contact data and opening hours: defaults from content/site.json, overridden per request by the CMS settings. */
+type Company = typeof S.company;
+const store = cache(() => ({ company: S.company as Company, hours: S.hours as [L, string][], showPrices: true, announcement: { de: '', en: '' } as L }));
+export const co = (): Company => store().company;
+export const hoursList = () => store().hours;
+export const siteStore = store;
 export const img = (key: string): Img | undefined => S.images[key] || undefined;

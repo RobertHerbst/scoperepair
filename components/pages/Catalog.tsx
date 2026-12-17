@@ -1,4 +1,4 @@
-import { CATEGORIES, S, t, tr, type Lang, type Product } from '@/lib/content';
+import { CATEGORIES, S, t, tr, type Lang, type Product  } from '@/lib/content';
 import { url } from '@/lib/routes';
 import { Crumbs, ContactBlock, FaqSection, Pcard } from '../Parts';
 import { Icon, Svg, css } from '../ui';

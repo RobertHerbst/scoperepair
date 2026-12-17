@@ -6,16 +6,16 @@ import { Cookie, Footer, Header, i18nScript } from '@/components/Shell';
 import { Preloader } from '@/components/Preloader';
 import { ProtoScript } from '@/components/ProtoScript';
 import { t } from '@/lib/content';
+import { getCatalog, initSettings } from '@/lib/cms';
 import { altPath, langOf, resolve } from '@/lib/routes';
-import { getSettings } from '@/lib/settings';
 
 export default async function SiteLayout({ children, params }: { children: ReactNode; params: Promise<{ slug?: string[] }> }) {
   const { slug } = await params;
-  const route = resolve(slug);
+  const [catalog, settings] = await Promise.all([getCatalog(), initSettings()]);
+  const route = resolve(slug, catalog);
   const lang = route ? route.lang : langOf(slug);
   const page = route ? route.id : 'notfound';
   const alt = route ? { de: altPath(route, 'de'), en: altPath(route, 'en') } : { de: '/', en: '/en/' };
-  const settings = await getSettings();
   return (
     <html lang={lang}>
       <head>

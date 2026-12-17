@@ -1,4 +1,4 @@
-import { S, LANGS, LANG_NAMES, company, t, tr, type Lang } from '@/lib/content';
+import { S, LANGS, LANG_NAMES, co, t, tr, type Lang  } from '@/lib/content';
 import { CATEGORY_PATHS, url } from '@/lib/routes';
 import { Flag, Icon } from './ui';
 
@@ -30,7 +30,7 @@ export function Header({ lang, page, alt, announcement }: { lang: Lang; page: st
           <a className="hdr-logo" href={url('index', lang)} aria-label={`scopeREPAIR – ${t('home', lang)}`}><img src="/img/scopeREPAIR-Logo2025-300small.webp" alt="scopeREPAIR GmbH" width={158} height={60} /></a>
           <div className="hdr-main">
             <div className="hdr-top">
-              <a className="hdr-phone" href={company.phone_href}><Icon name="phone" /> {company.phone}</a>
+              <a className="hdr-phone" href={co().phone_href}><Icon name="phone" /> {co().phone}</a>
               <a className="btn btn-primary btn-xs" href={url('reparatur-auftrag', lang)}>{t('cta_repair', lang)}</a>
               <div className="lang" data-dd="">
                 <button type="button" className="lang-btn" aria-haspopup="true" aria-expanded="false" aria-label={`${t('language', lang)}: ${LANG_NAMES[lang]}`} data-dd-btn=""><Flag l={lang} /><span>{lang.toUpperCase()}</span><Icon name="chev" cls="chev" /></button>
@@ -62,7 +62,7 @@ export function Header({ lang, page, alt, announcement }: { lang: Lang; page: st
             </nav>
           </div>
           <div className="hdr-m">
-            <a className="icon-btn" href={company.phone_href} aria-label={`${t('cta_call', lang)}: ${company.phone}`}><Icon name="phone" /></a>
+            <a className="icon-btn" href={co().phone_href} aria-label={`${t('cta_call', lang)}: ${co().phone}`}><Icon name="phone" /></a>
             <button type="button" className="burger" aria-expanded="false" aria-controls="mnav" aria-label={t('menu', lang)} data-burger=""><Icon name="menu" /></button>
           </div>
         </div>
@@ -86,7 +86,7 @@ export function Header({ lang, page, alt, announcement }: { lang: Lang; page: st
         })}
         <div className="mnav-cta">
           <a className="btn btn-primary btn-block" href={url('reparatur-auftrag', lang)}>{t('cta_repair', lang)}</a>
-          <a className="btn btn-secondary btn-block" href={company.phone_href}><Icon name="phone" /> {company.phone}</a>
+          <a className="btn btn-secondary btn-block" href={co().phone_href}><Icon name="phone" /> {co().phone}</a>
         </div>
         <div className="mnav-langs">{LANGS.map((l) => <a key={l} href={alt[l]} lang={l} {...(l === lang ? { 'aria-current': 'true' as const } : {})}><Flag l={l} />{l.toUpperCase()}</a>)}</div>
       </div>
@@ -108,9 +108,9 @@ export function Footer({ lang }: { lang: Lang }) {
           <div key={i}><h4>{tr(title, lang)}</h4><ul>{links.map(([id, l]) => <li key={id}><a href={url(id, lang)}>{tr(l, lang)}</a></li>)}</ul></div>
         ))}
         <div><h4>{tr((S.nav as NavItem[])[S.nav.length - 1].label, lang)}</h4><ul>
-          <li><a href={company.phone_href}>{company.phone}</a></li>
-          <li><a href={'mailto:' + company.email}>{company.email}</a></li>
-          <li>{company.street}<br />{company.zip} {company.city}</li>
+          <li><a href={co().phone_href}>{co().phone}</a></li>
+          <li><a href={'mailto:' + co().email}>{co().email}</a></li>
+          <li>{co().street}<br />{co().zip} {co().city}</li>
         </ul></div>
       </div>
       <div className="ftr-legal"><div className="wrap">

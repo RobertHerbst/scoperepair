@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { S, company, t, tr, type Lang, type Product } from '@/lib/content';
+import { S, co, t, tr, type Lang, type Product  } from '@/lib/content';
 import { url } from '@/lib/routes';
 import { ContactBlock, FaqSection, HelpBand, Hours, Pcard, Phero } from '../Parts';
 import { Icon, Svg, css } from '../ui';
@@ -58,7 +58,7 @@ export function Reparatur({ lang }: { lang: Lang }) {
             </div>
             <div className="card card-row">
               <h3>{tr(p.call_t, lang)}</h3>
-              <a className="hdr-phone" style={css('font-size:20px')} href={company.phone_href}><Icon name="phone" /> {company.phone}</a>
+              <a className="hdr-phone" style={css('font-size:20px')} href={co().phone_href}><Icon name="phone" /> {co().phone}</a>
               <p className="hint"><Hours lang={lang} sep={<br />} /></p>
             </div>
           </aside>
@@ -99,7 +99,7 @@ export function Leihgeraete({ lang }: { lang: Lang }) {
       <section className="sec-s">
         <div className="wrap">
           <CtaBand h={tr(p.cta_h, lang)} s={tr(p.cta_s, lang)}>
-            <a className="btn btn-blue" href={url('leihgeraet-anfragen', lang)}>{t('cta_loaner', lang)} <Icon name="arrow" /></a><a className="btn btn-ghost-inv" href={company.phone_href}><Icon name="phone" /> {company.phone}</a>
+            <a className="btn btn-blue" href={url('leihgeraet-anfragen', lang)}>{t('cta_loaner', lang)} <Icon name="arrow" /></a><a className="btn btn-ghost-inv" href={co().phone_href}><Icon name="phone" /> {co().phone}</a>
           </CtaBand>
         </div>
       </section>
@@ -114,7 +114,7 @@ export function Ankauf({ lang }: { lang: Lang }) {
   return (
     <>
       <Phero lang={lang} o={tr(p.o, lang)} h1={tr(p.h1, lang)} lead={tr(p.lead, lang)} banner="banner-buy" crumbs={Ttl(p, lang)}
-        actions={<><a className="btn btn-primary" href={url('ankauf-anfrage', lang)}>{t('cta_sell', lang)} <Icon name="arrow" /></a><a className="btn btn-secondary" href={company.phone_href}><Icon name="phone" /> {company.phone}</a></>} />
+        actions={<><a className="btn btn-primary" href={url('ankauf-anfrage', lang)}>{t('cta_sell', lang)} <Icon name="arrow" /></a><a className="btn btn-secondary" href={co().phone_href}><Icon name="phone" /> {co().phone}</a></>} />
       <section className="sec">
         <div className="wrap">
           <div className="grid3">
@@ -181,7 +181,7 @@ export function Anlagen({ lang, systems, showPrices }: { lang: Lang; systems: Pr
       <section className="sec-s">
         <div className="wrap">
           <CtaBand h={tr(p.cta_h, lang)} s={tr(p.cta_s, lang)}>
-            <a className="btn btn-blue" href={contactHref}>{tr(p.cta_btn, lang)} <Icon name="arrow" /></a><a className="btn btn-ghost-inv" href={company.phone_href}><Icon name="phone" /> {company.phone}</a>
+            <a className="btn btn-blue" href={contactHref}>{tr(p.cta_btn, lang)} <Icon name="arrow" /></a><a className="btn btn-ghost-inv" href={co().phone_href}><Icon name="phone" /> {co().phone}</a>
           </CtaBand>
         </div>
       </section>
@@ -299,7 +299,7 @@ export function Legal({ lang, id }: { lang: Lang; id: string }) {
             return <p key={i}>{txt}</p>;
           })}
           {id === 'impressum' && (
-            <p style={css('margin-top:24px')}><b>{t('f_phone', lang)}:</b> <a href={company.phone_href}>{company.phone}</a> · <b>{t('fax', lang)}:</b> {company.fax} · <b>{t('f_email', lang)}:</b> <a href={'mailto:' + company.email}>{company.email}</a></p>
+            <p style={css('margin-top:24px')}><b>{t('f_phone', lang)}:</b> <a href={co().phone_href}>{co().phone}</a> · <b>{t('fax', lang)}:</b> {co().fax} · <b>{t('f_email', lang)}:</b> <a href={'mailto:' + co().email}>{co().email}</a></p>
           )}
         </div>
       </div>

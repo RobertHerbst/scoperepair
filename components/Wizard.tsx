@@ -1,12 +1,12 @@
 import { Fragment, type ReactNode } from 'react';
-import { S, company, t, tr, type Lang } from '@/lib/content';
+import { S, co, t, tr, type Lang  } from '@/lib/content';
 import { url } from '@/lib/routes';
 import { Honeypot } from './Forms';
 import { Icon, css } from './ui';
 
 /* Wizard frame: header, stepper, card with steps (children), side summary, footer. */
-export function WizardFrame({ id, P, rows, sideList, lang, children }: {
-  id: string; P: any; rows: [string, string][]; sideList?: unknown[]; lang: Lang; children: ReactNode; // eslint-disable-line @typescript-eslint/no-explicit-any
+export function WizardFrame({ id, kind, P, rows, sideList, lang, children }: {
+  id: string; kind: string; P: any; rows: [string, string][]; sideList?: unknown[]; lang: Lang; children: ReactNode; // eslint-disable-line @typescript-eslint/no-explicit-any
 }) {
   const heads = JSON.stringify((P.heads as [unknown, unknown][]).map(([a, b]) => [tr(a, lang), tr(b, lang)]));
   return (
@@ -17,7 +17,7 @@ export function WizardFrame({ id, P, rows, sideList, lang, children }: {
       <nav aria-label={t('progress', lang)}><ol className="stepper">{(P.steps as unknown[]).map((s, i) => <li key={i}><i /><span>{tr(s, lang)}</span></li>)}</ol>
         <div className="stepper-m"><span data-step-m="" /></div></nav>
       <div className="wz">
-        <form className="wz-card" id={id} data-wizard="" data-success="done" data-heads={heads} action="#" method="post">
+        <form className="wz-card" id={id} data-kind={kind} data-wizard="" data-success="done" data-heads={heads} action="#" method="post">
           <p className="overline" data-step-no="" />
           <h2 data-step-head="" />
           <p className="sub" data-step-sub="" />
@@ -55,7 +55,7 @@ export function DonePanel({ title, text, steps, lang }: { title: string; text: s
             <div>{steps.map(([h, s], i) => <div className="next-li" key={i}><span className="n">{i + 1}</span><div><strong style={css('display:block;font-size:17px')}>{tr(h, lang)}</strong><span className="muted">{tr(s, lang)}</span></div></div>)}</div>
           </>
         )}
-        <div className="notice" style={css('margin-top:28px')}><Icon name="phone" /><p>{t('faq_more', lang)} <a href={company.phone_href}><b>{company.phone}</b></a></p></div>
+        <div className="notice" style={css('margin-top:28px')}><Icon name="phone" /><p>{t('faq_more', lang)} <a href={co().phone_href}><b>{co().phone}</b></a></p></div>
         <div className="done-actions">
           <a className="btn btn-primary" href={url('index', lang)}>{t('to_home', lang)}</a>
           <button type="button" className="btn btn-secondary" data-restart="">{t('new_request', lang)}</button>

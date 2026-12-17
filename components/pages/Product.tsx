@@ -1,8 +1,9 @@
-import { S, t, tr, type Lang, type Product as P } from '@/lib/content';
+import { S, t, tr, type Lang, type Product as P  } from '@/lib/content';
 import { CATEGORY_PATHS, url } from '@/lib/routes';
 import { Consent, Field, Honeypot, SendError } from '../Forms';
 import { Crumbs, Pcard, condL, priceLabel, typeL } from '../Parts';
 import { Icon, css } from '../ui';
+import { RichText, hasRichText } from '../RichText';
 
 export function Product({ lang, prod, related, showPrices }: { lang: Lang; prod: P; related: P[]; showPrices: boolean }) {
   const G = S.P.produkt;
@@ -19,7 +20,7 @@ export function Product({ lang, prod, related, showPrices }: { lang: Lang; prod:
   crumbs.push(['', prod.model]);
   const price = priceLabel(prod, lang, showPrices);
   const imgs = prod.imgs;
-  const desc = prod.desc[lang].length ? prod.desc[lang] : [];
+  const desc: unknown = hasRichText(prod.desc[lang]) ? prod.desc[lang] : null;
   const acc = prod.acc[lang];
 
   return (
@@ -62,7 +63,7 @@ export function Product({ lang, prod, related, showPrices }: { lang: Lang; prod:
           <div className="pd-price">{price ? <><strong>{price}</strong><span className="hint">{t('price_note', lang)}</span></> : <strong>{t('price_on_request', lang)}</strong>}</div>
           <div className="pd-ctas" id="anfrage">
             <button type="button" className="btn btn-primary" data-inq-open="" aria-expanded="false" aria-controls="inq">{tr(G.inquiry_t, lang)}</button>
-            <form className="inq" id="inq" hidden data-form="" data-success="inq-ok" data-subject={`${tr(G.inquiry_t, lang)}: ${title}`} action="#">
+            <form className="inq" id="inq" hidden data-kind="product" data-form="" data-success="inq-ok" data-subject={`${tr(G.inquiry_t, lang)}: ${title}`} action="#">
               <div><h2 className="h3">{tr(G.inquiry_t, lang)}: {prod.model}</h2><p className="hint" style={css('margin-top:4px')}>{tr(G.inquiry_s, lang)}</p></div>
               <Field name="firma" label={t('f_company', lang)} req ac="organization" lang={lang} />
               <div className="fgrid">
@@ -85,14 +86,12 @@ export function Product({ lang, prod, related, showPrices }: { lang: Lang; prod:
       </div>
 
       <div className="pd-lower">
-        {desc.length > 0 && (
+        {desc ? (
           <section className="pd-desc" aria-labelledby="desc-h">
             <h2 className="h3" id="desc-h">{tr(G.desc, lang)}</h2>
-            <div className="prose" style={css('margin-top:16px')}>
-              {desc.map(([tag, txt], i) => tag === 'h2' ? <h3 key={i}>{txt}</h3> : tag === 'h3' ? <h3 key={i} style={css('font-size:19px')}>{txt}</h3> : tag === 'li' ? <p key={i}>• {txt}</p> : <p key={i}>{txt}</p>)}
-            </div>
+            <div className="prose" style={css('margin-top:16px')}><RichText value={desc} /></div>
           </section>
-        )}
+        ) : null}
 
         {acc.length > 0 && (
           <section className="pd-acc" aria-labelledby="acc-h">

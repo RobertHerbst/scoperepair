@@ -1,10 +1,12 @@
 import type { MetadataRoute } from 'next';
 import { allRoutes, altPath } from '@/lib/routes';
+import { getCatalog } from '@/lib/cms';
 import { SITE_URL } from '@/lib/site';
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  return allRoutes()
-    .filter((r) => r.kind !== 'product' || !r.product.hidden)
+export const revalidate = 3600;
+
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  return allRoutes(await getCatalog())
     .map((r) => ({
       url: SITE_URL + r.path,
       changeFrequency: r.kind === 'product' ? 'weekly' : 'monthly',

@@ -1,9 +1,11 @@
 import type { NextConfig } from 'next';
+import { withPayload } from '@payloadcms/next/withPayload';
 
 const INDEXABLE = process.env.SITE_INDEX === '1';
 
 const config: NextConfig = {
   trailingSlash: true, // like the live WordPress site
+  skipTrailingSlashRedirect: true, // handled in proxy.ts, so /admin and /api keep Payload's URLs
   poweredByHeader: false,
   async redirects() {
     return [
@@ -26,4 +28,4 @@ const config: NextConfig = {
   },
 };
 
-export default config;
+export default withPayload(config, { devBundleServerPackages: false });

@@ -1,4 +1,4 @@
-import { CATEGORIES, PRODUCTS, type Lang, type Product } from './content';
+import { CATEGORIES, type Lang, type Product } from './content';
 
 /**
  * URL scheme = the live scoperepair.de (WordPress) URLs, so nothing changes for Google.
@@ -47,30 +47,40 @@ export function purl(prod: Product, lang: Lang): string {
   return prod.path[lang];
 }
 
-const table = new Map<string, Route>();
-function add(r: Route) { table.set(r.path, r); }
-for (const [id, p] of Object.entries(PAGE_PATHS)) for (const lang of ['de', 'en'] as Lang[]) add({ kind: 'page', id, lang, path: p[lang] });
-for (const [cat, p] of Object.entries(CATEGORY_PATHS)) {
-  if (!CATEGORIES[cat]) continue;
-  for (const lang of ['de', 'en'] as Lang[]) add({ kind: 'category', id: 'gebrauchte-endoskope', cat, lang, path: p[lang] });
+const tables = new WeakMap<Product[], Map<string, Route>>();
+function buildTable(products: Product[]) {
+  const cached = tables.get(products);
+  if (cached) return cached;
+  const table = new Map<string, Route>();
+  const add = (r: Route) => table.set(r.path, r);
+  for (const [id, p] of Object.entries(PAGE_PATHS)) for (const lang of ['de', 'en'] as Lang[]) add({ kind: 'page', id, lang, path: p[lang] });
+  for (const [cat, p] of Object.entries(CATEGORY_PATHS)) {
+    if (!CATEGORIES[cat]) continue;
+    for (const lang of ['de', 'en'] as Lang[]) add({ kind: 'category', id: 'gebrauchte-endoskope', cat, lang, path: p[lang] });
+  }
+  for (const product of products) {
+    if (product.hidden) continue;
+    for (const lang of ['de', 'en'] as Lang[]) if (product.path[lang] && !table.has(product.path[lang])) add({ kind: 'product', id: 'produkt', product, lang, path: product.path[lang] });
+  }
+  tables.set(products, table);
+  return table;
 }
-for (const product of PRODUCTS) for (const lang of ['de', 'en'] as Lang[]) add({ kind: 'product', id: 'produkt', product, lang, path: product.path[lang] });
 
 export function pathFromSlug(slug?: string[]): string {
   const parts = (slug || []).map((s) => decodeURIComponent(s));
   return '/' + parts.join('/') + (parts.length ? '/' : '');
 }
 
-export function resolve(slug?: string[]): Route | null {
-  return table.get(pathFromSlug(slug)) || null;
+export function resolve(slug: string[] | undefined, products: Product[]): Route | null {
+  return buildTable(products).get(pathFromSlug(slug)) || null;
 }
 
 export function langOf(slug?: string[]): Lang {
   return slug && slug[0] === 'en' ? 'en' : 'de';
 }
 
-export function allRoutes(): Route[] {
-  return [...table.values()];
+export function allRoutes(products: Product[]): Route[] {
+  return [...buildTable(products).values()];
 }
 
 /** Same page in the other language (for the language switch and hreflang). */
@@ -81,13 +91,13 @@ export function altPath(r: Route, lang: Lang): string {
 }
 
 /** Old prototype addresses (/v1/de/reparatur.html …) → new page. */
-export function legacyTarget(slug?: string[]): string | null {
+export function legacyTarget(slug: string[] | undefined, products: Product[]): string | null {
   const s = slug || [];
   if (!s.length || !['v1', 'v2', 'prototyp'].includes(s[0])) return null;
   const lang: Lang = s[1] === 'en' ? 'en' : 'de';
   const rest = s.slice(2);
   if (rest[0] === 'endoskop' && rest[1]) {
-    const p = PRODUCTS.find((x) => x.slug === rest[1].replace(/\.html$/, ''));
+    const p = products.find((x) => x.slug === rest[1].replace(/\.html$/, ''));
     if (p) return p.path[lang];
   }
   const id = (rest[0] || 'index').replace(/\.html$/, '');

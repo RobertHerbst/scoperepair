@@ -1,4 +1,4 @@
-import { S, company, t, tr, type Lang } from '@/lib/content';
+import { S, co, t, tr, type Lang  } from '@/lib/content';
 import { Calendar, Chips, Consent, Err, Field, Honeypot, Notice, Photos, Req, Salutation, SendError, TileGroup } from '../Forms';
 import { Hours, Phero } from '../Parts';
 import { DevicePicker, DonePanel, ReviewBox, WizardFrame } from '../Wizard';
@@ -41,7 +41,7 @@ export function WizardRepair({ lang }: { lang: Lang }) {
   const rows: [string, string][] = [['@devices', tr(P.review_dev, lang)], ['defekt', tr(P.review_def, lang)], ['fotos', t('f_photos', lang)], ['leihgeraet', tr(P.review_loan, lang)], ['datum', tr(P.review_pick, lang)]];
   return (
     <>
-      <WizardFrame id="wz-repair" P={P} rows={rows} sideList={P.side_list} lang={lang}>
+      <WizardFrame id="wz-repair" kind="repair" P={P} rows={rows} sideList={P.side_list} lang={lang}>
         <section className="wz-step" data-step="">
           <DevicePicker lang={lang} types={['Gastroskop', 'Koloskop', 'Bronchoskop', 'Duodenoskop', 'Zystoskop', 'Ultraschallendoskop']} />
         </section>
@@ -103,7 +103,7 @@ export function WizardLoaner({ lang }: { lang: Lang }) {
   const rows: [string, string][] = [['@devices', t('f_model', lang)], ['prozessor', tr(P.proc_l, lang)], ['anlass', tr(P.review_reason, lang)], ['datum', tr(P.from_l, lang)]];
   return (
     <>
-      <WizardFrame id="wz-loaner" P={P} rows={rows} lang={lang}
+      <WizardFrame id="wz-loaner" kind="loaner" P={P} rows={rows} lang={lang}
         sideList={[L2('Kostenlos bei Verfügbarkeit', 'Free of charge subject to availability'), L2('Sie tragen nur die Versandkosten', 'You only pay shipping')]}>
         <section className="wz-step" data-step="">
           <DevicePicker lang={lang} types={['Gastroskop', 'Koloskop', 'Bronchoskop', 'Duodenoskop', 'Zystoskop']} withSerial={false} modelReq={false} withAdd={false} />
@@ -142,7 +142,7 @@ export function WizardBuy({ lang }: { lang: Lang }) {
   const rows: [string, string][] = [['@devices', t('f_model', lang)], ['zustand', tr(P.review_cond, lang)], ['preis', tr(P.price_l, lang)], ['fotos', t('f_photos', lang)]];
   return (
     <>
-      <WizardFrame id="wz-buy" P={P} rows={rows} lang={lang}
+      <WizardFrame id="wz-buy" kind="buy" P={P} rows={rows} lang={lang}
         sideList={[L2('Auch defekte und unvollständige Geräte', 'Defective and incomplete devices too'), L2('Bei mehreren Geräten: Bewertung vor Ort', 'Several devices: on-site assessment'), L2('Inzahlungnahme möglich', 'Trade-in possible')]}>
         <section className="wz-step" data-step="">
           <DevicePicker lang={lang} types={S.formDeviceTypes} withSerial={false} withQty modelReq={false} />
@@ -189,12 +189,12 @@ export function Kontakt({ lang }: { lang: Lang }) {
       <section className="sec">
         <div className="wrap contact-grid">
           <div className="cinfo rvl">
-            <div className="cinfo-row"><Icon name="pin" /><div><h3>{t('address', lang)}</h3><p>{company.name}<br />{company.street}<br />{company.zip} {company.city}, {tr(company.country, lang)}</p></div></div>
-            <div className="cinfo-row"><Icon name="phone" /><div><h3>{t('f_phone', lang)}</h3><a href={company.phone_href}>{company.phone}</a></div></div>
-            <div className="cinfo-row"><Icon name="fax" /><div><h3>{t('fax', lang)}</h3><p>{company.fax}</p></div></div>
-            <div className="cinfo-row"><Icon name="mail" /><div><h3>{t('f_email', lang)}</h3><a href={'mailto:' + company.email}>{company.email}</a></div></div>
+            <div className="cinfo-row"><Icon name="pin" /><div><h3>{t('address', lang)}</h3><p>{co().name}<br />{co().street}<br />{co().zip} {co().city}, {tr(co().country, lang)}</p></div></div>
+            <div className="cinfo-row"><Icon name="phone" /><div><h3>{t('f_phone', lang)}</h3><a href={co().phone_href}>{co().phone}</a></div></div>
+            <div className="cinfo-row"><Icon name="fax" /><div><h3>{t('fax', lang)}</h3><p>{co().fax}</p></div></div>
+            <div className="cinfo-row"><Icon name="mail" /><div><h3>{t('f_email', lang)}</h3><a href={'mailto:' + co().email}>{co().email}</a></div></div>
             <div className="cinfo-row"><Icon name="clock" /><div><h3>{t('opening_hours', lang)}</h3><p style={css('font-weight:500;font-size:16px;line-height:26px')}><Hours lang={lang} sep={<br />} colon /></p></div></div>
-            <div className="map"><div><Icon name="pin" /><h3 className="h3" style={css('margin-top:8px')}>{tr(p.map_h, lang)}</h3><p>{tr(p.map_consent, lang)}</p><button type="button" className="btn btn-secondary btn-s" data-map={`${company.name}, ${company.street}, ${company.zip} ${company.city}`}>{tr(p.map_btn, lang)}</button></div></div>
+            <div className="map"><div><Icon name="pin" /><h3 className="h3" style={css('margin-top:8px')}>{tr(p.map_h, lang)}</h3><p>{tr(p.map_consent, lang)}</p><button type="button" className="btn btn-secondary btn-s" data-map={`${co().name}, ${co().street}, ${co().zip} ${co().city}`}>{tr(p.map_btn, lang)}</button></div></div>
           </div>
 
           <div className="card rvl" style={css('padding:32px')}>
@@ -203,7 +203,7 @@ export function Kontakt({ lang }: { lang: Lang }) {
               <button type="button" role="tab" id="tab-cb" aria-controls="panel-cb" aria-selected="false" tabIndex={-1} data-tab="rueckruf"><Icon name="callback" /> {tr(p.tab_cb, lang)}</button>
             </div>
             <div className="tabpanel" id="panel-msg" role="tabpanel" aria-labelledby="tab-msg">
-              <form id="msg-form" data-form="" data-success="msg-ok" action="#" style={css('display:flex;flex-direction:column;gap:20px')}>
+              <form id="msg-form" data-kind="contact" data-form="" data-success="msg-ok" action="#" style={css('display:flex;flex-direction:column;gap:20px')}>
                 <Salutation lang={lang} />
                 <div className="field" data-field="betreff">
                   <label className="label" htmlFor="f-betreff">{t('f_subject', lang)}<Req /></label>
@@ -229,7 +229,7 @@ export function Kontakt({ lang }: { lang: Lang }) {
               </div>
             </div>
             <div className="tabpanel" id="panel-cb" role="tabpanel" aria-labelledby="tab-cb" hidden>
-              <form data-form="" data-success="cb-ok" data-subject={tr(p.tab_cb, lang)} action="#" style={css('display:flex;flex-direction:column;gap:20px')}>
+              <form data-kind="callback" data-form="" data-success="cb-ok" data-subject={tr(p.tab_cb, lang)} action="#" style={css('display:flex;flex-direction:column;gap:20px')}>
                 <div className="fgrid">
                   <Field name="cb_name" label={t('f_name', lang)} req ac="name" lang={lang} />
                   <Field name="cb_telefon" label={t('f_phone', lang)} type="phone" req ac="tel" lang={lang} />

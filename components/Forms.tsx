@@ -1,5 +1,5 @@
 import type { CSSProperties, ReactNode } from 'react';
-import { S, company, t, tr, type Lang } from '@/lib/content';
+import { S, co, t, tr, type Lang  } from '@/lib/content';
 import { url } from '@/lib/routes';
 import { Icon } from './ui';
 
@@ -102,7 +102,7 @@ export function Honeypot() {
 
 export function SendError({ lang }: { lang: Lang }) {
   return (
-    <div className="notice notice-err" data-send-error="" hidden role="alert"><Icon name="alert" /><div><b>{t('send_error_title', lang)}</b><p>{t('send_error_text', lang)} <a href={company.phone_href}>{company.phone}</a></p></div></div>
+    <div className="notice notice-err" data-send-error="" hidden role="alert"><Icon name="alert" /><div><b>{t('send_error_title', lang)}</b><p>{t('send_error_text', lang)} <a href={co().phone_href}>{co().phone}</a></p></div></div>
   );
 }
 

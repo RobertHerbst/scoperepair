@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 import { notFound, permanentRedirect } from 'next/navigation';
-import { PRODUCTS, S, SEO, img, tr, type Lang } from '@/lib/content';
-import { allRoutes, altPath, legacyTarget, resolve, type Route } from '@/lib/routes';
-import { getSettings } from '@/lib/settings';
+import { S, SEO, img, tr, type Lang } from '@/lib/content';
+import { findRedirect, getCatalog, initSettings } from '@/lib/cms';
+import { allRoutes, altPath, legacyTarget, pathFromSlug, resolve, type Route } from '@/lib/routes';
 import { INDEXABLE, SITE_URL } from '@/lib/site';
 import { Home } from '@/components/pages/Home';
 import { Catalog } from '@/components/pages/Catalog';
@@ -14,11 +14,9 @@ type Props = { params: Promise<{ slug?: string[] }> };
 
 export const dynamicParams = true; // unknown paths → 404 page / legacy redirects
 
-export function generateStaticParams() {
-  return allRoutes().map((r) => ({ slug: r.path.split('/').filter(Boolean) }));
+export async function generateStaticParams() {
+  return allRoutes(await getCatalog()).map((r) => ({ slug: r.path.split('/').filter(Boolean) }));
 }
-
-const visible = () => PRODUCTS.filter((p) => !p.hidden);
 
 const BANNER: Record<string, string> = {
   index: 'hero-endoscopes', reparatur: 'banner-repair', leihgeraete: 'banner-pickup', 'reparatur-auftrag': 'banner-pickup',
@@ -38,7 +36,7 @@ function pageTitle(r: Route): { title: string; description: string } {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  const r = resolve(slug);
+  const r = resolve(slug, await getCatalog());
   if (!r) return { title: 'scopeREPAIR', robots: { index: false } };
   const { title, description } = pageTitle(r);
   const ogImg = r.kind === 'product' && r.product.imgs[0] ? r.product.imgs[0]['1600'] : img(BANNER[r.id] || 'hero-endoscopes')?.['1600'];
@@ -58,15 +56,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function Page({ params }: Props) {
   const { slug } = await params;
-  const r = resolve(slug);
+  const [catalog, settings] = await Promise.all([getCatalog(), initSettings()]);
+  const r = resolve(slug, catalog);
   if (!r) {
-    const legacy = legacyTarget(slug);
-    if (legacy) permanentRedirect(legacy);
+    const target = (await findRedirect(pathFromSlug(slug))) || legacyTarget(slug, catalog);
+    if (target) permanentRedirect(target);
     notFound();
   }
-  const { showPrices } = await getSettings();
+  const showPrices = settings.showPrices;
   const lang: Lang = r.lang;
-  const all = visible();
+  const all = catalog.filter((p) => !p.hidden);
   const endos = all.filter((p) => p.kind === 'endoscope');
 
   if (r.kind === 'product') {

@@ -1,5 +1,5 @@
 import { Fragment, type ReactNode } from 'react';
-import { S, company, img, t, tr, fmtEur, type Lang, type Product } from '@/lib/content';
+import { S, co, img, t, tr, fmtEur, type Lang, type Product , hoursList } from '@/lib/content';
 import { purl, url } from '@/lib/routes';
 import { Icon, css } from './ui';
 
@@ -49,7 +49,7 @@ export function FaqSection({ items, lang, alt = false }: { items: [string, strin
         <div className="faq-side rvl">
           <p className="overline">FAQ</p>
           <h2 className="h2" id="faq-h">{t('faq', lang)}</h2>
-          <p className="muted" style={css('font-size:17px;line-height:26px')}>{t('faq_more', lang)} <a href={company.phone_href} style={css('font-weight:600')}>{company.phone}</a></p>
+          <p className="muted" style={css('font-size:17px;line-height:26px')}>{t('faq_more', lang)} <a href={co().phone_href} style={css('font-weight:600')}>{co().phone}</a></p>
         </div>
         <div className="faq rvl" data-faq="">
           {items.map(([q, a], i) => (
@@ -90,7 +90,7 @@ export function Phero({ o, h1, lead, banner = '', crumbs = [], actions, facts, l
 }
 
 export function Hours({ lang, sep, colon = false }: { lang: Lang; sep: ReactNode; colon?: boolean }) {
-  const h = S.hours as [unknown, string][];
+  const h = hoursList() as [unknown, string][];
   return <>{h.map(([d, hh], i) => <Fragment key={i}>{tr(d, lang)}{colon ? ': ' : ' '}{colon ? <span className="num">{hh}</span> : hh}{i < h.length - 1 && sep}</Fragment>)}</>;
 }
 
@@ -100,15 +100,15 @@ export function ContactBlock({ lang }: { lang: Lang }) {
     <section className="sec sky" aria-labelledby="cb-h">
       <svg viewBox="0 0 1440 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M560 560 C 820 420, 1100 300, 1440 250 L1440 560 Z" fill="#fff" fillOpacity=".28" /><path d="M560 560 C 820 420, 1100 300, 1440 250" fill="none" stroke="#fff" strokeWidth="1.5" strokeOpacity=".95" /></svg>
       <div className={'wrap cblock' + (mk ? ' has-photo' : '')}>
-        {mk && <figure className="cblock-photo rvl"><img src={String(mk['960'])} srcSet={`${mk['480']} 480w, ${mk['960']} 960w`} sizes="(max-width:900px) 100vw, 340px" alt={`${company.ceo}, ${tr(company.ceo_role, lang)}`} loading="lazy" /></figure>}
+        {mk && <figure className="cblock-photo rvl"><img src={String(mk['960'])} srcSet={`${mk['480']} 480w, ${mk['960']} 960w`} sizes="(max-width:900px) 100vw, 340px" alt={`${co().ceo}, ${tr(co().ceo_role, lang)}`} loading="lazy" /></figure>}
         <div className="rvl">
           <h2 id="cb-h">{tr(S.P.index.contact_h, lang)}</h2>
-          <p style={css('margin-top:16px')}><strong style={css('font-size:20px')}>{company.ceo}</strong><span className="muted" style={css('display:block')}>{tr(company.ceo_role, lang)}</span></p>
+          <p style={css('margin-top:16px')}><strong style={css('font-size:20px')}>{co().ceo}</strong><span className="muted" style={css('display:block')}>{tr(co().ceo_role, lang)}</span></p>
           <div className="cblock-rows">
-            <a href={company.phone_href}><Icon name="phone" />{company.phone}</a>
-            <a href={'mailto:' + company.email}><Icon name="mail" />{company.email}</a>
+            <a href={co().phone_href}><Icon name="phone" />{co().phone}</a>
+            <a href={'mailto:' + co().email}><Icon name="mail" />{co().email}</a>
           </div>
-          <div className="cblock-hours">{(S.hours as [unknown, string][]).map(([d, h], i) => <Fragment key={i}><span className="muted">{tr(d, lang)}</span><span className="num">{h}</span></Fragment>)}</div>
+          <div className="cblock-hours">{(hoursList() as [unknown, string][]).map(([d, h], i) => <Fragment key={i}><span className="muted">{tr(d, lang)}</span><span className="num">{h}</span></Fragment>)}</div>
           <div className="cblock-actions">
             <a className="btn btn-primary" href={url('reparatur-auftrag', lang)}>{t('cta_repair', lang)} <Icon name="arrow" /></a>
             <a className="btn btn-secondary" href={url('kontakt', lang, '?tab=rueckruf')}><Icon name="callback" /> {t('cta_callback', lang)}</a>
@@ -131,7 +131,7 @@ export function HelpBand({ lang }: { lang: Lang }) {
           <div><h2>{tr(S.P.index.band_t, lang)}</h2><p>{tr(S.P.index.band_s, lang)}</p></div></div>
         <div className="band-actions">
           <span className="band-hours"><Hours lang={lang} sep={<br />} /></span>
-          <a className="btn btn-blue" href={company.phone_href}><Icon name="phone" /> {company.phone}</a>
+          <a className="btn btn-blue" href={co().phone_href}><Icon name="phone" /> {co().phone}</a>
         </div>
       </div>
     </section>

@@ -10,3 +10,5 @@ __pycache__/
 .DS_Store
 prototype/site/
 qa/
+media/
+inquiry-files/

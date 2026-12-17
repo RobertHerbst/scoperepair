@@ -318,7 +318,7 @@
       v = String(v || '').trim(); if (!v) return;
       var key = el.name;
       if (seen[key] != null && (el.type === 'checkbox' || el.type === 'radio')) { out[seen[key]].value += ', ' + v; return; }
-      seen[key] = out.length; out.push({ label: labelOf(el) || el.name, value: v });
+      seen[key] = out.length; out.push({ label: labelOf(el) || el.name, value: v, name: key });
     });
     return out;
   }
@@ -351,7 +351,7 @@
     $$('input[type=file]', form).forEach(function (inp) { (inp.__files || []).forEach(function (f) { files.push(f); }); });
     Promise.all(files.map(shrink)).then(function (list) {
       var att = list.filter(Boolean); skipped = list.length - att.length;
-      var payload = { title: clean(title), page: location.href, lang: document.documentElement.lang, email: email, fields: collect(form), files: att, filesSkipped: skipped, website: (form.elements.website || {}).value || '' };
+      var payload = { kind: form.dataset.kind || '', title: clean(title), page: location.href, lang: document.documentElement.lang, email: email, fields: collect(form), files: att, filesSkipped: skipped, website: (form.elements.website || {}).value || '' };
       return fetch('/api/send', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
     }).then(function (r) {
       if ([404, 405, 501].indexOf(r.status) >= 0 && /^(localhost|127\.)/.test(location.hostname)) { finish(true); return; } // local preview without API

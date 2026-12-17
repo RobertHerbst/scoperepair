@@ -1,4 +1,4 @@
-import { S, company, img, t, tr, type Lang, type Product } from '@/lib/content';
+import { S, co, img, t, tr, type Lang, type Product  } from '@/lib/content';
 import { CATEGORY_PATHS, url } from '@/lib/routes';
 import { ContactBlock, FaqSection, HelpBand, Pcard, Steps7 } from '../Parts';
 import { Icon, Svg, css } from '../ui';
@@ -97,7 +97,7 @@ export function Home({ lang, endos, showPrices }: { lang: Lang; endos: Product[]
           </div>
           <Figures lang={lang} delay />
           <div className="photos2 rvl">
-            <figure className="photo"><img src={String(mk['1600'])} alt={`${company.ceo}, ${tr(company.ceo_role, lang)}`} loading="lazy" style={css('object-position:center 25%')} /><figcaption>{company.ceo}, {tr(company.ceo_role, lang)}</figcaption></figure>
+            <figure className="photo"><img src={String(mk['1600'])} alt={`${co().ceo}, ${tr(co().ceo_role, lang)}`} loading="lazy" style={css('object-position:center 25%')} /><figcaption>{co().ceo}, {tr(co().ceo_role, lang)}</figcaption></figure>
             <figure className="photo">{ws ? <img src={String(ws['1600'])} alt={tr(P.workshop_cap1, lang)} loading="lazy" /> : gp && gp.imgs[0] ? <img src={String(gp.imgs[0]['960'])} alt={gp.title[lang]} loading="lazy" /> : null}<figcaption>{tr(P.workshop_cap1, lang)}</figcaption></figure>
           </div>
         </div>
