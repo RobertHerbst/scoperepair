@@ -4,10 +4,10 @@ import { anyone, loggedIn } from '../util';
 /** Product photos (Vercel Blob). Sizes match the existing site images. */
 export const Media: CollectionConfig = {
   slug: 'media',
-  labels: { singular: { de: 'Foto', en: 'Photo' }, plural: { de: 'Fotos', en: 'Photos' } },
-  admin: { group: { de: 'Katalog', en: 'Catalogue' } },
+  labels: { singular: { de: 'Foto', ru: 'Фото' }, plural: { de: 'Fotos', ru: 'Фото' } },
+  admin: { group: { de: 'Katalog', ru: 'Каталог' } },
   access: { read: anyone, create: loggedIn, update: loggedIn, delete: loggedIn },
-  fields: [{ name: 'alt', type: 'text', localized: true, label: { de: 'Alternativtext', en: 'Alt text' } }],
+  fields: [{ name: 'alt', type: 'text', localized: true, label: { de: 'Alternativtext', ru: 'Альтернативный текст' } }],
   upload: {
     mimeTypes: ['image/*'],
     formatOptions: { format: 'webp', options: { quality: 82 } },
@@ -24,8 +24,8 @@ export const Media: CollectionConfig = {
 /** Photos attached to form submissions – only visible when logged in. */
 export const InquiryFiles: CollectionConfig = {
   slug: 'inquiry-files',
-  labels: { singular: { de: 'Anhang', en: 'Attachment' }, plural: { de: 'Anhänge', en: 'Attachments' } },
-  admin: { group: { de: 'Anfragen', en: 'Requests' }, hidden: true },
+  labels: { singular: { de: 'Anhang', ru: 'Вложение' }, plural: { de: 'Anhänge', ru: 'Вложения' } },
+  admin: { group: { de: 'Anfragen', ru: 'Заявки' }, hidden: true },
   access: { read: loggedIn, create: loggedIn, update: loggedIn, delete: loggedIn },
   fields: [],
   upload: { mimeTypes: ['image/*'] },

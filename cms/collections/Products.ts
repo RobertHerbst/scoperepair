@@ -1,22 +1,22 @@
 import type { CollectionConfig, CollectionAfterChangeHook, CollectionAfterDeleteHook, CollectionBeforeChangeHook, PayloadRequest } from 'payload';
 import { anyone, loggedIn, revalidateSite, slugify } from '../util';
 
-const L = (de: string, en: string) => ({ de, en });
+const L = (de: string, ru: string) => ({ de, ru });
 
 export const BRANDS = ['Olympus', 'Pentax', 'Fujinon', 'Storz', 'Erbe', 'Andere'];
 export const TYPES: [string, string, string][] = [
-  ['Gastroskop', 'Gastroskop', 'Gastroscope'], ['Koloskop', 'Koloskop', 'Colonoscope'], ['Bronchoskop', 'Bronchoskop', 'Bronchoscope'],
-  ['Duodenoskop', 'Duodenoskop', 'Duodenoscope'], ['Zystoskop', 'Zystoskop', 'Cystoscope'], ['Ultraschallendoskop', 'Ultraschallendoskop', 'Ultrasound endoscope'],
-  ['Prozessor/Lichtquelle', 'Prozessor / Lichtquelle', 'Processor / light source'], ['HF-Chirurgiegerät', 'HF-Chirurgiegerät', 'Electrosurgical unit'],
+  ['Gastroskop', 'Gastroskop', 'Гастроскоп'], ['Koloskop', 'Koloskop', 'Колоноскоп'], ['Bronchoskop', 'Bronchoskop', 'Бронхоскоп'],
+  ['Duodenoskop', 'Duodenoskop', 'Дуоденоскоп'], ['Zystoskop', 'Zystoskop', 'Цистоскоп'], ['Ultraschallendoskop', 'Ultraschallendoskop', 'Ультразвуковой эндоскоп'],
+  ['Prozessor/Lichtquelle', 'Prozessor / Lichtquelle', 'Процессор / источник света'], ['HF-Chirurgiegerät', 'HF-Chirurgiegerät', 'ВЧ-хирургический аппарат'],
 ];
 export const CONDITIONS: [string, string, string][] = [
-  ['Generalüberholt', 'Generalüberholt', 'Refurbished'], ['Sehr guter Gebrauchtzustand', 'Sehr guter Gebrauchtzustand', 'Very good used condition'],
-  ['Guter Gebrauchtzustand', 'Guter Gebrauchtzustand', 'Good used condition'],
+  ['Generalüberholt', 'Generalüberholt', 'Восстановлен (generalüberholt)'], ['Sehr guter Gebrauchtzustand', 'Sehr guter Gebrauchtzustand', 'Б/у, очень хорошее состояние'],
+  ['Guter Gebrauchtzustand', 'Guter Gebrauchtzustand', 'Б/у, хорошее состояние'],
 ];
 export const SPEC_KEYS: [string, string, string][] = [
-  ['Einführschlauch', 'Einführungsschlauch', 'Insertion tube'], ['Arbeitskanal', 'Arbeitskanal', 'Working channel'], ['Abwinkelung', 'Abwinkelung', 'Angulation'],
-  ['Optisches System', 'Optisches System', 'Optical system'], ['Kompatibilität', 'Kompatibilität', 'Compatibility'], ['Lieferumfang', 'Lieferumfang', 'Scope of delivery'],
-  ['Sonstiges', 'Sonstiges', 'Additional information'],
+  ['Einführschlauch', 'Einführungsschlauch', 'Вводная трубка'], ['Arbeitskanal', 'Arbeitskanal', 'Рабочий канал'], ['Abwinkelung', 'Abwinkelung', 'Изгиб'],
+  ['Optisches System', 'Optisches System', 'Оптическая система'], ['Kompatibilität', 'Kompatibilität', 'Совместимость'], ['Lieferumfang', 'Lieferumfang', 'Комплект поставки'],
+  ['Sonstiges', 'Sonstiges', 'Прочее'],
 ];
 export const KIND_PREFIX: Record<string, string> = { endoscope: 'endoskop', system: 'prozessor', other: 'zubehoer' };
 
@@ -84,14 +84,14 @@ const afterDelete: CollectionAfterDeleteHook = async ({ doc, req, context }) => 
 
 export const Products: CollectionConfig = {
   slug: 'products',
-  labels: { singular: L('Gerät', 'Device'), plural: L('Geräte', 'Devices') },
+  labels: { singular: L('Gerät', 'Аппарат'), plural: L('Geräte', 'Аппараты') },
   admin: {
     useAsTitle: 'model',
     defaultColumns: ['model', 'brand', 'type', 'condition', 'price', 'hidden', 'updatedAt'],
     listSearchableFields: ['model', 'title', 'slug'],
-    group: L('Katalog', 'Catalogue'),
+    group: L('Katalog', 'Каталог'),
     pagination: { defaultLimit: 50 },
-    description: L('Gebrauchte Endoskope, Prozessoren und Zubehör. Änderungen sind nach dem Speichern sofort auf der Website.', 'Used endoscopes, processors and accessories. Changes go live on save.'),
+    description: L('Gebrauchte Endoskope, Prozessoren und Zubehör. Änderungen sind nach dem Speichern sofort auf der Website.', 'Б/у эндоскопы, процессоры и аксессуары. Изменения появляются на сайте сразу после сохранения.'),
     preview: (doc, { locale }) => (locale === 'en' ? (doc.pathEn as string) : (doc.pathDe as string)) || null,
   },
   defaultSort: 'model',
@@ -101,58 +101,58 @@ export const Products: CollectionConfig = {
     {
       type: 'row',
       fields: [
-        { name: 'kind', type: 'select', required: true, defaultValue: 'endoscope', label: L('Art', 'Kind'), admin: { width: '33%' },
-          options: [{ value: 'endoscope', label: L('Endoskop', 'Endoscope') }, { value: 'system', label: L('Prozessor / Anlage', 'Processor / system') }, { value: 'other', label: L('Zubehör', 'Accessory') }] },
-        { name: 'brand', type: 'select', required: true, label: L('Hersteller', 'Manufacturer'), options: BRANDS.map((b) => ({ value: b, label: b })), admin: { width: '33%' } },
-        { name: 'type', type: 'select', required: true, label: L('Gerätetyp', 'Device type'), options: opts(TYPES), admin: { width: '34%' } },
+        { name: 'kind', type: 'select', required: true, defaultValue: 'endoscope', label: L('Art', 'Вид'), admin: { width: '33%' },
+          options: [{ value: 'endoscope', label: L('Endoskop', 'Эндоскоп') }, { value: 'system', label: L('Prozessor / Anlage', 'Процессор / система') }, { value: 'other', label: L('Zubehör', 'Аксессуар') }] },
+        { name: 'brand', type: 'select', required: true, label: L('Hersteller', 'Производитель'), options: BRANDS.map((b) => ({ value: b, label: b })), admin: { width: '33%' } },
+        { name: 'type', type: 'select', required: true, label: L('Gerätetyp', 'Тип аппарата'), options: opts(TYPES), admin: { width: '34%' } },
       ],
     },
     {
       type: 'row',
       fields: [
-        { name: 'model', type: 'text', required: true, label: L('Modell', 'Model'), admin: { width: '33%', placeholder: 'GIF-H190' } },
-        { name: 'condition', type: 'select', required: true, defaultValue: 'Generalüberholt', label: L('Zustand', 'Condition'), options: opts(CONDITIONS), admin: { width: '33%' } },
-        { name: 'price', type: 'number', min: 0, label: L('Preis (€, netto)', 'Price (€, net)'), admin: { width: '34%', components: { Cell: '@/cms/admin/Cells#PriceCell' }, description: L('Leer lassen = „Preis auf Anfrage“', 'Leave empty = “Price on request”') } },
+        { name: 'model', type: 'text', required: true, label: L('Modell', 'Модель'), admin: { width: '33%', placeholder: 'GIF-H190' } },
+        { name: 'condition', type: 'select', required: true, defaultValue: 'Generalüberholt', label: L('Zustand', 'Состояние'), options: opts(CONDITIONS), admin: { width: '33%' } },
+        { name: 'price', type: 'number', min: 0, label: L('Preis (€, netto)', 'Цена (€, нетто)'), admin: { width: '34%', components: { Cell: '@/cms/admin/Cells#PriceCell' }, description: L('Leer lassen = „Preis auf Anfrage“', 'Пусто = «Цена по запросу»') } },
       ],
     },
-    { name: 'title', type: 'text', required: true, localized: true, label: L('Titel', 'Title'), admin: { placeholder: 'Videogastroskop Olympus GIF-H190' } },
+    { name: 'title', type: 'text', required: true, localized: true, label: L('Titel', 'Заголовок'), admin: { placeholder: 'Videogastroskop Olympus GIF-H190' } },
     {
-      name: 'photos', type: 'array', label: L('Fotos', 'Photos'), labels: { singular: L('Foto', 'Photo'), plural: L('Fotos', 'Photos') },
-      admin: { description: L('Das erste Foto erscheint im Katalog. Reihenfolge per Ziehen ändern.', 'The first photo is shown in the catalogue. Drag to reorder.'), initCollapsed: true,
+      name: 'photos', type: 'array', label: L('Fotos', 'Фото'), labels: { singular: L('Foto', 'Фото'), plural: L('Fotos', 'Фото') },
+      admin: { description: L('Das erste Foto erscheint im Katalog. Reihenfolge per Ziehen ändern.', 'Первое фото показывается в каталоге. Порядок меняется перетаскиванием.'), initCollapsed: true,
         components: { RowLabel: '@/cms/admin/PhotoRowLabel#PhotoRowLabel' } },
       fields: [
-        { name: 'image', type: 'upload', relationTo: 'media', label: L('Bild', 'Image') },
-        { name: 'legacy', type: 'text', label: L('Bestehendes Foto', 'Existing photo'),
+        { name: 'image', type: 'upload', relationTo: 'media', label: L('Bild', 'Изображение') },
+        { name: 'legacy', type: 'text', label: L('Bestehendes Foto', 'Фото со старого сайта'),
           admin: { readOnly: true, condition: (_, sibling) => Boolean(sibling?.legacy), components: { Field: '@/cms/admin/LegacyImage#LegacyImage' } } },
       ],
     },
     {
-      name: 'specs', type: 'array', label: L('Technische Daten', 'Technical data'), labels: { singular: L('Angabe', 'Entry'), plural: L('Angaben', 'Entries') },
+      name: 'specs', type: 'array', label: L('Technische Daten', 'Технические данные'), labels: { singular: L('Angabe', 'Параметр'), plural: L('Angaben', 'Параметры') },
       admin: { initCollapsed: true, components: { RowLabel: '@/cms/admin/SpecRowLabel#SpecRowLabel' } },
       fields: [
         { type: 'row', fields: [
-          { name: 'key', type: 'select', required: true, label: L('Angabe', 'Entry'), options: opts(SPEC_KEYS), admin: { width: '40%' } },
-          { name: 'values', type: 'text', localized: true, label: L('Werte', 'Values'), admin: { width: '60%', description: L('Mehrere Werte mit „ · “ trennen, z. B. 9,8 mm · 1030 mm', 'Separate values with “ · ”') } },
+          { name: 'key', type: 'select', required: true, label: L('Angabe', 'Параметр'), options: opts(SPEC_KEYS), admin: { width: '40%' } },
+          { name: 'values', type: 'text', localized: true, label: L('Werte', 'Значения'), admin: { width: '60%', description: L('Mehrere Werte mit „ · “ trennen, z. B. 9,8 mm · 1030 mm', 'Несколько значений разделять « · », напр. 9,8 мм · 1030 мм') } },
         ] },
       ],
     },
-    { name: 'description', type: 'richText', localized: true, label: L('Beschreibung', 'Description') },
+    { name: 'description', type: 'richText', localized: true, label: L('Beschreibung', 'Описание') },
     {
-      name: 'accessories', type: 'array', localized: true, label: L('Zubehör (Lieferumfang)', 'Accessories (included)'), labels: { singular: L('Teil', 'Item'), plural: L('Teile', 'Items') },
+      name: 'accessories', type: 'array', localized: true, label: L('Zubehör (Lieferumfang)', 'Комплектация'), labels: { singular: L('Teil', 'Позиция'), plural: L('Teile', 'Позиции') },
       admin: { initCollapsed: true, components: { RowLabel: '@/cms/admin/AccRowLabel#AccRowLabel' } },
       fields: [
         { type: 'row', fields: [
-          { name: 'name', type: 'text', required: true, label: L('Bezeichnung', 'Name'), admin: { width: '50%' } },
-          { name: 'description', type: 'text', label: L('Beschreibung', 'Description'), admin: { width: '50%' } },
+          { name: 'name', type: 'text', required: true, label: L('Bezeichnung', 'Имя'), admin: { width: '50%' } },
+          { name: 'description', type: 'text', label: L('Beschreibung', 'Описание'), admin: { width: '50%' } },
         ] },
-        { name: 'image', type: 'upload', relationTo: 'media', label: L('Bild', 'Image') },
+        { name: 'image', type: 'upload', relationTo: 'media', label: L('Bild', 'Изображение') },
         { name: 'legacy', type: 'text', admin: { readOnly: true, condition: (_, sibling) => Boolean(sibling?.legacy), components: { Field: '@/cms/admin/LegacyImage#LegacyImage' } } },
       ],
     },
     // sidebar
-    { name: 'hidden', type: 'checkbox', defaultValue: false, label: L('Auf der Website ausblenden', 'Hide on website'), admin: { position: 'sidebar', components: { Cell: '@/cms/admin/Cells#HiddenCell' }, description: L('Gerät bleibt gespeichert, ist aber nicht sichtbar (z. B. verkauft).', 'Kept but not shown (e.g. sold).') } },
-    { name: 'slug', type: 'text', unique: true, index: true, label: 'Slug', admin: { position: 'sidebar', readOnly: true, description: L('Wird automatisch erzeugt.', 'Generated automatically.') } },
-    { name: 'pathDe', type: 'text', unique: true, index: true, label: L('Adresse DE', 'URL DE'), admin: { position: 'sidebar', description: L('Leer = automatisch. Beim Ändern wird die alte Adresse weitergeleitet.', 'Empty = automatic. Changing it redirects the old URL.') } },
-    { name: 'pathEn', type: 'text', unique: true, index: true, label: L('Adresse EN', 'URL EN'), admin: { position: 'sidebar' } },
+    { name: 'hidden', type: 'checkbox', defaultValue: false, label: L('Auf der Website ausblenden', 'Скрыть на сайте'), admin: { position: 'sidebar', components: { Cell: '@/cms/admin/Cells#HiddenCell' }, description: L('Gerät bleibt gespeichert, ist aber nicht sichtbar (z. B. verkauft).', 'Аппарат остаётся в базе, но не виден на сайте (например, продан).') } },
+    { name: 'slug', type: 'text', unique: true, index: true, label: 'Slug', admin: { position: 'sidebar', readOnly: true, description: L('Wird automatisch erzeugt.', 'Создаётся автоматически.') } },
+    { name: 'pathDe', type: 'text', unique: true, index: true, label: L('Adresse DE', 'Адрес DE'), admin: { position: 'sidebar', description: L('Leer = automatisch. Beim Ändern wird die alte Adresse weitergeleitet.', 'Пусто = автоматически. При изменении старый адрес перенаправляется на новый.') } },
+    { name: 'pathEn', type: 'text', unique: true, index: true, label: L('Adresse EN', 'Адрес EN'), admin: { position: 'sidebar' } },
   ],
 };

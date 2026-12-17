@@ -176,7 +176,7 @@ export interface InquiryFile {
   focalY?: number | null;
 }
 /**
- * Used endoscopes, processors and accessories. Changes go live on save.
+ * Gebrauchte Endoskope, Prozessoren und Zubehör. Änderungen sind nach dem Speichern sofort auf der Website.
  *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "products".
@@ -197,12 +197,12 @@ export interface Product {
   model: string;
   condition: 'Generalüberholt' | 'Sehr guter Gebrauchtzustand' | 'Guter Gebrauchtzustand';
   /**
-   * Leave empty = “Price on request”
+   * Leer lassen = „Preis auf Anfrage“
    */
   price?: number | null;
   title: string;
   /**
-   * The first photo is shown in the catalogue. Drag to reorder.
+   * Das erste Foto erscheint im Katalog. Reihenfolge per Ziehen ändern.
    */
   photos?:
     | {
@@ -222,7 +222,7 @@ export interface Product {
           | 'Lieferumfang'
           | 'Sonstiges';
         /**
-         * Separate values with “ · ”
+         * Mehrere Werte mit „ · “ trennen, z. B. 9,8 mm · 1030 mm
          */
         values?: string | null;
         id?: string | null;
@@ -253,15 +253,15 @@ export interface Product {
       }[]
     | null;
   /**
-   * Kept but not shown (e.g. sold).
+   * Gerät bleibt gespeichert, ist aber nicht sichtbar (z. B. verkauft).
    */
   hidden?: boolean | null;
   /**
-   * Generated automatically.
+   * Wird automatisch erzeugt.
    */
   slug?: string | null;
   /**
-   * Empty = automatic. Changing it redirects the old URL.
+   * Leer = automatisch. Beim Ändern wird die alte Adresse weitergeleitet.
    */
   pathDe?: string | null;
   pathEn?: string | null;
@@ -314,7 +314,7 @@ export interface Media {
   };
 }
 /**
- * Old addresses permanently (301) redirected to new ones. Maintained automatically when products are renamed or deleted.
+ * Alte Adressen, die dauerhaft (301) auf neue weiterleiten. Wird beim Ändern oder Löschen von Geräten automatisch gepflegt.
  *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "redirects".
@@ -663,11 +663,11 @@ export interface PayloadMigrationsSelect<T extends boolean = true> {
 export interface Setting {
   id: number;
   /**
-   * Off = “Price on request” everywhere.
+   * Aus = überall „Preis auf Anfrage“, auch bei Geräten mit Preis.
    */
   showPrices?: boolean | null;
   /**
-   * Empty = no bar.
+   * z. B. „Zwischen den Feiertagen geschlossen“. Leer = keine Leiste.
    */
   announcement?: string | null;
   phone: string;

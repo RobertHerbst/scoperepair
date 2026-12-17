@@ -5,7 +5,7 @@ import { postgresAdapter } from '@payloadcms/db-postgres';
 import { BoldFeature, FixedToolbarFeature, HeadingFeature, InlineToolbarFeature, ItalicFeature, LinkFeature, OrderedListFeature, ParagraphFeature, UnorderedListFeature, lexicalEditor } from '@payloadcms/richtext-lexical';
 import { vercelBlobStorage } from '@payloadcms/storage-vercel-blob';
 import { de } from '@payloadcms/translations/languages/de';
-import { en } from '@payloadcms/translations/languages/en';
+import { ru } from '@payloadcms/translations/languages/ru';
 import sharp from 'sharp';
 
 import { Users } from './cms/collections/Users';
@@ -28,9 +28,16 @@ export default buildConfig({
     avatar: 'default', // no Gravatar requests (GDPR)
     components: { graphics: { Logo: '@/cms/admin/Brand#Logo', Icon: '@/cms/admin/Brand#Icon' } },
   },
-  i18n: { supportedLanguages: { de, en }, fallbackLanguage: 'de' },
+  // interface language per user (Konto → Sprache): German for the client, Russian for Alex
+  i18n: {
+    supportedLanguages: { de, ru },
+    fallbackLanguage: 'de',
+    // the header switch changes the website content language, not the interface
+    translations: { de: { general: { locale: 'Inhaltssprache' } }, ru: { general: { locale: 'Язык контента' } } },
+  },
   localization: {
-    locales: [{ code: 'de', label: 'Deutsch' }, { code: 'en', label: 'English' }],
+    // content languages of the website (not the interface language)
+    locales: [{ code: 'de', label: { de: 'Deutsch', ru: 'Немецкий (DE)' } }, { code: 'en', label: { de: 'Englisch', ru: 'Английский (EN)' } }],
     defaultLocale: 'de',
     fallback: true,
   },
