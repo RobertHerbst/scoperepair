@@ -1,0 +1,4373 @@
+{
+ "company": {
+  "name": "scopeREPAIR GmbH",
+  "street": "Raiffeisenstraße 11",
+  "zip": "21516",
+  "city": "Müssen",
+  "country": {
+   "de": "Deutschland",
+   "en": "Germany"
+  },
+  "phone": "+49 4155 8237-331",
+  "phone_href": "tel:+4941558237331",
+  "fax": "+49 4155 8237-332",
+  "email": "info@scoperepair.de",
+  "ceo": "Maik Nissen",
+  "ceo_role": {
+   "de": "Geschäftsführer",
+   "en": "Managing Director"
+  },
+  "register": "Amtsgericht Lübeck, HRB 21027 HL",
+  "vat": "DE341101150",
+  "iso": "DIN EN ISO 9001:2015"
+ },
+ "hours": [
+  [
+   {
+    "de": "Montag – Donnerstag",
+    "en": "Monday – Thursday"
+   },
+   "08:00 – 17:00"
+  ],
+  [
+   {
+    "de": "Freitag",
+    "en": "Friday"
+   },
+   "08:00 – 14:00"
+  ]
+ ],
+ "nav": [
+  {
+   "id": "index",
+   "label": {
+    "de": "Startseite",
+    "en": "Home"
+   }
+  },
+  {
+   "id": "reparatur",
+   "label": {
+    "de": "Reparatur",
+    "en": "Repair"
+   },
+   "children": [
+    {
+     "id": "reparatur",
+     "label": {
+      "de": "Endoskop-Reparatur",
+      "en": "Endoscope repair"
+     },
+     "sub": {
+      "de": "Ablauf, Gewährleistung, FAQ",
+      "en": "Process, warranty, FAQ"
+     }
+    },
+    {
+     "id": "reparatur-auftrag",
+     "label": {
+      "de": "Abholauftrag",
+      "en": "Pick-up order"
+     },
+     "sub": {
+      "de": "Reparatur online beauftragen",
+      "en": "Order a repair online"
+     }
+    },
+    {
+     "id": "leihgeraete",
+     "label": {
+      "de": "Leihgeräte",
+      "en": "Loaner devices"
+     },
+     "sub": {
+      "de": "Weiterarbeiten während der Reparatur",
+      "en": "Keep working during the repair"
+     }
+    },
+    {
+     "id": "rechner",
+     "label": {
+      "de": "Kostenrechner",
+      "en": "Cost calculator"
+     },
+     "sub": {
+      "de": "Servicevertrag oder Reparatur nach Bedarf",
+      "en": "Service contract or repair on demand"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gebrauchte-endoskope",
+   "label": {
+    "de": "Gebrauchte Endoskope",
+    "en": "Used endoscopes"
+   },
+   "children": [
+    {
+     "id": "gebrauchte-endoskope",
+     "label": {
+      "de": "Alle Endoskope",
+      "en": "All endoscopes"
+     },
+     "query": ""
+    },
+    {
+     "id": "gebrauchte-endoskope",
+     "label": {
+      "de": "Olympus",
+      "en": "Olympus"
+     },
+     "query": "?hersteller=olympus"
+    },
+    {
+     "id": "gebrauchte-endoskope",
+     "label": {
+      "de": "Pentax",
+      "en": "Pentax"
+     },
+     "query": "?hersteller=pentax"
+    },
+    {
+     "id": "gebrauchte-endoskope",
+     "label": {
+      "de": "Fujinon",
+      "en": "Fujinon"
+     },
+     "query": "?hersteller=fujinon"
+    }
+   ]
+  },
+  {
+   "id": "ankauf",
+   "label": {
+    "de": "Ankauf",
+    "en": "Buy-back"
+   }
+  },
+  {
+   "id": "endoskopie-anlagen",
+   "label": {
+    "de": "Endoskopie-Anlagen",
+    "en": "Endoscopy systems"
+   }
+  },
+  {
+   "id": "ueber-uns",
+   "label": {
+    "de": "Über uns",
+    "en": "About us"
+   }
+  },
+  {
+   "id": "kontakt",
+   "label": {
+    "de": "Kontakt",
+    "en": "Contact"
+   }
+  }
+ ],
+ "footerCols": [
+  [
+   {
+    "de": "Leistungen",
+    "en": "Services"
+   },
+   [
+    [
+     "reparatur",
+     {
+      "de": "Endoskop-Reparatur",
+      "en": "Endoscope repair"
+     }
+    ],
+    [
+     "leihgeraete",
+     {
+      "de": "Leihgeräte",
+      "en": "Loaner devices"
+     }
+    ],
+    [
+     "gebrauchte-endoskope",
+     {
+      "de": "Gebrauchte Endoskope",
+      "en": "Used endoscopes"
+     }
+    ],
+    [
+     "ankauf",
+     {
+      "de": "Ankauf",
+      "en": "Buy-back"
+     }
+    ],
+    [
+     "endoskopie-anlagen",
+     {
+      "de": "Endoskopie-Anlagen",
+      "en": "Endoscopy systems"
+     }
+    ]
+   ]
+  ],
+  [
+   {
+    "de": "Service",
+    "en": "Service"
+   },
+   [
+    [
+     "reparatur-auftrag",
+     {
+      "de": "Abholauftrag",
+      "en": "Pick-up order"
+     }
+    ],
+    [
+     "leihgeraet-anfragen",
+     {
+      "de": "Leihgerät anfragen",
+      "en": "Request a loaner"
+     }
+    ],
+    [
+     "ankauf-anfrage",
+     {
+      "de": "Gerät verkaufen",
+      "en": "Sell a device"
+     }
+    ],
+    [
+     "rechner",
+     {
+      "de": "Kostenrechner",
+      "en": "Cost calculator"
+     }
+    ]
+   ]
+  ],
+  [
+   {
+    "de": "Unternehmen",
+    "en": "Company"
+   },
+   [
+    [
+     "ueber-uns",
+     {
+      "de": "Über uns",
+      "en": "About us"
+     }
+    ],
+    [
+     "kontakt",
+     {
+      "de": "Kontakt",
+      "en": "Contact"
+     }
+    ]
+   ]
+  ]
+ ],
+ "legalLinks": [
+  [
+   "impressum",
+   {
+    "de": "Impressum",
+    "en": "Imprint"
+   }
+  ],
+  [
+   "datenschutz",
+   {
+    "de": "Datenschutz",
+    "en": "Privacy policy"
+   }
+  ],
+  [
+   "agb",
+   {
+    "de": "AGB",
+    "en": "Terms of service"
+   }
+  ],
+  [
+   "rechtliches",
+   {
+    "de": "Text- und Bildrechte",
+    "en": "Copyright"
+   }
+  ]
+ ],
+ "T": {
+  "skip": {
+   "de": "Zum Inhalt springen",
+   "en": "Skip to content"
+  },
+  "menu": {
+   "de": "Menü",
+   "en": "Menu"
+  },
+  "close": {
+   "de": "Schließen",
+   "en": "Close"
+  },
+  "language": {
+   "de": "Sprache",
+   "en": "Language"
+  },
+  "cta_repair": {
+   "de": "Reparatur beauftragen",
+   "en": "Order a repair"
+  },
+  "cta_call": {
+   "de": "Anrufen",
+   "en": "Call"
+  },
+  "cta_contact": {
+   "de": "Kontakt aufnehmen",
+   "en": "Get in touch"
+  },
+  "cta_callback": {
+   "de": "Rückruf anfordern",
+   "en": "Request a call-back"
+  },
+  "cta_loaner": {
+   "de": "Leihgerät anfragen",
+   "en": "Request a loaner"
+  },
+  "cta_sell": {
+   "de": "Gerät verkaufen",
+   "en": "Sell a device"
+  },
+  "cta_catalog": {
+   "de": "Zum Katalog",
+   "en": "Browse the catalogue"
+  },
+  "cta_all_endoscopes": {
+   "de": "Alle Endoskope",
+   "en": "All endoscopes"
+  },
+  "cta_inquire": {
+   "de": "Anfragen",
+   "en": "Inquire"
+  },
+  "cta_more": {
+   "de": "Mehr erfahren",
+   "en": "Learn more"
+  },
+  "cta_calc": {
+   "de": "Zum Kostenrechner",
+   "en": "Open the cost calculator"
+  },
+  "next": {
+   "de": "Weiter",
+   "en": "Next"
+  },
+  "back": {
+   "de": "Zurück",
+   "en": "Back"
+  },
+  "edit": {
+   "de": "Ändern",
+   "en": "Edit"
+  },
+  "optional": {
+   "de": "optional",
+   "en": "optional"
+  },
+  "required_note": {
+   "de": "Pflichtfelder sind markiert.",
+   "en": "Required fields are marked."
+  },
+  "fill_demo": {
+   "de": "Mit Testdaten ausfüllen",
+   "en": "Fill with test data"
+  },
+  "proto_note": {
+   "de": "Prototyp: Es wird nichts gesendet. In der Live-Version geht die Anfrage per E-Mail an scopeREPAIR.",
+   "en": "Prototype: nothing is sent. In the live version the request is e-mailed to scopeREPAIR."
+  },
+  "proto_error_hint": {
+   "de": "Zum Testen des Fehlerfalls: E-Mail mit „fehler“ eingeben.",
+   "en": "To test the error state, enter an e-mail containing “error”."
+  },
+  "send_error_title": {
+   "de": "Senden fehlgeschlagen",
+   "en": "Sending failed"
+  },
+  "send_error_text": {
+   "de": "Bitte versuchen Sie es erneut oder rufen Sie uns an:",
+   "en": "Please try again or call us:"
+  },
+  "sending": {
+   "de": "Wird gesendet…",
+   "en": "Sending…"
+  },
+  "not_built": {
+   "de": "Diese Funktion ist im Prototyp nicht umgesetzt.",
+   "en": "This feature is not built in the prototype."
+  },
+  "consent": {
+   "de": "Ich habe die {link} zur Kenntnis genommen und stimme zu, dass meine Angaben zur Bearbeitung meines Anliegens an die scopeREPAIR GmbH übermittelt und dort gespeichert werden.",
+   "en": "I have read the {link} and agree that my details are sent to scopeREPAIR GmbH and stored there to process my request."
+  },
+  "privacy_link": {
+   "de": "Datenschutzerklärung",
+   "en": "privacy policy"
+  },
+  "err_required": {
+   "de": "Bitte füllen Sie dieses Feld aus.",
+   "en": "Please fill in this field."
+  },
+  "err_choose": {
+   "de": "Bitte wählen Sie eine Option.",
+   "en": "Please choose an option."
+  },
+  "err_email": {
+   "de": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+   "en": "Please enter a valid e-mail address."
+  },
+  "err_phone": {
+   "de": "Bitte geben Sie eine Telefonnummer an.",
+   "en": "Please enter a phone number."
+  },
+  "err_zip": {
+   "de": "Bitte geben Sie eine gültige PLZ an.",
+   "en": "Please enter a valid postcode."
+  },
+  "err_consent": {
+   "de": "Bitte bestätigen Sie die Datenschutzerklärung.",
+   "en": "Please accept the privacy policy."
+  },
+  "err_summary": {
+   "de": "Bitte prüfen Sie die markierten Felder.",
+   "en": "Please check the highlighted fields."
+  },
+  "f_salutation": {
+   "de": "Anrede",
+   "en": "Salutation"
+  },
+  "sal": [
+   {
+    "de": "Firma",
+    "en": "Company"
+   },
+   {
+    "de": "Frau",
+    "en": "Ms"
+   },
+   {
+    "de": "Herr",
+    "en": "Mr"
+   },
+   {
+    "de": "Divers",
+    "en": "Other"
+   }
+  ],
+  "f_company": {
+   "de": "Firma / Praxis / Klinik",
+   "en": "Company / practice / clinic"
+  },
+  "f_firstname": {
+   "de": "Vorname",
+   "en": "First name"
+  },
+  "f_lastname": {
+   "de": "Nachname",
+   "en": "Last name"
+  },
+  "f_name": {
+   "de": "Ihr Name",
+   "en": "Your name"
+  },
+  "f_email": {
+   "de": "E-Mail",
+   "en": "E-mail"
+  },
+  "f_phone": {
+   "de": "Telefon",
+   "en": "Phone"
+  },
+  "f_street": {
+   "de": "Straße und Hausnummer",
+   "en": "Street and number"
+  },
+  "f_zip": {
+   "de": "PLZ",
+   "en": "Postcode"
+  },
+  "f_city": {
+   "de": "Ort",
+   "en": "City"
+  },
+  "f_country": {
+   "de": "Land",
+   "en": "Country"
+  },
+  "f_message": {
+   "de": "Nachricht",
+   "en": "Message"
+  },
+  "f_subject": {
+   "de": "Betreff",
+   "en": "Subject"
+  },
+  "f_brand": {
+   "de": "Hersteller",
+   "en": "Manufacturer"
+  },
+  "f_type": {
+   "de": "Gerätetyp",
+   "en": "Device type"
+  },
+  "f_model": {
+   "de": "Modell",
+   "en": "Model"
+  },
+  "f_serial": {
+   "de": "Seriennummer",
+   "en": "Serial number"
+  },
+  "f_photos": {
+   "de": "Fotos",
+   "en": "Photos"
+  },
+  "f_onsite": {
+   "de": "Ansprechpartner vor Ort",
+   "en": "Contact person on site"
+  },
+  "f_notes": {
+   "de": "Hinweis für den Kurier",
+   "en": "Note for the courier"
+  },
+  "f_date": {
+   "de": "Wunschtermin",
+   "en": "Preferred date"
+  },
+  "f_time": {
+   "de": "Uhrzeit",
+   "en": "Time of day"
+  },
+  "morning": {
+   "de": "Vormittag",
+   "en": "Morning"
+  },
+  "afternoon": {
+   "de": "Nachmittag",
+   "en": "Afternoon"
+  },
+  "brand_other": {
+   "de": "Anderer Hersteller",
+   "en": "Other manufacturer"
+  },
+  "brand_other_sub": {
+   "de": "z. B. Karl Storz",
+   "en": "e.g. Karl Storz"
+  },
+  "model_not_listed": {
+   "de": "Modell nicht in der Liste",
+   "en": "Model not in the list"
+  },
+  "model_free": {
+   "de": "Modellbezeichnung",
+   "en": "Model name"
+  },
+  "model_free_ph": {
+   "de": "wie auf dem Typenschild",
+   "en": "as on the type plate"
+  },
+  "serial_hint": {
+   "de": "Steht auf dem Aufkleber am Geräteanschluss.",
+   "en": "Printed on the label at the connector."
+  },
+  "photos_drop": {
+   "de": "Fotografieren oder Dateien auswählen",
+   "en": "Take a photo or choose files"
+  },
+  "photos_hint": {
+   "de": "Bis zu 10 Fotos · JPG, PNG oder HEIC",
+   "en": "Up to 10 photos · JPG, PNG or HEIC"
+  },
+  "photo_remove": {
+   "de": "Foto entfernen",
+   "en": "Remove photo"
+  },
+  "step_of": {
+   "de": "Schritt {n} von {total}",
+   "en": "Step {n} of {total}"
+  },
+  "progress": {
+   "de": "Fortschritt",
+   "en": "Progress"
+  },
+  "summary": {
+   "de": "Ihre Angaben",
+   "en": "Your details"
+  },
+  "to_home": {
+   "de": "Zur Startseite",
+   "en": "Back to home"
+  },
+  "new_request": {
+   "de": "Neue Anfrage",
+   "en": "New request"
+  },
+  "phone_hours": {
+   "de": "Telefonisch erreichbar",
+   "en": "Phone hours"
+  },
+  "opening_hours": {
+   "de": "Öffnungszeiten",
+   "en": "Opening hours"
+  },
+  "address": {
+   "de": "Adresse",
+   "en": "Address"
+  },
+  "fax": {
+   "de": "Fax",
+   "en": "Fax"
+  },
+  "faq": {
+   "de": "Häufige Fragen",
+   "en": "Frequently asked questions"
+  },
+  "faq_more": {
+   "de": "Ihre Frage ist nicht dabei? Rufen Sie uns an:",
+   "en": "Your question isn’t listed? Call us:"
+  },
+  "breadcrumb": {
+   "de": "Brotkrumen",
+   "en": "Breadcrumb"
+  },
+  "home": {
+   "de": "Startseite",
+   "en": "Home"
+  },
+  "f_date_ph": {
+   "de": "Datum wählen",
+   "en": "Choose a date"
+  },
+  "price_on_request": {
+   "de": "Preis auf Anfrage",
+   "en": "Price on request"
+  },
+  "price_note": {
+   "de": "Richtpreis zzgl. MwSt.",
+   "en": "Guide price excl. VAT"
+  },
+  "warranty_12": {
+   "de": "12 Monate Gewährleistung",
+   "en": "12-month warranty"
+  },
+  "no_photo": {
+   "de": "Foto folgt",
+   "en": "Photo to follow"
+  },
+  "iso_cert": {
+   "de": "Zertifiziert nach DIN EN ISO 9001:2015",
+   "en": "Certified to DIN EN ISO 9001:2015"
+  },
+  "rights": {
+   "de": "Alle Rechte vorbehalten",
+   "en": "All rights reserved"
+  },
+  "toc": {
+   "de": "Inhalt",
+   "en": "Contents"
+  },
+  "legal_lang_note": {
+   "de": "",
+   "en": "This page is shown as published on scoperepair.de."
+  },
+  "mt_note": {
+   "de": "",
+   "en": ""
+  },
+  "desc_lang_note": {
+   "de": "",
+   "en": ""
+  },
+  "cookie_h": {
+   "de": "Cookies auf dieser Website",
+   "en": "Cookies on this website"
+  },
+  "cookie_t": {
+   "de": "Wir verwenden technisch notwendige Cookies, damit die Seite funktioniert. Mit Ihrer Zustimmung nutzen wir zusätzlich Statistik-Cookies, um das Angebot zu verbessern.",
+   "en": "We use technically necessary cookies so the site works. With your consent we also use statistics cookies to improve our service."
+  },
+  "cookie_all": {
+   "de": "Alle akzeptieren",
+   "en": "Accept all"
+  },
+  "cookie_min": {
+   "de": "Nur notwendige",
+   "en": "Necessary only"
+  },
+  "cookie_more": {
+   "de": "Datenschutzerklärung",
+   "en": "Privacy policy"
+  },
+  "cookie_title": {
+   "de": "Cookie-Einstellungen",
+   "en": "Cookie settings"
+  }
+ },
+ "types": {
+  "Gastroskop": {
+   "de": "Gastroskop",
+   "en": "Gastroscope"
+  },
+  "Koloskop": {
+   "de": "Koloskop",
+   "en": "Colonoscope"
+  },
+  "Bronchoskop": {
+   "de": "Bronchoskop",
+   "en": "Bronchoscope"
+  },
+  "Duodenoskop": {
+   "de": "Duodenoskop",
+   "en": "Duodenoscope"
+  },
+  "Zystoskop": {
+   "de": "Zystoskop",
+   "en": "Cystoscope"
+  },
+  "Ultraschallendoskop": {
+   "de": "Ultraschall-Endoskop",
+   "en": "Ultrasound endoscope"
+  },
+  "Prozessor/Lichtquelle": {
+   "de": "Prozessor / Lichtquelle",
+   "en": "Processor / light source"
+  },
+  "HF-Chirurgiegerät": {
+   "de": "HF-Chirurgiegerät",
+   "en": "Electrosurgical unit"
+  }
+ },
+ "typesPlural": {
+  "Gastroskop": {
+   "de": "Gastroskope",
+   "en": "Gastroscopes"
+  },
+  "Koloskop": {
+   "de": "Koloskope",
+   "en": "Colonoscopes"
+  },
+  "Bronchoskop": {
+   "de": "Bronchoskope",
+   "en": "Bronchoscopes"
+  },
+  "Duodenoskop": {
+   "de": "Duodenoskope",
+   "en": "Duodenoscopes"
+  },
+  "Zystoskop": {
+   "de": "Zystoskope",
+   "en": "Cystoscopes"
+  }
+ },
+ "conditions": {
+  "Generalüberholt": {
+   "de": "Generalüberholt",
+   "en": "Refurbished"
+  },
+  "Sehr guter Gebrauchtzustand": {
+   "de": "Sehr guter Gebrauchtzustand",
+   "en": "Very good used condition"
+  },
+  "Guter Gebrauchtzustand": {
+   "de": "Guter Gebrauchtzustand",
+   "en": "Good used condition"
+  }
+ },
+ "specLabels": {
+  "Einführschlauch": {
+   "de": "Einführungsschlauch",
+   "en": "Insertion tube"
+  },
+  "Arbeitskanal": {
+   "de": "Arbeitskanal",
+   "en": "Working channel"
+  },
+  "Abwinkelung": {
+   "de": "Abwinkelung",
+   "en": "Angulation"
+  },
+  "Optisches System": {
+   "de": "Optisches System",
+   "en": "Optical system"
+  },
+  "Kompatibilität": {
+   "de": "Kompatibilität",
+   "en": "Compatibility"
+  },
+  "Sonstiges": {
+   "de": "Sonstiges",
+   "en": "Additional information"
+  },
+  "Lieferumfang": {
+   "de": "Lieferumfang",
+   "en": "Scope of delivery"
+  }
+ },
+ "defects": [
+  [
+   "bild",
+   {
+    "de": "Bild unscharf oder dunkel",
+    "en": "Image blurred or dark"
+   },
+   {
+    "de": "Flecken, Streifen, kein Bild",
+    "en": "Spots, stripes, no image"
+   }
+  ],
+  [
+   "dicht",
+   {
+    "de": "Undicht",
+    "en": "Leaking"
+   },
+   {
+    "de": "Dichtigkeitstest nicht bestanden",
+    "en": "Leak test failed"
+   }
+  ],
+  [
+   "abw",
+   {
+    "de": "Abwinkelung schwergängig",
+    "en": "Stiff angulation"
+   },
+   {
+    "de": "Zu wenig Abwinkelung, Spiel am Rad",
+    "en": "Too little angulation, play in the wheel"
+   }
+  ],
+  [
+   "kanal",
+   {
+    "de": "Arbeitskanal verstopft",
+    "en": "Working channel blocked"
+   },
+   {
+    "de": "Instrumente gehen schwer durch",
+    "en": "Instruments pass with difficulty"
+   }
+  ],
+  [
+   "schlauch",
+   {
+    "de": "Einführungsschlauch beschädigt",
+    "en": "Insertion tube damaged"
+   },
+   {
+    "de": "Knicke, Risse, Abwinkelungsgummi",
+    "en": "Kinks, cracks, bending rubber"
+   }
+  ],
+  [
+   "sonst",
+   {
+    "de": "Sonstiges",
+    "en": "Other"
+   },
+   {
+    "de": "Bitte unten beschreiben",
+    "en": "Please describe below"
+   }
+  ]
+ ],
+ "formDeviceTypes": [
+  "Gastroskop",
+  "Koloskop",
+  "Bronchoskop",
+  "Duodenoskop",
+  "Zystoskop",
+  "Ultraschallendoskop",
+  "Untersuchungsturm",
+  "Zubehör",
+  "Sonstiges"
+ ],
+ "formDeviceTypesTr": {
+  "Untersuchungsturm": {
+   "de": "Untersuchungsturm (komplett)",
+   "en": "Endoscopy tower (complete)"
+  },
+  "Zubehör": {
+   "de": "Zubehör",
+   "en": "Accessories"
+  },
+  "Sonstiges": {
+   "de": "Sonstiges",
+   "en": "Other"
+  }
+ },
+ "contactSubjects": [
+  [
+   "beratung",
+   {
+    "de": "Beratungsanfrage",
+    "en": "Consultation"
+   }
+  ],
+  [
+   "kauf",
+   {
+    "de": "Kaufanfrage",
+    "en": "Purchase inquiry"
+   }
+  ],
+  [
+   "reparatur",
+   {
+    "de": "Reparaturanfrage",
+    "en": "Repair inquiry"
+   }
+  ],
+  [
+   "anbieten",
+   {
+    "de": "Gebrauchtes Gerät anbieten",
+    "en": "Offer a used device"
+   }
+  ],
+  [
+   "anlage",
+   {
+    "de": "Endoskopie-Anlage",
+    "en": "Endoscopy system"
+   }
+  ],
+  [
+   "sonst",
+   {
+    "de": "Sonstiges",
+    "en": "Other"
+   }
+  ]
+ ],
+ "repairSteps": [
+  {
+   "icon": "truck",
+   "t": {
+    "de": "Schadensmeldung / Abholauftrag",
+    "en": "Damage report / pick-up order"
+   },
+   "s": {
+    "de": "Sie melden den Schaden, wir holen das Gerät ab.",
+    "en": "You report the damage, we collect the device."
+   },
+   "l": {
+    "de": "Stellen Sie direkt einen Abholauftrag oder melden Sie den Schaden telefonisch oder per E-Mail. Bei sichtbaren Schäden hilft uns ein Foto. Während der Reparatur können Sie unseren Leihgeräte-Service nutzen.",
+    "en": "Place a pick-up order directly or report the damage by phone or e-mail. For visible damage, a photo helps us. During the repair you can use our loaner service."
+   },
+   "m": null
+  },
+  {
+   "icon": "search",
+   "t": {
+    "de": "Analyse",
+    "en": "Analysis"
+   },
+   "s": {
+    "de": "Detaillierte Schadensanalyse inklusive Dichtigkeitstest.",
+    "en": "Detailed damage analysis including leak test."
+   },
+   "l": {
+    "de": "Nach dem Eingang führen wir eine detaillierte Schadensanalyse durch und prüfen verschiedene Kontrollpunkte. In einigen Fällen ist eine teilweise Demontage nötig, um alle Fehlfunktionen zu finden.",
+    "en": "Once the device arrives, we carry out a detailed damage analysis and check various control points. In some cases, partial disassembly is needed to identify all malfunctions."
+   },
+   "m": null
+  },
+  {
+   "icon": "doc",
+   "t": {
+    "de": "Kostenvoranschlag",
+    "en": "Cost estimate"
+   },
+   "s": {
+    "de": "Detailliert und unverbindlich.",
+    "en": "Detailed and non-binding."
+   },
+   "l": {
+    "de": "Nach der Analyse erhalten Sie einen detaillierten, unverbindlichen Kostenvoranschlag. Wir beantworten alle Fragen zur Reparatur, damit Sie fundiert entscheiden können.",
+    "en": "After the analysis you receive a detailed, non-binding cost estimate. We answer all your questions so you can make an informed decision."
+   },
+   "m": {
+    "de": "unverbindlich",
+    "en": "non-binding"
+   }
+  },
+  {
+   "icon": "check-doc",
+   "t": {
+    "de": "Ihre Freigabe",
+    "en": "Your approval"
+   },
+   "s": {
+    "de": "Wir reparieren erst nach Ihrer Zustimmung.",
+    "en": "We only repair after you approve."
+   },
+   "l": {
+    "de": "Nach Erhalt des Kostenvoranschlags benötigen wir Ihre schriftliche Freigabe, per E-Mail oder Fax. Erst dann beginnt die Reparatur.",
+    "en": "After receiving the estimate, we need your written approval by e-mail or fax. Only then does the repair begin."
+   },
+   "m": {
+    "de": "Sie entscheiden",
+    "en": "You decide"
+   }
+  },
+  {
+   "icon": "wrench",
+   "t": {
+    "de": "Reparatur",
+    "en": "Repair"
+   },
+   "s": {
+    "de": "Nur, was wirklich defekt ist.",
+    "en": "Only what is actually broken."
+   },
+   "l": {
+    "de": "Unsere Techniker beginnen so schnell wie möglich. Bei Verfügbarkeit stellen wir ein kostenloses Leihgerät, Sie tragen nur die Versandkosten. Wir informieren Sie über den Fortschritt und die voraussichtliche Fertigstellung.",
+    "en": "Our technicians start as soon as possible. Subject to availability we provide a free loaner — you only pay shipping. We keep you updated on progress and expected completion."
+   },
+   "m": null
+  },
+  {
+   "icon": "shield",
+   "t": {
+    "de": "Ausgangskontrolle",
+    "en": "Final inspection"
+   },
+   "s": {
+    "de": "Mit dokumentiertem Prüfergebnis.",
+    "en": "With documented test results."
+   },
+   "l": {
+    "de": "Nach der Reparatur durchläuft Ihr Endoskop eine gründliche Abschlusskontrolle. Das Ergebnis erhalten Sie mit dem Gerät, es wird zusätzlich in unserem Archiv dokumentiert.",
+    "en": "After the repair, your endoscope undergoes a thorough final inspection. You receive the result with the device; it is also documented in our archive."
+   },
+   "m": {
+    "de": "Prüfprotokoll",
+    "en": "Test report"
+   }
+  },
+  {
+   "icon": "box",
+   "t": {
+    "de": "Rückversand",
+    "en": "Return shipping"
+   },
+   "s": {
+    "de": "Per Expressversand zurück zu Ihnen.",
+    "en": "Sent back by express."
+   },
+   "l": {
+    "de": "Wir senden Ihr Endoskop per Expressversand zurück. Die Rückholung eines Leihgeräts stimmen wir mit Ihnen ab, damit Sie Ihr Gerät vor dem nächsten Einsatz testen können.",
+    "en": "We send your endoscope back by express. We arrange collection of any loaner with you, so you have time to test your device before its next use."
+   },
+   "m": {
+    "de": "Express",
+    "en": "Express"
+   }
+  }
+ ],
+ "trust": [
+  [
+   "award",
+   {
+    "de": "Zertifiziert nach ISO 9001:2015",
+    "en": "ISO 9001:2015 certified"
+   }
+  ],
+  [
+   "clock",
+   {
+    "de": "Erfahrung im Team seit 2010",
+    "en": "Team experience since 2010"
+   }
+  ],
+  [
+   "shield",
+   {
+    "de": "12 Monate Gewährleistung auf Gebrauchtgeräte",
+    "en": "12-month warranty on used devices"
+   }
+  ],
+  [
+   "box",
+   {
+    "de": "Leihgeräte ab Lager",
+    "en": "Loaners from stock"
+   }
+  ]
+ ],
+ "figures": [
+  {
+   "num": "95",
+   "pre": {
+    "de": "über",
+    "en": "over"
+   },
+   "unit": "%",
+   "label": {
+    "de": "erfolgreich gelöste Schadensfälle",
+    "en": "of damage cases solved"
+   }
+  },
+  {
+   "num": "2010",
+   "pre": {
+    "de": "seit",
+    "en": "since"
+   },
+   "unit": "",
+   "label": {
+    "de": "Erfahrung im Team mit flexiblen Endoskopen",
+    "en": "team experience with flexible endoscopes"
+   }
+  },
+  {
+   "num": "12",
+   "pre": null,
+   "unit": {
+    "de": "Monate",
+    "en": "months"
+   },
+   "label": {
+    "de": "Gewährleistung auf generalüberholte Endoskope",
+    "en": "warranty on refurbished endoscopes"
+   }
+  },
+  {
+   "num": "6",
+   "pre": null,
+   "unit": {
+    "de": "Monate",
+    "en": "months"
+   },
+   "label": {
+    "de": "Gewährleistung auf jede Reparatur",
+    "en": "warranty on every repair"
+   }
+  }
+ ],
+ "P": {
+  "index": {
+   "title": {
+    "de": "Endoskop-Reparatur, Verkauf und Ankauf",
+    "en": "Endoscope repair, sales and buy-back"
+   },
+   "h1": {
+    "de": "Endoskop defekt? Wir reparieren – ohne Servicevertrag.",
+    "en": "Endoscope broken? We repair it – no service contract."
+   },
+   "lead": {
+    "de": "Unabhängiger Service für Olympus, Pentax und Fujinon. Kostenvoranschlag vor jeder Reparatur, Leihgerät auf Wunsch.",
+    "en": "Independent service for Olympus, Pentax and Fujinon. A cost estimate before every repair, a loaner on request."
+   },
+   "scenarios": [
+    {
+     "id": "reparatur-auftrag",
+     "icon": "wrench",
+     "primary": true,
+     "t": {
+      "de": "Reparatur beauftragen",
+      "en": "Order a repair"
+     },
+     "s": {
+      "de": "Abholung in wenigen Minuten beauftragen",
+      "en": "Book a pick-up in a few minutes"
+     }
+    },
+    {
+     "id": "leihgeraete",
+     "icon": "swap",
+     "t": {
+      "de": "Leihgerät anfragen",
+      "en": "Request a loaner"
+     },
+     "s": {
+      "de": "Arbeiten Sie weiter, während wir reparieren",
+      "en": "Keep working while we repair"
+     }
+    },
+    {
+     "id": "gebrauchte-endoskope",
+     "icon": "cart",
+     "t": {
+      "de": "Endoskop kaufen",
+      "en": "Buy an endoscope"
+     },
+     "s": {
+      "de": "Generalüberholt, 12 Monate Gewährleistung",
+      "en": "Refurbished, 12-month warranty"
+     }
+    },
+    {
+     "id": "ankauf",
+     "icon": "tag",
+     "t": {
+      "de": "Endoskop verkaufen",
+      "en": "Sell an endoscope"
+     },
+     "s": {
+      "de": "Auch defekt oder demontiert",
+      "en": "Even defective or disassembled"
+     }
+    }
+   ],
+   "band_t": {
+    "de": "Schnelle Hilfe bei einem Defekt?",
+    "en": "Need help with a defect fast?"
+   },
+   "band_s": {
+    "de": "Rufen Sie direkt in der Werkstatt an. Wir klären das Vorgehen am Telefon.",
+    "en": "Call the workshop directly. We’ll sort out the next steps on the phone."
+   },
+   "process_o": {
+    "de": "So läuft die Reparatur",
+    "en": "How the repair works"
+   },
+   "process_h": {
+    "de": "Sieben Schritte – und das Gerät ist wieder in Ihrer Praxis",
+    "en": "Seven steps – and the device is back in your practice"
+   },
+   "process_s": {
+    "de": "Sie wissen immer, was als Nächstes passiert. Repariert wird erst nach Ihrer Freigabe.",
+    "en": "You always know what happens next. We only repair once you approve."
+   },
+   "principle_o": {
+    "de": "Unser Prinzip",
+    "en": "Our principle"
+   },
+   "principle_h1": {
+    "de": "Wir reparieren, was kaputt ist.",
+    "en": "We repair what is broken."
+   },
+   "principle_h2": {
+    "de": "Nicht mehr.",
+    "en": "Nothing more."
+   },
+   "principle_a_o": {
+    "de": "Üblich",
+    "en": "Usual"
+   },
+   "principle_a_t": {
+    "de": "Servicevertrag",
+    "en": "Service contract"
+   },
+   "principle_a": [
+    {
+     "de": "Feste Kosten – auch wenn nichts kaputt ist",
+     "en": "Fixed costs – even when nothing is broken"
+    },
+    {
+     "de": "Bindung über die Vertragslaufzeit",
+     "en": "Tied in for the contract term"
+    },
+    {
+     "de": "Pauschalen für Leistungen, die Sie vielleicht nie brauchen",
+     "en": "Flat fees for services you may never need"
+    }
+   ],
+   "principle_b_o": {
+    "de": "Mit uns",
+    "en": "With us"
+   },
+   "principle_b": [
+    {
+     "de": "Sie zahlen nur die nötige Reparatur",
+     "en": "You only pay for the repair you need"
+    },
+    {
+     "de": "Erst der Kostenvoranschlag – Sie entscheiden",
+     "en": "Cost estimate first – you decide"
+    },
+    {
+     "de": "Kein Wartungsvertrag nötig",
+     "en": "No maintenance contract required"
+    }
+   ],
+   "principle_cta": {
+    "de": "Wie viel spart Ihre Praxis? Zum Rechner",
+    "en": "How much does your practice save? Open the calculator"
+   },
+   "used_o": {
+    "de": "Gebrauchte Endoskope",
+    "en": "Used endoscopes"
+   },
+   "used_h": {
+    "de": "Generalüberholte Endoskope ab Lager",
+    "en": "Refurbished endoscopes from stock"
+   },
+   "tradein_t": {
+    "de": "Altgerät in Zahlung geben",
+    "en": "Trade in your old device"
+   },
+   "tradein_s": {
+    "de": "Nach einer Begutachtung verrechnen wir den Restwert mit Ihrem neuen Gerät.",
+    "en": "After an assessment we credit the residual value against your new device."
+   },
+   "tradein_cta": {
+    "de": "Altgerät bewerten lassen",
+    "en": "Get your device valued"
+   },
+   "workshop_o": {
+    "de": "Werkstatt statt Callcenter",
+    "en": "A workshop, not a call centre"
+   },
+   "workshop_h": {
+    "de": "Echte Technik, echte Menschen",
+    "en": "Real technology, real people"
+   },
+   "workshop_cap1": {
+    "de": "Reparatur flexibler Endoskope",
+    "en": "Repair of flexible endoscopes"
+   },
+   "workshop_cap2": {
+    "de": "Generalüberholt und geprüft",
+    "en": "Refurbished and tested"
+   },
+   "brands_o": {
+    "de": "Hersteller und Typen",
+    "en": "Manufacturers and types"
+   },
+   "brands_h": {
+    "de": "Was wir aktuell auf Lager haben",
+    "en": "What we currently have in stock"
+   },
+   "brands_s": {
+    "de": "Geräte im Katalog nach Hersteller und Typ. Reparieren können wir alle gängigen Modelle.",
+    "en": "Devices in the catalogue by manufacturer and type. We can repair all common models."
+   },
+   "contact_h": {
+    "de": "Fragen? Rufen Sie uns direkt an.",
+    "en": "Questions? Call us directly."
+   }
+  },
+  "reparatur": {
+   "title": {
+    "de": "Endoskop-Reparatur",
+    "en": "Endoscope repair"
+   },
+   "o": {
+    "de": "Endoskop-Reparatur-Service",
+    "en": "Endoscope repair service"
+   },
+   "h1": {
+    "de": "Reparatur flexibler Endoskope für Kliniken und Praxen",
+    "en": "Flexible endoscope repair for hospitals and practices"
+   },
+   "lead": {
+    "de": "Herstellerunabhängig für Olympus, Pentax, Fujinon und Storz. Mit Kostenvoranschlag vor jeder Reparatur und 6 Monaten Gewährleistung.",
+    "en": "Manufacturer-independent for Olympus, Pentax, Fujinon and Storz. A cost estimate before every repair and a 6-month warranty."
+   },
+   "facts": [
+    [
+     "percent",
+     {
+      "de": "über 95 %",
+      "en": "over 95 %"
+     },
+     {
+      "de": "erfolgreich gelöste Schadensfälle",
+      "en": "of damage cases solved"
+     }
+    ],
+    [
+     "shield",
+     {
+      "de": "6 Monate",
+      "en": "6 months"
+     },
+     {
+      "de": "Gewährleistung auf die Reparatur",
+      "en": "warranty on the repair"
+     }
+    ],
+    [
+     "doc",
+     {
+      "de": "Prüfprotokoll",
+      "en": "Test report"
+     },
+     {
+      "de": "nach jeder Reparatur",
+      "en": "after every repair"
+     }
+    ]
+   ],
+   "intro_h": {
+    "de": "Ihr Partner für Endoskop-Reparaturen",
+    "en": "Your partner for endoscope repairs"
+   },
+   "intro": [
+    {
+     "de": "Wir bieten Reparatur, Wartung und Aufbereitung für Arztpraxen und Kliniken im In- und Ausland. Langjährige Erfahrung mit Endoskopie-Systemen und strukturierte Prozesse sorgen für eine zuverlässige Betreuung.",
+     "en": "We offer repair, maintenance and reprocessing for practices and hospitals in Germany and abroad. Years of experience with endoscopy systems and structured processes ensure reliable support."
+    },
+    {
+     "de": "Unser Fokus liegt auf wirtschaftlichen und nachhaltigen Lösungen: teure Neuanschaffungen vermeiden und die Verfügbarkeit Ihrer Geräte sichern. Dafür setzen wir geeignete, hochwertige Ersatzteile ein.",
+     "en": "Our focus is on economical and sustainable solutions: avoiding costly new purchases and keeping your devices available. We use suitable, high-quality spare parts."
+    }
+   ],
+   "process_h": {
+    "de": "Ablauf einer Endoskop-Reparatur",
+    "en": "How an endoscope repair works"
+   },
+   "loaner_t": {
+    "de": "Reibungslose Abläufe dank Leihgeräten",
+    "en": "Smooth operations thanks to loaners"
+   },
+   "loaner_s": {
+    "de": "Bei Bedarf stellen wir schnell und unkompliziert ein Leihgerät zur Verfügung – kostenlos bei Verfügbarkeit, Sie tragen nur die Versandkosten.",
+    "en": "If needed, we quickly provide a loaner – free of charge subject to availability; you only pay shipping."
+   },
+   "swap_t": {
+    "de": "Austausch statt Reparatur",
+    "en": "Replace instead of repair"
+   },
+   "swap_s": {
+    "de": "Lohnt sich eine Reparatur nicht mehr, bieten wir generalüberholte Endoskope mit 12 Monaten Gewährleistung an.",
+    "en": "If a repair is no longer worthwhile, we offer refurbished endoscopes with a 12-month warranty."
+   },
+   "call_t": {
+    "de": "Fragen zum Ablauf? Rufen Sie uns an.",
+    "en": "Questions about the process? Call us."
+   }
+  },
+  "reparatur-auftrag": {
+   "title": {
+    "de": "Abholauftrag",
+    "en": "Pick-up order"
+   },
+   "h1": {
+    "de": "Abholauftrag",
+    "en": "Pick-up order"
+   },
+   "lead": {
+    "de": "Wir prüfen Ihre Anfrage umgehend: Kommt ein Techniker zur Fehleranalyse oder holt ein Kurier das Gerät ab? Danach erhalten Sie einen Kostenvoranschlag.",
+    "en": "We review your request right away: will a technician come for analysis, or will a courier collect the device? You then receive a cost estimate."
+   },
+   "steps": [
+    {
+     "de": "Gerät",
+     "en": "Device"
+    },
+    {
+     "de": "Defekt",
+     "en": "Defect"
+    },
+    {
+     "de": "Leihgerät",
+     "en": "Loaner"
+    },
+    {
+     "de": "Abholung",
+     "en": "Pick-up"
+    },
+    {
+     "de": "Kontakt",
+     "en": "Contact"
+    },
+    {
+     "de": "Prüfen",
+     "en": "Review"
+    }
+   ],
+   "heads": [
+    [
+     {
+      "de": "Welches Gerät soll repariert werden?",
+      "en": "Which device needs repairing?"
+     },
+     {
+      "de": "Wählen Sie Hersteller, Typ und Modell. In einem Auftrag können Sie mehrere Geräte einsenden.",
+      "en": "Choose manufacturer, type and model. You can send several devices in one order."
+     }
+    ],
+    [
+     {
+      "de": "Was stimmt mit dem Gerät nicht?",
+      "en": "What is wrong with the device?"
+     },
+     {
+      "de": "Je genauer die Beschreibung, desto schneller die Diagnose. Bei sichtbaren Schäden hilft ein Foto.",
+      "en": "The more precise the description, the faster the diagnosis. For visible damage, a photo helps."
+     }
+    ],
+    [
+     {
+      "de": "Leihgerät während der Reparatur?",
+      "en": "A loaner during the repair?"
+     },
+     {
+      "de": "Kostenlos bei Verfügbarkeit, Sie tragen nur die Versandkosten.",
+      "en": "Free of charge subject to availability; you only pay shipping."
+     }
+    ],
+    [
+     {
+      "de": "Wo sollen wir das Gerät abholen?",
+      "en": "Where should we collect the device?"
+     },
+     {
+      "de": "Den Termin bestätigen wir telefonisch oder per E-Mail.",
+      "en": "We confirm the appointment by phone or e-mail."
+     }
+    ],
+    [
+     {
+      "de": "Wie erreichen wir Sie?",
+      "en": "How can we reach you?"
+     },
+     {
+      "de": "An diese Adresse senden wir den Kostenvoranschlag.",
+      "en": "We send the cost estimate to this address."
+     }
+    ],
+    [
+     {
+      "de": "Auftrag prüfen",
+      "en": "Review your order"
+     },
+     {
+      "de": "Alles korrekt? Dann senden Sie den Abholauftrag.",
+      "en": "All correct? Then send the pick-up order."
+     }
+    ]
+   ],
+   "ai_t": {
+    "de": "Fotografieren Sie das Typenschild – wir füllen alles für Sie aus",
+    "en": "Photograph the type plate – we fill in the rest"
+   },
+   "ai_s": {
+    "de": "Aufkleber am Geräteanschluss: Modell und Seriennummer",
+    "en": "Label at the connector: model and serial number"
+   },
+   "ai_btn": {
+    "de": "Fotografieren oder hochladen",
+    "en": "Take or upload a photo"
+   },
+   "ai_demo": {
+    "de": "Mit Beispiel testen",
+    "en": "Try with an example"
+   },
+   "ai_scan": {
+    "de": "KI erkennt das Typenschild…",
+    "en": "AI is reading the type plate…"
+   },
+   "ai_ok": {
+    "de": "Fertig. Bitte prüfen Sie die Daten – Sie können sie ändern.",
+    "en": "Done. Please check the details – you can edit them."
+   },
+   "ai_found": {
+    "de": "Erkannt",
+    "en": "Recognised"
+   },
+   "ai_undo": {
+    "de": "Rückgängig",
+    "en": "Undo"
+   },
+   "ai_badge": {
+    "de": "Von KI erkannt",
+    "en": "Recognised by AI"
+   },
+   "ai_note": {
+    "de": "Demo: Im Prototyp wird die Erkennung simuliert.",
+    "en": "Demo: recognition is simulated in the prototype."
+   },
+   "add_device": {
+    "de": "Weiteres Gerät hinzufügen",
+    "en": "Add another device"
+   },
+   "remove": {
+    "de": "Entfernen",
+    "en": "Remove"
+   },
+   "defects_l": {
+    "de": "Was ist Ihnen aufgefallen?",
+    "en": "What have you noticed?"
+   },
+   "multi": {
+    "de": "Mehrfachauswahl möglich",
+    "en": "Multiple choice possible"
+   },
+   "desc_l": {
+    "de": "Beschreibung",
+    "en": "Description"
+   },
+   "desc_ph": {
+    "de": "Was ist passiert? Seit wann? Bei welcher Untersuchung?",
+    "en": "What happened? Since when? During which examination?"
+   },
+   "photo_tip": {
+    "de": "Tipp: distales Ende, Einführungsschlauch und Typenschild fotografieren.",
+    "en": "Tip: photograph the distal end, insertion tube and type plate."
+   },
+   "loaner_q": {
+    "de": "Brauchen Sie ein Leihgerät?",
+    "en": "Do you need a loaner?"
+   },
+   "loaner_yes": {
+    "de": "Ja, bitte Leihgerät anfragen",
+    "en": "Yes, request a loaner"
+   },
+   "loaner_yes_s": {
+    "de": "Untersuchungen laufen ohne Unterbrechung weiter",
+    "en": "Examinations continue without interruption"
+   },
+   "loaner_no": {
+    "de": "Nein, nicht nötig",
+    "en": "No, not needed"
+   },
+   "loaner_no_s": {
+    "de": "Wir haben Ersatz in der Praxis",
+    "en": "We have a spare in the practice"
+   },
+   "loaner_panel": {
+    "de": "Wir prüfen die Verfügbarkeit für Ihr Modell und melden uns. Leihgeräte sind auf Lagerbestandsgeräte begrenzt.",
+    "en": "We check availability for your model and get back to you. Loaners are limited to devices in stock."
+   },
+   "date_hint": {
+    "de": "Mo–Fr. Wir bestätigen den Termin.",
+    "en": "Mon–Fri. We will confirm the appointment."
+   },
+   "date_ph": {
+    "de": "Datum wählen",
+    "en": "Choose a date"
+   },
+   "review_dev": {
+    "de": "Gerät",
+    "en": "Device"
+   },
+   "review_def": {
+    "de": "Defekt",
+    "en": "Defect"
+   },
+   "review_loan": {
+    "de": "Leihgerät",
+    "en": "Loaner"
+   },
+   "review_pick": {
+    "de": "Abholung",
+    "en": "Pick-up"
+   },
+   "review_contact": {
+    "de": "Kontakt",
+    "en": "Contact"
+   },
+   "review_panel": {
+    "de": "Sie erhalten zuerst einen Kostenvoranschlag. Die Reparatur beginnt erst nach Ihrer Freigabe.",
+    "en": "You receive a cost estimate first. The repair only starts after your approval."
+   },
+   "submit": {
+    "de": "Abholauftrag senden",
+    "en": "Send pick-up order"
+   },
+   "side_t": {
+    "de": "Ihr Abholauftrag",
+    "en": "Your pick-up order"
+   },
+   "side_list": [
+    {
+     "de": "Kostenvoranschlag vor jeder Reparatur",
+     "en": "Cost estimate before every repair"
+    },
+    {
+     "de": "Reparatur erst nach Freigabe",
+     "en": "Repair only after approval"
+    },
+    {
+     "de": "6 Monate Gewährleistung",
+     "en": "6-month warranty"
+    }
+   ],
+   "done_h": {
+    "de": "Abholauftrag gesendet",
+    "en": "Pick-up order sent"
+   },
+   "done_s": {
+    "de": "Vielen Dank. Wir melden uns kurzfristig, um die Abholung abzustimmen.",
+    "en": "Thank you. We will be in touch shortly to arrange the pick-up."
+   },
+   "done_next": {
+    "de": "Wie geht es weiter?",
+    "en": "What happens next?"
+   },
+   "done_steps": [
+    [
+     {
+      "de": "Terminabstimmung",
+      "en": "Scheduling"
+     },
+     {
+      "de": "Wir klären, ob ein Techniker kommt oder ein Kurier abholt.",
+      "en": "We decide whether a technician comes or a courier collects."
+     }
+    ],
+    [
+     {
+      "de": "Analyse und Kostenvoranschlag",
+      "en": "Analysis and cost estimate"
+     },
+     {
+      "de": "Detailliert und unverbindlich.",
+      "en": "Detailed and non-binding."
+     }
+    ],
+    [
+     {
+      "de": "Ihre Freigabe",
+      "en": "Your approval"
+     },
+     {
+      "de": "Erst danach reparieren wir.",
+      "en": "Only then do we repair."
+     }
+    ]
+   ]
+  },
+  "leihgeraete": {
+   "title": {
+    "de": "Leihgeräte",
+    "en": "Loaner devices"
+   },
+   "o": {
+    "de": "Leihgeräte-Service",
+    "en": "Loaner service"
+   },
+   "h1": {
+    "de": "Weiterarbeiten, während wir reparieren",
+    "en": "Keep working while we repair"
+   },
+   "lead": {
+    "de": "Bei Bedarf stellen wir Ihnen schnell und unkompliziert ein Leihgerät zur Verfügung, damit Untersuchungen in Ihrer Praxis oder Klinik nicht ausfallen.",
+    "en": "If needed, we quickly provide a loaner so examinations in your practice or hospital don’t have to be cancelled."
+   },
+   "facts": [
+    [
+     "tag",
+     {
+      "de": "Kostenlos",
+      "en": "Free of charge"
+     },
+     {
+      "de": "bei Verfügbarkeit, nur Versandkosten",
+      "en": "subject to availability, shipping only"
+     }
+    ],
+    [
+     "box",
+     {
+      "de": "Ab Lager",
+      "en": "From stock"
+     },
+     {
+      "de": "begrenzt auf Lagerbestandsgeräte",
+      "en": "limited to devices in stock"
+     }
+    ],
+    [
+     "swap",
+     {
+      "de": "Kompatibel",
+      "en": "Compatible"
+     },
+     {
+      "de": "Verfügbarkeit hängt vom Modell ab",
+      "en": "availability depends on the model"
+     }
+    ]
+   ],
+   "how_h": {
+    "de": "So funktioniert der Leihgeräte-Service",
+    "en": "How the loaner service works"
+   },
+   "how": [
+    [
+     {
+      "de": "Anfrage",
+      "en": "Request"
+     },
+     {
+      "de": "Mit dem Abholauftrag oder separat über das Formular.",
+      "en": "With the pick-up order or separately via the form."
+     }
+    ],
+    [
+     {
+      "de": "Verfügbarkeit",
+      "en": "Availability"
+     },
+     {
+      "de": "Wir prüfen, welches kompatible Gerät auf Lager ist, und melden uns.",
+      "en": "We check which compatible device is in stock and get back to you."
+     }
+    ],
+    [
+     {
+      "de": "Lieferung",
+      "en": "Delivery"
+     },
+     {
+      "de": "Das Leihgerät kommt zu Ihnen, Ihr Gerät geht in die Werkstatt.",
+      "en": "The loaner comes to you, your device goes to the workshop."
+     }
+    ],
+    [
+     {
+      "de": "Rückholung",
+      "en": "Collection"
+     },
+     {
+      "de": "Nach Rücksprache – wenn Sie Ihr repariertes Gerät getestet haben.",
+      "en": "By arrangement – once you have tested your repaired device."
+     }
+    ]
+   ],
+   "cta_h": {
+    "de": "Leihgerät für Ihr Modell anfragen",
+    "en": "Request a loaner for your model"
+   },
+   "cta_s": {
+    "de": "Zwei Minuten, fünf kurze Schritte.",
+    "en": "Two minutes, five short steps."
+   }
+  },
+  "leihgeraet-anfragen": {
+   "title": {
+    "de": "Leihgerät anfragen",
+    "en": "Request a loaner"
+   },
+   "h1": {
+    "de": "Leihgerät anfragen",
+    "en": "Request a loaner"
+   },
+   "lead": {
+    "de": "Wir prüfen die Verfügbarkeit eines kompatiblen Geräts und melden uns.",
+    "en": "We check availability of a compatible device and get back to you."
+   },
+   "steps": [
+    {
+     "de": "Gerät",
+     "en": "Device"
+    },
+    {
+     "de": "Anlass",
+     "en": "Reason"
+    },
+    {
+     "de": "Lieferung",
+     "en": "Delivery"
+    },
+    {
+     "de": "Kontakt",
+     "en": "Contact"
+    },
+    {
+     "de": "Prüfen",
+     "en": "Review"
+    }
+   ],
+   "heads": [
+    [
+     {
+      "de": "Welches Gerät brauchen Sie?",
+      "en": "Which device do you need?"
+     },
+     {
+      "de": "Das Leihgerät muss zu Ihrem Prozessor passen. Geben Sie ihn an, wenn Sie ihn kennen.",
+      "en": "The loaner must match your processor. Tell us which one if you know it."
+     }
+    ],
+    [
+     {
+      "de": "Wofür brauchen Sie das Leihgerät?",
+      "en": "Why do you need the loaner?"
+     },
+     {
+      "de": "So können wir Lieferung und Reparatur zusammen planen.",
+      "en": "This lets us plan delivery and repair together."
+     }
+    ],
+    [
+     {
+      "de": "Wohin sollen wir liefern?",
+      "en": "Where should we deliver?"
+     },
+     {
+      "de": "Den Liefertermin bestätigen wir.",
+      "en": "We will confirm the delivery date."
+     }
+    ],
+    [
+     {
+      "de": "Wie erreichen wir Sie?",
+      "en": "How can we reach you?"
+     },
+     {
+      "de": "",
+      "en": ""
+     }
+    ],
+    [
+     {
+      "de": "Anfrage prüfen",
+      "en": "Review your request"
+     },
+     {
+      "de": "Alles korrekt? Dann senden Sie die Anfrage.",
+      "en": "All correct? Then send the request."
+     }
+    ]
+   ],
+   "proc_l": {
+    "de": "Prozessor / Lichtquelle",
+    "en": "Processor / light source"
+   },
+   "proc_ph": {
+    "de": "z. B. EPK-i5000",
+    "en": "e.g. EPK-i5000"
+   },
+   "reasons": [
+    [
+     "mit",
+     {
+      "de": "Zusammen mit einem Reparaturauftrag",
+      "en": "Together with a repair order"
+     },
+     {
+      "de": "Ich beauftrage jetzt auch die Reparatur",
+      "en": "I am ordering the repair now as well"
+     }
+    ],
+    [
+     "laufend",
+     {
+      "de": "Mein Gerät ist bereits bei scopeREPAIR",
+      "en": "My device is already at scopeREPAIR"
+     },
+     {
+      "de": "Reparatur läuft schon",
+      "en": "Repair already in progress"
+     }
+    ],
+    [
+     "sonst",
+     {
+      "de": "Anderer Anlass",
+      "en": "Other reason"
+     },
+     {
+      "de": "z. B. Ausfall eines weiteren Geräts",
+      "en": "e.g. another device has failed"
+     }
+    ]
+   ],
+   "from_l": {
+    "de": "Ab wann?",
+    "en": "From when?"
+   },
+   "note_l": {
+    "de": "Hinweis",
+    "en": "Note"
+   },
+   "submit": {
+    "de": "Anfrage senden",
+    "en": "Send request"
+   },
+   "done_h": {
+    "de": "Anfrage gesendet",
+    "en": "Request sent"
+   },
+   "done_s": {
+    "de": "Vielen Dank. Wir prüfen die Verfügbarkeit und melden uns.",
+    "en": "Thank you. We are checking availability and will get back to you."
+   },
+   "review_reason": {
+    "de": "Anlass",
+    "en": "Reason"
+   },
+   "review_del": {
+    "de": "Lieferung",
+    "en": "Delivery"
+   }
+  },
+  "gebrauchte-endoskope": {
+   "title": {
+    "de": "Gebrauchte Endoskope",
+    "en": "Used endoscopes"
+   },
+   "h1": {
+    "de": "Gebrauchte Endoskope – generalüberholt und geprüft",
+    "en": "Used endoscopes – refurbished and tested"
+   },
+   "lead": {
+    "de": "Jedes Gerät wurde in unserer Werkstatt geprüft und generalüberholt, Verschleißteile wurden erneuert. Mit 12 Monaten Gewährleistung.",
+    "en": "Every device has been tested and refurbished in our workshop, with wear parts replaced. With a 12-month warranty."
+   },
+   "search_ph": {
+    "de": "Modell suchen, z. B. GIF-H190",
+    "en": "Search model, e.g. GIF-H190"
+   },
+   "f_cond": {
+    "de": "Zustand",
+    "en": "Condition"
+   },
+   "all": {
+    "de": "Alle",
+    "en": "All"
+   },
+   "reset": {
+    "de": "Filter zurücksetzen",
+    "en": "Reset filters"
+   },
+   "count": {
+    "de": "{n} Geräte",
+    "en": "{n} devices"
+   },
+   "sort": {
+    "de": "Sortieren",
+    "en": "Sort"
+   },
+   "sort_opts": [
+    [
+     "photo",
+     {
+      "de": "Mit Foto zuerst",
+      "en": "With photo first"
+     }
+    ],
+    [
+     "model",
+     {
+      "de": "Modell A–Z",
+      "en": "Model A–Z"
+     }
+    ],
+    [
+     "brand",
+     {
+      "de": "Hersteller",
+      "en": "Manufacturer"
+     }
+    ]
+   ],
+   "more": {
+    "de": "Weitere {n} anzeigen",
+    "en": "Show {n} more"
+   },
+   "empty": {
+    "de": "Für diese Filter ist aktuell nichts auf Lager.",
+    "en": "Nothing in stock for these filters right now."
+   },
+   "filters": {
+    "de": "Filter",
+    "en": "Filters"
+   },
+   "show_results": {
+    "de": "{n} Geräte anzeigen",
+    "en": "Show {n} devices"
+   },
+   "quality_h": {
+    "de": "Geprüfte Qualität für mehr Sicherheit",
+    "en": "Tested quality for more security"
+   },
+   "quality": [
+    {
+     "de": "Die Geräte waren im medizinischen Einsatz und wurden professionell gewartet.",
+     "en": "The devices were in medical use and professionally maintained."
+    },
+    {
+     "de": "Verschleißteile wurden nach dem Kauf durch scopeREPAIR vollständig erneuert.",
+     "en": "Wear parts were fully replaced by scopeREPAIR after purchase."
+    },
+    {
+     "de": "Jedes Gerät wurde technisch geprüft und generalüberholt, bevor es angeboten wird.",
+     "en": "Every device was technically tested and refurbished before being offered."
+    }
+   ]
+  },
+  "produkt": {
+   "inquiry_t": {
+    "de": "Kaufanfrage",
+    "en": "Purchase inquiry"
+   },
+   "inquiry_s": {
+    "de": "Sie erhalten ein unverbindliches Angebot per E-Mail.",
+    "en": "You will receive a non-binding offer by e-mail."
+   },
+   "tradein_cb": {
+    "de": "Ich möchte mein Altgerät in Zahlung geben",
+    "en": "I would like to trade in my old device"
+   },
+   "send": {
+    "de": "Kaufanfrage senden",
+    "en": "Send purchase inquiry"
+   },
+   "sent_t": {
+    "de": "Anfrage gesendet",
+    "en": "Inquiry sent"
+   },
+   "sent_s": {
+    "de": "Wir senden Ihnen das Angebot per E-Mail.",
+    "en": "We will send you the offer by e-mail."
+   },
+   "repair_this": {
+    "de": "Dieses Modell reparieren lassen",
+    "en": "Have this model repaired"
+   },
+   "specs": {
+    "de": "Technische Daten",
+    "en": "Technical data"
+   },
+   "device": {
+    "de": "Gerät",
+    "en": "Device"
+   },
+   "acc": {
+    "de": "Zubehör",
+    "en": "Accessories"
+   },
+   "acc_more": {
+    "de": "Weiteres Zubehör auf Anfrage.",
+    "en": "More accessories on request."
+   },
+   "desc": {
+    "de": "Beschreibung",
+    "en": "Description"
+   },
+   "related": {
+    "de": "Ähnliche Geräte",
+    "en": "Similar devices"
+   },
+   "photo_n": {
+    "de": "Foto {n} von {total}",
+    "en": "Photo {n} of {total}"
+   },
+   "prev": {
+    "de": "Vorheriges Foto",
+    "en": "Previous photo"
+   },
+   "nextp": {
+    "de": "Nächstes Foto",
+    "en": "Next photo"
+   },
+   "zoom": {
+    "de": "Foto vergrößern",
+    "en": "Enlarge photo"
+   },
+   "facts_note": {
+    "de": "Werte wie auf scopeREPAIR.de angegeben",
+    "en": "Values as stated on scopeREPAIR.de"
+   }
+  },
+  "ankauf": {
+   "title": {
+    "de": "Ankauf von Endoskopen",
+    "en": "Endoscope buy-back"
+   },
+   "o": {
+    "de": "Ankauf und Inzahlungnahme",
+    "en": "Buy-back and trade-in"
+   },
+   "h1": {
+    "de": "Sie wollen Ihr Endoskop verkaufen? Hier sind Sie richtig.",
+    "en": "Want to sell your endoscope? You’re in the right place."
+   },
+   "lead": {
+    "de": "Wir kaufen gebrauchte Endoskope – auch defekt, unvollständig oder demontiert – zu fairen Konditionen.",
+    "en": "We buy used endoscopes – even defective, incomplete or disassembled – on fair terms."
+   },
+   "points": [
+    [
+     "tool",
+     {
+      "de": "Auch defekte Geräte",
+      "en": "Defective devices too"
+     },
+     {
+      "de": "Wir bewerten jedes Gerät individuell und berücksichtigen Zustand, Reparatur- und Wartungskosten.",
+      "en": "We assess each device individually, considering condition and repair or maintenance costs."
+     }
+    ],
+    [
+     "truck",
+     {
+      "de": "Mehrere Geräte? Wir kommen vorbei",
+      "en": "Several devices? We come to you"
+     },
+     {
+      "de": "Bei mehreren Geräten prüft in der Regel einer unserer Techniker vor Ort.",
+      "en": "For several devices, one of our technicians usually inspects them on site."
+     }
+    ],
+    [
+     "swap",
+     {
+      "de": "Inzahlungnahme",
+      "en": "Trade-in"
+     },
+     {
+      "de": "Den Restwert verrechnen wir auf Wunsch mit einem generalüberholten Gerät.",
+      "en": "On request we credit the residual value against a refurbished device."
+     }
+    ]
+   ],
+   "how_h": {
+    "de": "So läuft der Ankauf",
+    "en": "How the buy-back works"
+   },
+   "how": [
+    [
+     {
+      "de": "Angaben senden",
+      "en": "Send details"
+     },
+     {
+      "de": "Hersteller, Modell, Zustand, Zubehör – und gern Fotos.",
+      "en": "Manufacturer, model, condition, accessories – and photos if possible."
+     }
+    ],
+    [
+     {
+      "de": "Bewertung",
+      "en": "Assessment"
+     },
+     {
+      "de": "Wir prüfen die Angaben und erstellen eine individuelle Einschätzung.",
+      "en": "We review the details and prepare an individual assessment."
+     }
+    ],
+    [
+     {
+      "de": "Angebot und Abwicklung",
+      "en": "Offer and handling"
+     },
+     {
+      "de": "Nach einer Einigung organisieren wir die Abholung.",
+      "en": "Once agreed, we arrange the pick-up."
+     }
+    ]
+   ],
+   "cta_h": {
+    "de": "Gerät zur Bewertung anbieten",
+    "en": "Offer a device for assessment"
+   },
+   "cta_s": {
+    "de": "Je mehr Informationen wir erhalten, desto genauer die Einschätzung.",
+    "en": "The more information we receive, the more accurate the assessment."
+   },
+   "replace_h": {
+    "de": "Wollen Sie Ihr Gerät ersetzen?",
+    "en": "Want to replace your device?"
+   },
+   "replace_s": {
+    "de": "Stöbern Sie in unserem Angebot generalüberholter Endoskope.",
+    "en": "Browse our range of refurbished endoscopes."
+   }
+  },
+  "ankauf-anfrage": {
+   "title": {
+    "de": "Gerät verkaufen",
+    "en": "Sell a device"
+   },
+   "h1": {
+    "de": "Gerät zum Ankauf anbieten",
+    "en": "Offer a device for buy-back"
+   },
+   "lead": {
+    "de": "Mehrere Geräte? Fügen Sie sie hinzu oder rufen Sie uns an – dann kommt ein Techniker zur Bewertung vor Ort.",
+    "en": "Several devices? Add them or call us – a technician will come for an on-site assessment."
+   },
+   "steps": [
+    {
+     "de": "Gerät",
+     "en": "Device"
+    },
+    {
+     "de": "Zustand",
+     "en": "Condition"
+    },
+    {
+     "de": "Preis und Fotos",
+     "en": "Price and photos"
+    },
+    {
+     "de": "Kontakt",
+     "en": "Contact"
+    },
+    {
+     "de": "Prüfen",
+     "en": "Review"
+    }
+   ],
+   "heads": [
+    [
+     {
+      "de": "Welches Gerät möchten Sie verkaufen?",
+      "en": "Which device would you like to sell?"
+     },
+     {
+      "de": "",
+      "en": ""
+     }
+    ],
+    [
+     {
+      "de": "In welchem Zustand ist das Gerät?",
+      "en": "What condition is the device in?"
+     },
+     {
+      "de": "Auch defekte oder unvollständige Geräte können einen Restwert haben.",
+      "en": "Defective or incomplete devices can still have residual value."
+     }
+    ],
+    [
+     {
+      "de": "Preisvorstellung und Fotos",
+      "en": "Price expectation and photos"
+     },
+     {
+      "de": "",
+      "en": ""
+     }
+    ],
+    [
+     {
+      "de": "Wie erreichen wir Sie?",
+      "en": "How can we reach you?"
+     },
+     {
+      "de": "",
+      "en": ""
+     }
+    ],
+    [
+     {
+      "de": "Angaben prüfen",
+      "en": "Review your details"
+     },
+     {
+      "de": "Alles korrekt? Dann senden Sie das Angebot.",
+      "en": "All correct? Then send your offer."
+     }
+    ]
+   ],
+   "qty_l": {
+    "de": "Anzahl",
+    "en": "Quantity"
+   },
+   "year_l": {
+    "de": "Baujahr",
+    "en": "Year of manufacture"
+   },
+   "cond": [
+    [
+     "ok",
+     {
+      "de": "Funktionsfähig",
+      "en": "Working"
+     },
+     {
+      "de": "im Einsatz oder eingelagert",
+      "en": "in use or stored"
+     }
+    ],
+    [
+     "def",
+     {
+      "de": "Defekt",
+      "en": "Defective"
+     },
+     {
+      "de": "bitte kurz beschreiben",
+      "en": "please describe briefly"
+     }
+    ],
+    [
+     "inc",
+     {
+      "de": "Unvollständig / demontiert",
+      "en": "Incomplete / disassembled"
+     },
+     {
+      "de": "Teile fehlen",
+      "en": "parts missing"
+     }
+    ]
+   ],
+   "defect_l": {
+    "de": "Defekt / Schaden",
+    "en": "Defect / damage"
+   },
+   "acc_l": {
+    "de": "Vorhandenes Zubehör",
+    "en": "Accessories included"
+   },
+   "price_l": {
+    "de": "Preisvorstellung",
+    "en": "Price expectation"
+   },
+   "price_hint": {
+    "de": "in Euro, netto",
+    "en": "in euros, net"
+   },
+   "submit": {
+    "de": "Angebot senden",
+    "en": "Send offer"
+   },
+   "done_h": {
+    "de": "Angebot gesendet",
+    "en": "Offer sent"
+   },
+   "done_s": {
+    "de": "Vielen Dank. Wir prüfen Ihre Angaben und melden uns mit einer Einschätzung.",
+    "en": "Thank you. We will review your details and get back to you with an assessment."
+   },
+   "review_cond": {
+    "de": "Zustand",
+    "en": "Condition"
+   },
+   "review_price": {
+    "de": "Preis und Fotos",
+    "en": "Price and photos"
+   }
+  },
+  "endoskopie-anlagen": {
+   "title": {
+    "de": "Endoskopie-Anlagen",
+    "en": "Endoscopy systems"
+   },
+   "o": {
+    "de": "Komplettlösungen",
+    "en": "Complete solutions"
+   },
+   "h1": {
+    "de": "Endoskopie-Anlagen – herstellerunabhängig geplant",
+    "en": "Endoscopy systems – planned independently of manufacturers"
+   },
+   "lead": {
+    "de": "Vom Einzelgerät bis zum kompletten Endoskopieturm: Wir finden mit Ihnen die passenden geprüften Gebrauchtgeräte und begleiten Sie bis zur Inbetriebnahme.",
+    "en": "From a single device to a complete endoscopy tower: we find the right tested used equipment with you and support you through to commissioning."
+   },
+   "parts_h": {
+    "de": "Was zu einer Anlage gehört",
+    "en": "What makes up a system"
+   },
+   "parts": [
+    {
+     "de": "Endoskope",
+     "en": "Endoscopes"
+    },
+    {
+     "de": "Videoprozessor",
+     "en": "Video processor"
+    },
+    {
+     "de": "Lichtquelle",
+     "en": "Light source"
+    },
+    {
+     "de": "Monitor",
+     "en": "Monitor"
+    },
+    {
+     "de": "Absaugpumpe",
+     "en": "Suction pump"
+    },
+    {
+     "de": "Zubehör",
+     "en": "Accessories"
+    }
+   ],
+   "steps_h": {
+    "de": "Planung und Einrichtung Ihrer Endoskopie-Einheit",
+    "en": "Planning and setting up your endoscopy unit"
+   },
+   "steps": [
+    [
+     {
+      "de": "Beratung und Planung",
+      "en": "Consulting and planning"
+     },
+     {
+      "de": "Wir analysieren Ihren Anwendungsbereich: Typen und Anzahl der Endoskope, Prozessoren, Lichtquellen, Monitore, Absaugpumpen und Zubehör.",
+      "en": "We analyse your area of application: types and number of endoscopes, processors, light sources, monitors, suction pumps and accessories."
+     }
+    ],
+    [
+     {
+      "de": "Bestellung und Terminfindung",
+      "en": "Order and scheduling"
+     },
+     {
+      "de": "Liefer- oder Montagetermin passend zu Ihrem Terminplan.",
+      "en": "A delivery or installation date that fits your schedule."
+     }
+    ],
+    [
+     {
+      "de": "Lieferung und Installation",
+      "en": "Delivery and installation"
+     },
+     {
+      "de": "Ein Techniker baut auf, verbindet die Komponenten und integriert sie in Ihre Systemlandschaft.",
+      "en": "A technician sets up, connects the components and integrates them into your system landscape."
+     }
+    ],
+    [
+     {
+      "de": "Einweisung und Schulung",
+      "en": "Instruction and training"
+     },
+     {
+      "de": "Ihr Team erhält eine Einweisung in die Technik und die hygienische Aufbereitung.",
+      "en": "Your team is trained in the equipment and its hygienic reprocessing."
+     }
+    ],
+    [
+     {
+      "de": "Reparatur, Prüfung und Wartung",
+      "en": "Repair, testing and maintenance"
+     },
+     {
+      "de": "Regelmäßige Inspektionen erkennen Probleme früh und verlängern die Lebensdauer.",
+      "en": "Regular inspections detect problems early and extend service life."
+     }
+    ]
+   ],
+   "stock_h": {
+    "de": "Prozessoren und Lichtquellen ab Lager",
+    "en": "Processors and light sources in stock"
+   },
+   "warranty": {
+    "de": "6–12 Monate Gewährleistung auf gebrauchte Anlagen",
+    "en": "6–12-month warranty on used systems"
+   },
+   "cta_h": {
+    "de": "Anlage planen lassen",
+    "en": "Have your system planned"
+   },
+   "cta_s": {
+    "de": "Wir beraten Sie herstellerunabhängig und transparent.",
+    "en": "We advise you independently and transparently."
+   },
+   "cta_btn": {
+    "de": "Beratung anfragen",
+    "en": "Request a consultation"
+   }
+  },
+  "rechner": {
+   "title": {
+    "de": "Kostenrechner",
+    "en": "Cost calculator"
+   },
+   "o": {
+    "de": "Kostenrechner",
+    "en": "Cost calculator"
+   },
+   "h1": {
+    "de": "Servicevertrag oder Reparatur nach Bedarf?",
+    "en": "Service contract or repair on demand?"
+   },
+   "lead": {
+    "de": "Tragen Sie Ihre eigenen Zahlen ein. Der Rechner vergleicht die jährlichen Kosten – ohne Annahmen von unserer Seite.",
+    "en": "Enter your own figures. The calculator compares the annual costs – without any assumptions on our side."
+   },
+   "in_h": {
+    "de": "Ihre Zahlen",
+    "en": "Your figures"
+   },
+   "fields": [
+    [
+     "devices",
+     {
+      "de": "Anzahl Endoskope",
+      "en": "Number of endoscopes"
+     },
+     {
+      "de": "Stück",
+      "en": "units"
+     },
+     {
+      "de": "",
+      "en": ""
+     }
+    ],
+    [
+     "contract",
+     {
+      "de": "Servicevertrag pro Jahr",
+      "en": "Service contract per year"
+     },
+     "€",
+     {
+      "de": "Gesamtkosten aller Verträge laut Rechnung",
+      "en": "Total of all contracts as invoiced"
+     }
+    ],
+    [
+     "repairs",
+     {
+      "de": "Reparaturen pro Jahr",
+      "en": "Repairs per year"
+     },
+     {
+      "de": "Anzahl",
+      "en": "number"
+     },
+     {
+      "de": "Ihr Durchschnitt der letzten Jahre",
+      "en": "Your average over recent years"
+     }
+    ],
+    [
+     "cost",
+     {
+      "de": "Ø Kosten je Reparatur",
+      "en": "Avg. cost per repair"
+     },
+     "€",
+     {
+      "de": "z. B. aus früheren Kostenvoranschlägen",
+      "en": "e.g. from previous estimates"
+     }
+    ]
+   ],
+   "out_h": {
+    "de": "Ergebnis pro Jahr",
+    "en": "Result per year"
+   },
+   "out_a": {
+    "de": "Servicevertrag",
+    "en": "Service contract"
+   },
+   "out_b": {
+    "de": "Reparatur nach Bedarf",
+    "en": "Repair on demand"
+   },
+   "out_diff_pos": {
+    "de": "Differenz zugunsten Reparatur nach Bedarf",
+    "en": "Difference in favour of repair on demand"
+   },
+   "out_diff_neg": {
+    "de": "Differenz zugunsten Servicevertrag",
+    "en": "Difference in favour of the service contract"
+   },
+   "out_empty": {
+    "de": "Füllen Sie alle Felder aus, um das Ergebnis zu sehen.",
+    "en": "Fill in all fields to see the result."
+   },
+   "per_device": {
+    "de": "pro Endoskop",
+    "en": "per endoscope"
+   },
+   "formula_h": {
+    "de": "So rechnet der Rechner",
+    "en": "How the calculator works"
+   },
+   "formula": [
+    {
+     "de": "Servicevertrag = Ihre jährlichen Vertragskosten.",
+     "en": "Service contract = your annual contract costs."
+    },
+    {
+     "de": "Reparatur nach Bedarf = Reparaturen pro Jahr × Ø Kosten je Reparatur.",
+     "en": "Repair on demand = repairs per year × average cost per repair."
+    },
+    {
+     "de": "Nicht berücksichtigt: Ausfallzeiten, Leihgeräte, Versand. Für eine belastbare Zahl fordern Sie einen Kostenvoranschlag an.",
+     "en": "Not included: downtime, loaners, shipping. For a reliable figure, request a cost estimate."
+    }
+   ],
+   "cta": {
+    "de": "Kostenvoranschlag anfordern",
+    "en": "Request a cost estimate"
+   },
+   "reset": {
+    "de": "Zurücksetzen",
+    "en": "Reset"
+   }
+  },
+  "ueber-uns": {
+   "title": {
+    "de": "Über uns",
+    "en": "About us"
+   },
+   "o": {
+    "de": "Über uns",
+    "en": "About us"
+   },
+   "h1": {
+    "de": "Spezialisten für Endoskope",
+    "en": "Endoscope specialists"
+   },
+   "lead": {
+    "de": "Die scopeREPAIR GmbH ist ein unabhängiger Service- und Vertriebspartner für medizinische Endoskopie-Systeme.",
+    "en": "scopeREPAIR GmbH is an independent service and sales partner for medical endoscopy systems."
+   },
+   "story": [
+    {
+     "de": "Wir sind spezialisiert auf Reparatur, Wartung, Aufbereitung und Vertrieb flexibler Endoskope sowie zugehöriger Geräte und Zubehörteile führender Hersteller wie Olympus, Pentax und Fujinon.",
+     "en": "We specialise in the repair, maintenance, reprocessing and sale of flexible endoscopes and related equipment and accessories from leading manufacturers such as Olympus, Pentax and Fujinon."
+    },
+    {
+     "de": "Erfahrung in der Endoskopie-Reparatur besteht im Team seit 2010. Dieses Know-how ist heute in der scopeREPAIR GmbH gebündelt, die 2021 aus einem zuvor im gleichen Geschäftsfeld tätigen Unternehmen hervorgegangen ist.",
+     "en": "The team has been gaining experience in endoscopy repair since 2010. This know-how is now combined in scopeREPAIR GmbH, founded in 2021 from a company previously active in the same field."
+    }
+   ],
+   "mission_h": {
+    "de": "Unsere Mission",
+    "en": "Our mission"
+   },
+   "mission": {
+    "de": "Wir unterstützen Arztpraxen und Kliniken dabei, ihre Endoskopie-Systeme wirtschaftlich und zuverlässig im Einsatz zu halten: weniger Ausfallzeiten, längere Lebensdauer der Geräte.",
+    "en": "We help practices and hospitals keep their endoscopy systems running economically and reliably: less downtime, longer device life."
+   },
+   "services_h": {
+    "de": "Unsere Leistungen",
+    "en": "Our services"
+   },
+   "services": [
+    {
+     "de": "Reparatur flexibler Endoskope",
+     "en": "Repair of flexible endoscopes"
+    },
+    {
+     "de": "Wartung und technische Überprüfung",
+     "en": "Maintenance and technical inspection"
+    },
+    {
+     "de": "Aufbereitung und Funktionsprüfung",
+     "en": "Reprocessing and function testing"
+    },
+    {
+     "de": "Verkauf geprüfter, generalüberholter Endoskope und Zubehör",
+     "en": "Sale of tested, refurbished endoscopes and accessories"
+    }
+   ],
+   "qm_h": {
+    "de": "Zertifiziertes Qualitätsmanagement",
+    "en": "Certified quality management"
+   },
+   "qm": {
+    "de": "Wir arbeiten nach DIN EN ISO 9001:2015 und sind entsprechend zertifiziert. Klare Prozesse, regelmäßige Überprüfungen und kontinuierliche Verbesserung sichern eine dauerhaft hohe Servicequalität.",
+    "en": "We work to DIN EN ISO 9001:2015 and are certified accordingly. Clear processes, regular reviews and continuous improvement ensure consistently high service quality."
+   },
+   "intl_h": {
+    "de": "National und international",
+    "en": "National and international"
+   },
+   "intl": {
+    "de": "Medizinische Einrichtungen im In- und Ausland vertrauen auf unsere fachliche Kompetenz und partnerschaftlichen Service.",
+    "en": "Medical facilities at home and abroad rely on our expertise and partnership-based service."
+   },
+   "why_h": {
+    "de": "Darum scopeREPAIR",
+    "en": "Why scopeREPAIR"
+   },
+   "why": [
+    {
+     "de": "Das Unternehmen ist jung, das Team hat langjährige Erfahrung – wir kennen uns mit Endoskopen bestens aus.",
+     "en": "The company is young, the team has years of experience – we know endoscopes inside out."
+    },
+    {
+     "de": "Wir arbeiten schnell und gründlich, damit Ihre Praxis oder Klinik so wenig wie möglich eingeschränkt ist.",
+     "en": "We work quickly and thoroughly to keep disruption to your practice or hospital to a minimum."
+    },
+    {
+     "de": "Unsere Gewährleistung auf gebrauchte und generalüberholte Geräte zeigt, wie sehr wir unserer Arbeit vertrauen.",
+     "en": "Our warranty on used and refurbished devices shows how much we trust our work."
+    },
+    {
+     "de": "Für uns zählt Ihre Zufriedenheit, nicht der Umsatz eines bestimmten Produkts oder Herstellers.",
+     "en": "What counts is your satisfaction, not sales of a particular product or manufacturer."
+    }
+   ]
+  },
+  "kontakt": {
+   "title": {
+    "de": "Kontakt",
+    "en": "Contact"
+   },
+   "o": {
+    "de": "Kontakt",
+    "en": "Contact"
+   },
+   "h1": {
+    "de": "Kontaktieren Sie uns, wir helfen Ihnen",
+    "en": "Contact us, we’re here to help"
+   },
+   "lead": {
+    "de": "Bei Fragen zu Reparaturen, sinnvollen Inspektionsintervallen oder passendem Zubehör beraten wir Sie gern – per Telefon, E-Mail oder über das Formular.",
+    "en": "For questions about repairs, sensible inspection intervals or the right accessories, we’re happy to advise – by phone, e-mail or via the form."
+   },
+   "tab_msg": {
+    "de": "Nachricht",
+    "en": "Message"
+   },
+   "tab_cb": {
+    "de": "Rückruf",
+    "en": "Call-back"
+   },
+   "cb_when": {
+    "de": "Wann passt es Ihnen?",
+    "en": "When suits you?"
+   },
+   "cb_topic": {
+    "de": "Worum geht es?",
+    "en": "What is it about?"
+   },
+   "submit": {
+    "de": "Nachricht senden",
+    "en": "Send message"
+   },
+   "submit_cb": {
+    "de": "Rückruf anfordern",
+    "en": "Request call-back"
+   },
+   "done_h": {
+    "de": "Nachricht gesendet",
+    "en": "Message sent"
+   },
+   "done_s": {
+    "de": "Vielen Dank. Wir bearbeiten Ihre Anfrage zeitnah.",
+    "en": "Thank you. We will process your request promptly."
+   },
+   "done_cb_h": {
+    "de": "Rückruf angefordert",
+    "en": "Call-back requested"
+   },
+   "done_cb_s": {
+    "de": "Wir rufen Sie zum gewünschten Zeitpunkt zurück.",
+    "en": "We will call you back at the requested time."
+   },
+   "map_h": {
+    "de": "Standort",
+    "en": "Location"
+   },
+   "map_consent": {
+    "de": "Mit dem Laden der Karte werden Daten an Google übertragen.",
+    "en": "Loading the map transfers data to Google."
+   },
+   "map_btn": {
+    "de": "Google Maps anzeigen",
+    "en": "Show Google Maps"
+   }
+  }
+ },
+ "legalTitles": {
+  "impressum": {
+   "de": "Impressum",
+   "en": "Imprint"
+  },
+  "datenschutz": {
+   "de": "Datenschutz",
+   "en": "Privacy policy"
+  },
+  "agb": {
+   "de": "AGB",
+   "en": "Terms of service"
+  },
+  "rechtliches": {
+   "de": "Text- und Bildrechte",
+   "en": "Copyright"
+  }
+ },
+ "faq": {
+  "home": {
+   "de": [
+    [
+     "Wofür steht scopeREPAIR?",
+     "Als herstellerunabhängiger Spezialist bietet scopeREPAIR die fachgerechte Reparatur, Wartung und den Vertrieb flexibler medizinischer Endoskope. Mit langjähriger Erfahrung und einem nach DIN EN ISO 9001:2015 zertifizierten Qualitätsmanagement unterstützen wir Kliniken, Krankenhäuser und Arztpraxen mit wirtschaftlichen, nachhaltigen und herstellerübergreifenden Lösungen."
+    ],
+    [
+     "Welche Endoskope repariert scopeREPAIR?",
+     "Als herstellerunabhängiger Spezialist reparieren und warten wir flexible Endoskope der führenden Marken Olympus, Pentax und Fujinon. Unser Medizintechnik-Service umfasst alle gängigen Endoskopietypen wie Gastroskope, Koloskope, Bronchoskope, Zystoskope und Duodenoskope."
+    ],
+    [
+     "Warum lohnt sich eine professionelle Endoskop-Reparatur ohne Wartungsvertrag?",
+     "Unsere Philosophie lautet: notwendige Reparaturen statt unnötiger Fixkosten. Eine fachgerechte Instandsetzung durch unsere erfahrenen Techniker verlängert die Lebensdauer Ihrer Medizintechnik, reduziert Investitionskosten und ermöglicht eine wirtschaftliche Alternative zu langfristigen Wartungsverträgen. Dabei ersetzen wir ausschließlich tatsächlich defekte Komponenten."
+    ],
+    [
+     "Bietet scopeREPAIR auch gebrauchte Endoskope an?",
+     "Unser Sortiment umfasst fachgerecht geprüfte, generalüberholte (refurbished) Endoskope sowie komplette Endoskopie-Anlagen renommierter Hersteller. Für zusätzliche Investitionssicherheit erhalten Sie beim Kauf eines gebrauchten Endoskops 12 Monate Gewährleistung."
+    ],
+    [
+     "Werden bei der Endoskop-Instandsetzung Original-Ersatzteile verwendet?",
+     "Bei jeder Endoskop-Instandsetzung verwendet scopeREPAIR ausschließlich hochwertige Ersatzteile. Dies gewährleistet eine zuverlässige Funktion, hohe Sicherheit und eine langlebige Nutzung Ihrer Medizintechnik."
+    ],
+    [
+     "Wie läuft der Reparatur-Service bei scopeREPAIR ab?",
+     "Der Ablauf ist einfach und transparent: Sie beauftragen uns über den Abholauftrag oder kontaktieren uns direkt für eine persönliche Beratung. Nach einer technischen Analyse erhalten Sie einen detaillierten Kostenvoranschlag. Die Reparatur Ihres Endoskops erfolgt erst nach Ihrer Freigabe."
+    ],
+    [
+     "Gibt es bei scopeREPAIR Leihgeräte während der Reparatur?",
+     "Ja. Um Ausfallzeiten und Einschränkungen in Ihrer Arztpraxis oder Ihrem Krankenhaus möglichst gering zu halten, stellen wir Ihnen während der Reparatur – je nach Verfügbarkeit – ein passendes Ersatzgerät aus unserem Leihgeräte-Service zur Verfügung."
+    ]
+   ],
+   "en": [
+    [
+     "What does scopeREPAIR stand for?",
+     "As a manufacturer-independent specialist, scopeREPAIR offers professional repair, maintenance, and distribution of flexible medical endoscopes. With years of experience and a quality management system certified to DIN EN ISO 9001:2015, we support hospitals, clinics, and medical practices with economical, sustainable, and cross-manufacturer solutions."
+    ],
+    [
+     "Which endoscopes does scopeREPAIR repair?",
+     "As a manufacturer-independent specialist, we repair and service flexible endoscopes from the leading brands Olympus, Pentax, and Fujinon. Our medical technology service covers all common endoscope types, including gastroscopes, colonoscopes, bronchoscopes, cystoscopes, and duodenoscopes."
+    ],
+    [
+     "Why does professional endoscope repair without a maintenance contract pay off?",
+     "Our philosophy is simple: necessary repairs instead of unnecessary fixed costs. Professional repair by our experienced technicians extends the lifespan of your medical equipment, reduces investment costs, and offers an economical alternative to long-term maintenance contracts. We only ever replace components that are actually defective."
+    ],
+    [
+     "Does scopeREPAIR also offer used endoscopes?",
+     "Our range includes professionally inspected, refurbished endoscopes as well as complete endoscopy systems from renowned manufacturers. For added investment security, you receive a 12-month warranty when purchasing a used endoscope."
+    ],
+    [
+     "Are original spare parts used for endoscope repairs?",
+     "For every endoscope repair, scopeREPAIR uses only high-quality spare parts. This ensures reliable function, high safety standards, and long-term use of your medical equipment."
+    ],
+    [
+     "How does scopeREPAIR's repair service work?",
+     "The process is simple and transparent: you can commission us via the pickup order form, or contact us directly for personal consultation. After a technical analysis, you'll receive a detailed cost estimate. Your endoscope is only repaired once you've given your approval."
+    ],
+    [
+     "Does scopeREPAIR provide loaner devices during repair?",
+     "Yes. To keep downtime and disruption in your practice or hospital to a minimum, we provide a suitable replacement device from our loaner service during the repair, subject to availability."
+    ]
+   ]
+  },
+  "repair": {
+   "de": [
+    [
+     "Wie läuft eine Endoskop-Reparatur ab?",
+     "Nach Ihrer Schadensmeldung organisieren wir auf Wunsch die Abholung Ihres Endoskops. Anschließend erfolgt eine sorgfältige Schadensanalyse inklusive Dichtigkeitstest des Geräts. Sie erhalten einen transparenten Kostenvoranschlag. Die Reparatur wird nach strengen Qualitätsstandards mit validierten Prüfverfahren durchgeführt, gefolgt von einer finalen Sicherheits- und Funktionsprüfung vor dem Rückversand."
+    ],
+    [
+     "Wie lange dauert die Reparatur eines Endoskops?",
+     "Die Reparaturdauer hängt vom Schadensbild und der Verfügbarkeit benötigter Ersatzteile ab. Nach Ihrer Freigabe beginnen unsere Techniker schnellstmöglich mit der Reparatur. Unser Ziel ist es, die Ausfallzeit Ihrer Endoskope so gering wie möglich zu halten."
+    ],
+    [
+     "Bietet scopeREPAIR einen Abholservice an?",
+     "Ja. Wir organisieren die Abholung Ihres defekten Endoskops, sodass Sie sich nicht selbst um den Versand kümmern müssen. Nach erfolgreicher Reparatur senden wir Ihr Gerät zuverlässig zurück."
+    ],
+    [
+     "Welche Gewährleistung erhalte ich auf die Reparatur?",
+     "Auf alle durchgeführten Endoskop-Reparaturen erhalten Sie 6 Monate Gewährleistung. Diese umfasst die im Rahmen der Reparatur behobenen Defekte."
+    ],
+    [
+     "Muss ich einen Wartungsvertrag abschließen?",
+     "Nein. Für eine Reparatur ist kein Wartungsvertrag erforderlich. Wir reparieren ausschließlich die tatsächlich notwendigen Komponenten – transparent, wirtschaftlich und ohne versteckte Kosten."
+    ],
+    [
+     "Erhalte ich eine Dokumentation der Reparatur?",
+     "Ja. Nach Abschluss der Reparatur wird jedes Endoskop einer umfassenden Ausgangskontrolle unterzogen. Das Prüfergebnis wird dokumentiert und gemeinsam mit dem Gerät übergeben."
+    ],
+    [
+     "Was passiert, wenn sich eine Reparatur nicht mehr lohnt?",
+     "Sollte eine Reparatur wirtschaftlich nicht sinnvoll sein, beraten wir Sie transparent über mögliche Alternativen. Auf Wunsch bieten wir Ihnen auch generalüberholte Endoskope mit 12 Monaten Gewährleistung an."
+    ],
+    [
+     "Welche Endoskope repariert scopeREPAIR?",
+     "Wir reparieren flexible Endoskope aller gängigen Hersteller. Besonders spezialisiert sind wir auf Geräte von Olympus, Pentax, Fujinon und Storz. Darüber hinaus führen wir auch Reparaturen an Endoskopen weiterer Hersteller durch."
+    ]
+   ],
+   "en": [
+    [
+     "How does an endoscope repair work?",
+     "After you report the damage, we can arrange to pick up your endoscope on request. A careful damage analysis follows, including a leak test of the device. You'll receive a transparent cost estimate. The repair is carried out to strict quality standards using validated testing procedures, followed by a final safety and function check before the device is shipped back."
+    ],
+    [
+     "How long does an endoscope repair take?",
+     "Repair time depends on the extent of the damage and the availability of the required spare parts. Once you give your approval, our technicians begin the repair as quickly as possible. Our goal is to keep the downtime of your endoscopes to a minimum."
+    ],
+    [
+     "Does scopeREPAIR offer a pickup service?",
+     "Yes. We arrange the pickup of your defective endoscope, so you don't need to handle the shipping yourself. Once the repair is complete, we reliably send your device back to you."
+    ],
+    [
+     "What warranty do I get on the repair?",
+     "You receive a 6-month warranty on all endoscope repairs we carry out. This covers the defects fixed as part of the repair."
+    ],
+    [
+     "Do I need to sign a maintenance contract?",
+     "No. A maintenance contract is not required for a repair. We only repair the components that are actually necessary — transparently, economically, and without hidden costs."
+    ],
+    [
+     "Do I receive documentation of the repair?",
+     "Yes. After the repair is complete, every endoscope undergoes a thorough final inspection. The test results are documented and handed over together with the device."
+    ],
+    [
+     "What happens if a repair is no longer worthwhile?",
+     "If a repair is not economically worthwhile, we'll advise you transparently on possible alternatives. On request, we can also offer you refurbished endoscopes with a 12-month warranty."
+    ],
+    [
+     "Which endoscopes does scopeREPAIR repair?",
+     "We repair flexible endoscopes from all common manufacturers. We specialize particularly in devices from Olympus, Pentax, Fujinon, and Storz. We also carry out repairs on endoscopes from other manufacturers."
+    ]
+   ]
+  },
+  "loaner": {
+   "de": [
+    [
+     "Kann ich während der Reparatur ein Leihgerät erhalten?",
+     "Ja. Um Ausfallzeiten in Ihrer Klinik oder Praxis zu minimieren, stellen wir während der Reparatur kompatible Leih-Endoskope zur Verfügung. Die Verfügbarkeit hängt vom jeweiligen Modell ab."
+    ],
+    [
+     "Gibt es bei scopeREPAIR Leihgeräte während der Reparatur?",
+     "Ja. Um Ausfallzeiten und Einschränkungen in Ihrer Arztpraxis oder Ihrem Krankenhaus möglichst gering zu halten, stellen wir Ihnen während der Reparatur – je nach Verfügbarkeit – ein passendes Ersatzgerät aus unserem Leihgeräte-Service zur Verfügung."
+    ]
+   ],
+   "en": [
+    [
+     "Can I get a loaner device during the repair?",
+     "Yes. To minimize downtime in your clinic or practice, we provide compatible loaner endoscopes during the repair. Availability depends on the specific model."
+    ],
+    [
+     "Does scopeREPAIR provide loaner devices during repair?",
+     "Yes. To keep downtime and disruption in your practice or hospital to a minimum, we provide a suitable replacement device from our loaner service during the repair, subject to availability."
+    ]
+   ]
+  },
+  "used": {
+   "de": [
+    [
+     "Was versteht man unter einem generalüberholten (refurbished) Endoskop?",
+     "Ein generalüberholtes Endoskop wurde zuvor im medizinischen Einsatz verwendet und anschließend von unseren Technikern umfassend geprüft, instandgesetzt und technisch überarbeitet. Verschleißteile werden ersetzt und jedes Gerät vor dem Verkauf sorgfältig getestet."
+    ],
+    [
+     "Sind gebrauchte Endoskope von scopeREPAIR sicher und geprüft?",
+     "Ja. Alle von uns angebotenen gebrauchten Endoskope durchlaufen einen mehrstufigen Aufbereitungsprozess. Jedes Gerät wird technisch und optisch generalüberholt sowie umfassend auf Funktionalität und Einsatzfähigkeit geprüft."
+    ],
+    [
+     "Erhalte ich eine Gewährleistung auf gebrauchte Endoskope?",
+     "Ja. Auf alle generalüberholten Endoskope erhalten Sie 12 Monate Gewährleistung. Damit bieten wir Praxen und Kliniken zusätzliche Investitionssicherheit beim Kauf refurbished Medizintechnik."
+    ],
+    [
+     "Können gebrauchte Endoskope in bestehende Praxis-Systeme integriert werden?",
+     "Ja. Wir prüfen die Kompatibilität zu Ihrer vorhandenen Endoskopie-Ausstattung und beraten Sie bei der Auswahl passender Endoskope und Systemkomponenten. Dadurch lassen sich unnötige Folgekosten vermeiden."
+    ],
+    [
+     "Kann ich auch komplette Endoskopie-Anlagen kaufen?",
+     "Ja. Neben einzelnen Endoskopen bieten wir komplette Endoskopie-Systeme an, individuell abgestimmt auf Ihre Anforderungen. Dazu gehören beispielsweise Endoskope, Videoprozessoren, Lichtquellen, Monitore und Zubehör."
+    ],
+    [
+     "Kauft scopeREPAIR auch gebrauchte Endoskope oder Altgeräte an?",
+     "Ja. Wir kaufen gebrauchte, ältere oder defekte Endoskope an oder nehmen diese in Zahlung. Damit unterstützen wir Kliniken und Arztpraxen bei der Modernisierung ihres Geräteparks."
+    ]
+   ],
+   "en": [
+    [
+     "What is a refurbished endoscope?",
+     "A refurbished endoscope has previously been used in medical practice and was then thoroughly inspected, repaired, and technically reworked by our technicians. Worn parts are replaced, and every device is carefully tested before sale."
+    ],
+    [
+     "Are scopeREPAIR's used endoscopes safe and tested?",
+     "Yes. All the used endoscopes we offer go through a multi-stage refurbishment process. Every device is technically and visually overhauled, and thoroughly tested for function and operational readiness."
+    ],
+    [
+     "Do I get a warranty on used endoscopes?",
+     "Yes. You receive a 12-month warranty on all refurbished endoscopes. This gives practices and clinics added investment security when purchasing refurbished medical equipment."
+    ],
+    [
+     "Can used endoscopes be integrated into existing practice systems?",
+     "Yes. We check compatibility with your existing endoscopy setup and advise you on choosing suitable endoscopes and system components. This helps you avoid unnecessary follow-up costs."
+    ],
+    [
+     "Can I also buy complete endoscopy systems?",
+     "Yes. In addition to individual endoscopes, we offer complete endoscopy systems tailored to your needs. These include, for example, endoscopes, video processors, light sources, monitors, and accessories."
+    ],
+    [
+     "Does scopeREPAIR also buy used or old endoscopes?",
+     "Yes. We purchase used, older, or defective endoscopes, or accept them in part-exchange. This helps clinics and medical practices modernize their equipment."
+    ]
+   ]
+  },
+  "buy": {
+   "de": [
+    [
+     "Welche Endoskope kauft scopeREPAIR an?",
+     "Wir kaufen gebrauchte flexible Endoskope und Endoskopietechnik verschiedener Hersteller an. Dazu gehören insbesondere Geräte von Olympus, Pentax, Fujinon und Storz sowie passende Komponenten wie Videoprozessoren, Lichtquellen und Zubehör."
+    ],
+    [
+     "Kauft scopeREPAIR auch defekte oder nicht mehr einsatzfähige Endoskope an?",
+     "Ja. Auch defekte, ältere oder unvollständige Endoskope können für uns interessant sein. Wir bewerten jedes Gerät individuell unter Berücksichtigung von Zustand, Modell, Reparaturaufwand und vorhandenen Komponenten."
+    ],
+    [
+     "Welche Geräte kann ich bei scopeREPAIR verkaufen?",
+     "Neben flexiblen Endoskopen kaufen wir auch weitere Komponenten der Endoskopietechnik an, beispielsweise Videoprozessoren, Lichtquellen, Monitore, Endoskopiewagen, Absaugpumpen und Zubehör."
+    ],
+    [
+     "Wie wird der Wert meines gebrauchten Endoskops ermittelt?",
+     "Die Bewertung erfolgt anhand verschiedener Faktoren wie Hersteller, Modell, technischem Zustand, Alter, Ausstattung, Zubehör und möglichem Aufbereitungsaufwand. Dadurch können wir den tatsächlichen Marktwert Ihres Geräts realistisch einschätzen."
+    ],
+    [
+     "Kann ich mehrere Endoskope oder eine komplette Geräteausstattung verkaufen?",
+     "Ja. Wenn Sie mehrere Geräte oder einen kompletten Endoskopie-Bestand verkaufen möchten, prüfen wir gerne Ihre gesamte Ausstattung. Bei größeren Gerätebeständen kann eine Bewertung direkt vor Ort erfolgen."
+    ],
+    [
+     "Kann ich mein altes Endoskop gegen ein anderes Gerät eintauschen?",
+     "Ja. Im Rahmen einer Modernisierung Ihres Geräteparks prüfen wir auch Möglichkeiten einer Inzahlungnahme. So können Sie den Wert Ihrer vorhandenen Medizintechnik beim Kauf eines generalüberholten Geräts berücksichtigen lassen."
+    ]
+   ],
+   "en": [
+    [
+     "Which endoscopes does scopeREPAIR purchase?",
+     "We purchase used flexible endoscopes and endoscopy equipment from various manufacturers. This includes, in particular, devices from Olympus, Pentax, Fujinon, and Storz, as well as matching components such as video processors, light sources, and accessories."
+    ],
+    [
+     "Does scopeREPAIR also buy defective or no longer functional endoscopes?",
+     "Yes. Defective, older, or incomplete endoscopes can also be of interest to us. We assess each device individually, taking into account its condition, model, repair effort, and existing components."
+    ],
+    [
+     "What devices can I sell to scopeREPAIR?",
+     "In addition to flexible endoscopes, we also purchase other endoscopy equipment components, such as video processors, light sources, monitors, endoscopy carts, suction pumps, and accessories."
+    ],
+    [
+     "How is the value of my used endoscope determined?",
+     "The valuation is based on various factors such as manufacturer, model, technical condition, age, equipment, accessories, and any refurbishment effort required. This allows us to realistically assess the true market value of your device."
+    ],
+    [
+     "Can I sell multiple endoscopes or an entire equipment inventory?",
+     "Yes. If you'd like to sell multiple devices or an entire endoscopy inventory, we're happy to review your full equipment. For larger inventories, an on-site assessment can be arranged."
+    ],
+    [
+     "Can I trade in my old endoscope for another device?",
+     "Yes. As part of modernizing your equipment, we also offer trade-in options. This lets you factor in the value of your existing medical equipment when purchasing a refurbished device."
+    ]
+   ]
+  },
+  "systems": {
+   "de": [
+    [
+     "Was umfasst eine Endoskopie-Anlage?",
+     "Eine Endoskopie-Anlage besteht aus allen Komponenten, die für eine professionelle endoskopische Untersuchung erforderlich sind. Dazu gehören unter anderem Videoprozessor, Lichtquelle, Monitor, flexible Endoskope sowie das passende Zubehör. Gerne stellen wir Ihnen ein individuell auf Ihre Anforderungen abgestimmtes System zusammen."
+    ],
+    [
+     "Sind gebrauchte Endoskopie-Anlagen eine zuverlässige Alternative zu Neugeräten?",
+     "Ja. Alle Endoskopie-Anlagen werden technisch geprüft und vor der Auslieferung umfassend getestet. Sie bieten eine wirtschaftliche Alternative zu Neugeräten und erfüllen hohe Qualitätsstandards."
+    ],
+    [
+     "Erhalte ich eine Gewährleistung auf generalüberholte Endoskopie-Anlagen?",
+     "Ja. Auf unsere gebrauchten Endoskopie-Anlagen erhalten Sie 6-12 Monate Gewährleistung. So profitieren Sie von zusätzlicher Investitionssicherheit und einer zuverlässigen Lösung für Ihren Praxis- oder Klinikbetrieb."
+    ],
+    [
+     "Können vorhandene Endoskope in eine neue Endoskopie-Anlage integriert werden?",
+     "In vielen Fällen ja. Wir prüfen die Kompatibilität Ihrer vorhandenen Endoskope und Systemkomponenten und beraten Sie bei der optimalen Integration in eine neue oder bestehende Endoskopie-Anlage."
+    ],
+    [
+     "Unterstützt scopeREPAIR bei der Planung einer Endoskopie-Anlage?",
+     "Ja. Wir beraten Sie herstellerunabhängig und entwickeln gemeinsam mit Ihnen eine maßgeschneiderte Lösung – von der Auswahl einzelner Komponenten bis zur kompletten Ausstattung Ihrer Endoskopie-Einheit."
+    ],
+    [
+     "Bietet scopeREPAIR auch Installation und Einweisung an?",
+     "Ja. Auf Wunsch übernehmen wir die fachgerechte Installation, Inbetriebnahme und Einweisung Ihres medizinischen Fachpersonals, damit Ihre Endoskopie-Anlage schnell und sicher einsatzbereit ist."
+    ]
+   ],
+   "en": [
+    [
+     "What does an endoscopy system include?",
+     "An endoscopy system consists of all the components required for a professional endoscopic examination. These include, among others, a video processor, light source, monitor, flexible endoscopes, and the appropriate accessories. We're happy to put together a system tailored specifically to your requirements."
+    ],
+    [
+     "Are used endoscopy systems a reliable alternative to new devices?",
+     "Yes. All endoscopy systems are technically inspected and thoroughly tested before delivery. They offer an economical alternative to new devices while still meeting high quality standards."
+    ],
+    [
+     "Do I get a warranty on refurbished endoscopy systems?",
+     "Yes. You receive a 6-12 month warranty on our used endoscopy systems. This gives you added investment security and a reliable solution for your practice or clinic operations."
+    ],
+    [
+     "Can existing endoscopes be integrated into a new endoscopy system?",
+     "In many cases, yes. We check the compatibility of your existing endoscopes and system components, and advise you on the best way to integrate them into a new or existing endoscopy system."
+    ],
+    [
+     "Does scopeREPAIR support planning an endoscopy system?",
+     "Yes. We provide manufacturer-independent advice and work with you to develop a tailored solution — from selecting individual components to fully equipping your endoscopy unit."
+    ],
+    [
+     "Does scopeREPAIR also offer installation and training?",
+     "Yes. On request, we handle the professional installation, commissioning, and training of your medical staff, so your endoscopy system is ready for use quickly and safely."
+    ]
+   ]
+  }
+ },
+ "legal": {
+  "impressum": {
+   "de": [
+    [
+     "h1",
+     "Impressum"
+    ],
+    [
+     "p",
+     "Kontakt & Pflichtangaben"
+    ],
+    [
+     "h3",
+     "scopeREPAIR GmbH"
+    ],
+    [
+     "p",
+     "Raiffeisenstraße 11 21516 Müssen Deutschland"
+    ],
+    [
+     "p",
+     "Maik Nissen"
+    ],
+    [
+     "p",
+     "E-Mail: info (at) scoperepair.de Web: https://www.scoperepair.de"
+    ],
+    [
+     "p",
+     "Registergericht: Amtsgericht Lübeck Registernummer: HRB 21027 HL"
+    ],
+    [
+     "p",
+     "Zuständiges Finanzamt: Ratzeburg USt-Id: DE341101150"
+    ],
+    [
+     "p",
+     "scopeREPAIR GmbH"
+    ]
+   ],
+   "en": [
+    [
+     "h1",
+     "Company infor­mations"
+    ],
+    [
+     "p",
+     "Mandatory information"
+    ],
+    [
+     "h3",
+     "scopeREPAIR GmbH"
+    ],
+    [
+     "p",
+     "Raiffeisenstraße 11 21516 Müssen Deutschland"
+    ],
+    [
+     "p",
+     "Maik Nissen"
+    ],
+    [
+     "p",
+     "E-Mail: info (at) scoperepair.de Web: https://www.scoperepair.de"
+    ],
+    [
+     "p",
+     "Registry court: District courtLübeck Register number: HRB 21027 HL"
+    ],
+    [
+     "p",
+     "Local tax office: Ratzeburg USt-Id: DE341101150"
+    ],
+    [
+     "p",
+     "scopeREPAIR GmbH"
+    ]
+   ]
+  },
+  "datenschutz": {
+   "de": [
+    [
+     "h1",
+     "Daten­schutz­erklärung"
+    ],
+    [
+     "p",
+     "Welche und wie wir Daten erheben"
+    ],
+    [
+     "p",
+     "Auf dieser Seite informieren wir Sie in welcher Weise, in welchem Umfang und wofür wir personenbezogene Daten bei der Nutzung dieser Webseite erheben. In keinem Fall werden Daten an Dritte weitergegeben!"
+    ],
+    [
+     "h3",
+     "Verant­wortliche Stelle"
+    ],
+    [
+     "p",
+     "scopeREPAIR GmbH Raiffeisenstraße 11 21516 Müssen Deutschland"
+    ],
+    [
+     "h4",
+     "Zweck der Speicherung personen­bezogener Daten"
+    ],
+    [
+     "p",
+     "Durch die Nutzung der Webseite werden Daten von Ihren Webbrowser (Firefox, Internet Explorer, Chrome, Safari etc.) an den Webserver übermittelt. Hierbei werden in der Regel die IP-Adresse, Datum und Uhrzeit, URL der aufgerufenen Seite, zugreifende Client-Kennung (Browser-Version, Betriebssystem, Plug-Ins, etc.) sowie HTTP-Status der Anfrage abgespeichert. Es handelt sich um Daten, die für den Serverbetrieb der Webseite durch den Hosting-Dienstleister zur technischen Analyse sowie zur Auswertung der Besucherzahlen erhoben werden. Diese Daten werden nach drei Monaten durch den Hosting-Dienstleister gelöscht."
+    ],
+    [
+     "p",
+     "Ihre Daten werden nicht verkauft, vermietet oder in anderer Weise Dritten zur Verfügung gestellt. Übermittlungen aufgrund staatlicher Anordnungen und Gesetzen erfolgen nur im Rahmen nationaler Vorschriften."
+    ],
+    [
+     "h4",
+     "Daten­verarbeitung durch Kontakt­aufnahme"
+    ],
+    [
+     "p",
+     "Sofern Sie uns per E-Mail, Telefon, Post oder andere Wege kontaktieren, werden Daten übermittelt. Diese Daten werden nur für dem Ihren Anliegen entsprechenden Zweck verwendet. Nach Art. 6 Abs. 1 Satz 1 lit. a) DSGVO erteilen Sie uns mit dem Kontakt die freiwillige Einwilligung zur Verarbeitung. Diese Einwilligung können Sie jederzeit nach Art. 7 Abs. 3 DSGVO widerrufen."
+    ],
+    [
+     "h4",
+     "Kontakt­aufnahmeformular"
+    ],
+    [
+     "p",
+     "Mit unserem Kontaktformular erheben wir Ihre Kontaktdaten, wie Name, Telefonnummer, E-Mail-Adresse und Grund des Anliegens. Diese Daten werden ausschließlich zur Kontaktaufnahme sowie Bearbeitung Ihres Anliegens durch unser Unternehmen gespeichert und verarbeitet."
+    ],
+    [
+     "h4",
+     "SSL-Verschlüsselung"
+    ],
+    [
+     "p",
+     "Wir legen sehr großen Wert auf den Schutz Ihrer Daten, daher verschlüsseln wir den Transport der Daten mit Ihnen als Webseiten-Nutzer mittels SSL."
+    ],
+    [
+     "h3",
+     "Legitimierung der Daten­verarbeitung"
+    ],
+    [
+     "p",
+     "Die Datenverarbeitung erfolgt nach Art. 6 Abs. 1 Satz 1 lit. f) DSGVO zu oben genannten Zwecken."
+    ],
+    [
+     "h4",
+     "Google Maps"
+    ],
+    [
+     "p",
+     "Zur Darstellung von Karten auf unserer Webseite verwenden wir Google Maps. Dieser Dienst wird von Google (Google Inc., 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA) betrieben. Nähere Informationen zu der Verwendung der Daten durch Google sowie der Datenschutzerklärung finden Sie unter: https://maps.google.com/help/terms_maps.html"
+    ],
+    [
+     "h3",
+     "Ihre Betroffenen­rechte"
+    ],
+    [
+     "h4",
+     "Auskunftsrecht gemäß Art. 15 DSGVO"
+    ],
+    [
+     "p",
+     "Sie können jederzeit Auskunft über die von uns erhobenen und verarbeiteten Daten bezüglich Ihrer Person verlangen. Hierzu gehört der Verarbeitungszweck, die Kategorie der Daten, die Empfänger sowie die Kategorien von Empfängern Ihrer Daten, die Dauer der Speicherung, das Bestehen eines Rechts auf Berichtigung oder Löschung, Beschwerderechts gegenüber Behörden, Herkunft der Daten, Bestehen einer automatisierten Entscheidungsfindung einschließlich Profiling gemäß Artikel 22 Absätze 1 und 4"
+    ],
+    [
+     "h4",
+     "Recht auf Berichtigung gemäß Art. 16 DSGVO"
+    ],
+    [
+     "p",
+     "Sie können von uns die Berichtigung von unrichtigen oder unvollständigen Daten verlangen, die wir selbstverständlich unverzüglich durchführen."
+    ],
+    [
+     "h4",
+     "Recht auf Löschung gemäß Art. 17 DSGVO"
+    ],
+    [
+     "p",
+     "Sie können von uns verlangen, dass wir Ihre personenbezogenen Daten löschen, soweit dies nicht anderen Interessen gemäß Abs. 3 entgegen steht. Das Recht auf Löschung besteht nicht, wenn folgende Gründe entgegen stehen: Recht auf freie Meinungsäußerung und Information, Erfüllung von rechtlichen Verpflichtungen, Gründe des öffentlichen Interesses im Bereich der öffentlichen Gesundheit, im öffentlichen Interesse liegende Archivzwecke, wissenschaftliche oder historische Zwecke gemäß Art. 89 Abs. 1 oder zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen."
+    ],
+    [
+     "h4",
+     "Recht auf Einschränkung der Verarbeitung gemäß Art. 18 DSGVO"
+    ],
+    [
+     "p",
+     "Soweit Sie die Richtigkeit der personenbezogenen Daten bestreiten, können Sie die Einschränkung der Verarbeitung für die Dauer der Prüfung durch uns verlangen. Dieses Recht besteht auch, soweit Sie die Löschung der Daten ablehnen, soweit dies für die Ausübung oder Verteidigung von Rechtsansprüchen benötigt werden oder Sie Einspruch zur Verarbeitung der Daten eingelegt haben, solange noch nicht feststeht, ob die berechtigten Gründe des Verantwortlichen der Datenverarbeitung gegenüber Ihnen überwiegen."
+    ],
+    [
+     "h4",
+     "Recht auf Übertragung gemäß Art. 20 DSGVO"
+    ],
+    [
+     "h4",
+     "Widerspruchs­recht gemäß Art. 21 DSGVO"
+    ],
+    [
+     "p",
+     "Gemäß Abs. 1 können Sie Ihre Einwilligung zur Datenverarbeitung jederzeit widerrufen. Auch gegen Direktwerbung durch uns nach Abs. 2 können Sie widersprechen. Hierzu genügt eine E-Mail an info@scoperepair.de"
+    ],
+    [
+     "p",
+     "Außerdem können Sie gemäß Art. 77 DS-GVO jederzeit bei der zuständigen Aufsichtsbehörde für Datenschutz Beschwerde einreichen:"
+    ],
+    [
+     "p",
+     "Unabhängiges Landeszentrum für Datenschutz Schleswig-Holstein Holstenstraße 98 24103 Kiel Telefon: 04 31/988-12 00 Telefax: 04 31/988-12 23 E-Mail: mail@datenschutzzentrum.de"
+    ]
+   ],
+   "en": [
+    [
+     "h1",
+     "Privacy policy"
+    ],
+    [
+     "p",
+     "What and how we process data"
+    ],
+    [
+     "p",
+     "On this page we inform you in what way, to what extent and for what purpose we collect personal data when you use this website. In no case your data will be passed on to third parties!"
+    ],
+    [
+     "h3",
+     "Respon­sibility"
+    ],
+    [
+     "p",
+     "scopeREPAIR GmbH Raiffeisenstraße 11 21516 Müssen Germany"
+    ],
+    [
+     "h4",
+     "Purpose of storing personal data"
+    ],
+    [
+     "p",
+     "When you use this website, data is transmitted from your webbrowser (Firefox, Internet Explorer, Chrome, Safari, etc.) to the webserver. On this accasion usually your IP address, connection date and time, URL of the page called, accessing client ID (browser version, operating system, plug-ins, etc.) and HTTP status of the request are saved. This data is collected for the server-operation of the website by the host-provider, for technical analysis and for evaluating the number of visitors. This data will be deleted by the host-provider after three months."
+    ],
+    [
+     "p",
+     "Your data will not be sold, rented or made available to third parties. Data-transfers based on governmental orders and laws are only made within the framework of national regulations."
+    ],
+    [
+     "h4",
+     "Data processing by making contact"
+    ],
+    [
+     "p",
+     "If you contact us by email, telephone, post or other media, data will be transmitted. This data will only be used for the purpose corresponding to your request. According to Art. 6 Para. 1 Clause 1 lit. a) GDPR, you give us your voluntary consent to processing by contacting us. You can revoke this consent at any time in accordance with Art. 7 Paragraph 3 GDPR."
+    ],
+    [
+     "h4",
+     "Contact form"
+    ],
+    [
+     "p",
+     "We use our contact form to collect your contact details such as your name, telephone number, email address and the reason for your request. These data are only stored and processed by our company for the purpose of establishing contact and processing your request."
+    ],
+    [
+     "h4",
+     "SSL encryption"
+    ],
+    [
+     "p",
+     "We attach great importance to the protection of your data, which is why we encrypt the data transport using SSL."
+    ],
+    [
+     "h3",
+     "Legitimation of data processing"
+    ],
+    [
+     "p",
+     "The data processing takes place in accordance with Art. 6 Para. 1 Clause 1 lit. f) GDPR for the above-mentioned purposes."
+    ],
+    [
+     "h4",
+     "Google Maps"
+    ],
+    [
+     "p",
+     "We use Google Maps to display maps on our website. This service is operated by Google (Google Inc., 1600 Amphitheater Parkway, Mountain View, CA 94043, USA). For more information on Google’s use of the data and their privacy policy visit: https://maps.google.com/help/terms_maps.html"
+    ],
+    [
+     "h3",
+     "Affected rights"
+    ],
+    [
+     "h4",
+     "Right to information in accordance with Art. 15 GDPR"
+    ],
+    [
+     "p",
+     "You can request information about your personal data we have collected and processed at any time. This includes the processing purpose, the data-category, the recipients and the categories of recipients, the duration of storage, the existence of a right to correction or deletion, the right to complain to authorities, origin of the data, existence of automated decision-making including profiling in accordance with Article 22 paragraphs 1 and 4"
+    ],
+    [
+     "h4",
+     "Right to correction in accordance with Art. 16 GDPR"
+    ],
+    [
+     "p",
+     "You can ask us to correct incorrect or incomplete data, which we will of course carry out immediately."
+    ],
+    [
+     "h4",
+     "Right to erasure in accordance with Art. 17 GDPR"
+    ],
+    [
+     "p",
+     "You can request the deletion of your personal data, implied that this does not conflict with other interests in accordance with Paragraph 3. The right of erasure does not exist if the following reasons conflict: right to freedom of expression and information, fulfillment of legal obligations, reasons of public interest in the field of public health, archiving purposes in the public interest, scientific or historical purposes according to Art. 89 paragraph 1 or for the establishment, exercise or defense of legal claims."
+    ],
+    [
+     "h4",
+     "Right to restriction of processing in accordance with Art. 18 GDPR"
+    ],
+    [
+     "p",
+     "If you dispute the accuracy of the personal data, you can request that we restrict processing for the duration of the review. This right also exists if you refuse the deletion of the data, if this is required for the exercise or defense of legal claims or you have objected to the processing of the data, as long as it is not yet certain whether the legitimate reasons of the person responsible for the data processing outweigh you."
+    ],
+    [
+     "h4",
+     "Right to transfer according to Art. 20 GDPR"
+    ],
+    [
+     "p",
+     "You are entitled to receive your personal data in a structured, common and machine-readable format. You can also request that we transfer this data to a third party."
+    ],
+    [
+     "h4",
+     "Right of objection in accordance with Art. 21 GDPR"
+    ],
+    [
+     "p",
+     "According to Paragraph 1, you can revoke your consent to data processing at any time. You can also object to direct mail from us under Paragraph 2. For this purpose, an email to info@sr.ontola.de is sufficient"
+    ],
+    [
+     "p",
+     "You can also submit a complaint to the competent supervisory authority for data protection at any time in accordance with Art. 77 GDPR:"
+    ],
+    [
+     "p",
+     "Unabhängiges Landeszentrum für Datenschutz Schleswig-Holstein Holstenstraße 98 24103 Kiel phone: 04 31/988-12 00 fax: 04 31/988-12 23 mail: mail@datenschutzzentrum.de"
+    ]
+   ]
+  },
+  "agb": {
+   "de": [
+    [
+     "h1",
+     "Allgemeine Geschäfts­bedingungen"
+    ],
+    [
+     "p",
+     "Der Rahmen für einen Vertrag mit uns"
+    ],
+    [
+     "h2",
+     "Allgemeines, Geltungsbereich"
+    ],
+    [
+     "p",
+     "Die nachstehenden Geschäftsbedingungen (Verkaufs- und Reparaturbedingungen, nachfolgend „AGB“) stellen die ausschließliche Grundlage für sämtliche Rechtsverhältnisse zwischen der scopeREPAIR GmbH, Inhaber: Maik Nissen (nachfolgend „scopeREPAIR“), und ihren Vertragspartnern (nachfolgend „Kunde“) dar."
+    ],
+    [
+     "p",
+     "Kunden im Sinne dieser AGB sind ausschließlich Unternehmer im Sinne des § 14 BGB, juristische Personen des öffentlichen Rechts oder öffentlich-rechtliche Sondervermögen."
+    ],
+    [
+     "p",
+     "Maßgeblich ist die jeweils zum Zeitpunkt des Vertragsschlusses gültige Fassung dieser AGB. Diese ist unter „www.scoperepair.de“in speicherbarer und ausdruckbarer Fassung kostenlos abrufbar."
+    ],
+    [
+     "p",
+     "Entgegenstehende, abweichende oder ergänzende allgemeine Geschäftsbedingungen des Kunden gelten nur dann, wenn scopeREPAIR ihnen ausdrücklich und schriftlich zustimmt."
+    ],
+    [
+     "h2",
+     "Auftrags­erteilung / Zustande­kommen des Vertrages"
+    ],
+    [
+     "p",
+     "Jede Bestellung des Kunden – auch über das Internet – oder die Einlieferung eines zu reparierenden Gerätes durch ihn stellt ein bindendes Angebot dar. Die Einlieferung erfolgt auf eigene Gefahr und Rechnung des Kunden am Geschäftssitz von scopeREPAIR. scopeREPAIR kann das Angebot nach seiner Wahl innerhalb von 10 Werktagen durch Zusendung einer Auftragsbestätigung oder dadurch annehmen, dass dem Kunden innerhalb dieser Frist das zur Reparatur überlassene Gerät repariert zurückgesandt oder die bestellte Ware zugesandt wird."
+    ],
+    [
+     "p",
+     "Angebote durch scopeREPAIR sind freibleibend, soweit nicht ausdrücklich und schriftlich etwas anderes angeführt ist."
+    ],
+    [
+     "p",
+     "Die bei Zustandekommen eines Vertrages hierzu gehörenden Unterlagen wie Abbildungen, Zeichnungen, Gewichts- und Maßangaben sowie die Angaben in Publikationen von scopeREPAIR sind nur maßgebend, soweit sie ausdrücklich als verbindlich bezeichnet werden. Eigenschaftsbeschreibungen, beispielsweise im Rahmen von Vorgesprächen, Prospekten oder Werbungen sowie im Internet enthaltene Informationen, stellen ohne ausdrückliche und verbindliche Zusage von scopeREPAIR keine Beschaffenheits- oder Haltbarkeitsgarantie dar."
+    ],
+    [
+     "h2",
+     "Reparatur­aufträge"
+    ],
+    [
+     "p",
+     "Entschließt sich scopeREPAIR vor Durchführung der Reparatur zur Erstellung eines Kostenvoranschlages gemäß vorstehendem § 3 Abs. 1, kann der Kunde auf der Grundlage des Kostenvoranschlags abschließend entscheiden, ob er die Reparatur des Gerätes wünscht. Der Kostenvoranschlag ist für scopeREPAIR 10 Werktage bindend."
+    ],
+    [
+     "p",
+     "Erteilt der Kunde binnen der 10 Werktage gemäß § 3 Abs. 2 keinen ausdrücklichen Reparaturauftrag, wird scopeREPAIR eine Reparatur nicht durchführen, das Gerät unrepariert an den Kunden zurücksenden und die Abrechnung gemäß § 3 Abs. 1 S. 2 durchführen."
+    ],
+    [
+     "p",
+     "Kann eine Reparatur zu den veranschlagten Kosten nicht durchgeführt werden oder hält scopeREPAIR nach Beginn der Reparatur zusätzliche Arbeiten für notwendig, so ist das Einverständnis des Kunden einzuholen, sofern die zuvor veranschlagten oder vereinbarten Kosten um mehr als 10 % überschritten werden."
+    ],
+    [
+     "h2",
+     "Vermietung von Ersatzgeräten"
+    ],
+    [
+     "p",
+     "Sofern ein Kunde ein Ersatzgerät bestellt, wird scopeREPAIR, auch im Falle eines nicht zustande kommenden Reparaturauftrages, ab dem Tag der Versendung an den Kunden eine Leihgebühr von 60,00 € je Kalendertag in Rechnung stellen."
+    ],
+    [
+     "h2",
+     "Preise"
+    ],
+    [
+     "p",
+     "Sofern nicht etwas anderes ausdrücklich und schriftlich vereinbart ist, gelten die Preise ab dem Geschäftssitz von scopeREPAIR und somit zuzüglich der jeweils anfallenden Verpackungs- und Transportkosten. Die Transportkosten beinhalten eine Transportversicherung bis zu einem Wert von Euro 500,00. Eine darüber hinausgehende Transportversicherung wird nur auf ausdrücklichen und schriftlichen Wunsch des Kunden geschlossen. Die hiermit verbundenen Mehrkosten werden dem Kunden in Rechnung gestellt."
+    ],
+    [
+     "p",
+     "Die Rechnungen von scopeREPAIR sind sofort ohne Abzug zur Zahlung fällig."
+    ],
+    [
+     "p",
+     "scopeREPAIR ist berechtigt, bei Vertragsschluss eine angemessene Vorauszahlung zu verlangen."
+    ],
+    [
+     "p",
+     "Erhält scopeREPAIR vor der Annahme des Angebots eines Kunden gemäß § 2 Abs. 1 S. 3 Kenntnis von für die Vertragsdurchführung unzureichenden Vermögensverhältnissen des Kunden, behält sich scopeREPAIR die Lieferung nur gegen Nachnahme (Sofortzahlung bei Lieferung) oder vollständiger Vorauskasse (Sofortzahlung vor Lieferung) vor."
+    ],
+    [
+     "p",
+     "Aufrechnungsrechte stehen dem Kunden nur mit von scopeREPAIR unbestrittenen oder rechtskräftig gegen scopeREPAIR festgestellten Forderungen zu. Zur Ausübung eines Zurückbehaltungsrechts ist der Kunde nur insoweit befugt, als sein Gegenanspruch auf dem gleichen Vertragsverhältnis beruht."
+    ],
+    [
+     "h2",
+     "Gefahren­übergang, Lieferung"
+    ],
+    [
+     "p",
+     "scopeREPAIR ist in zumutbarem Umfang zu Teillieferungen berechtigt."
+    ],
+    [
+     "p",
+     "Die Lieferung durch scopeREPAIR erfolgt ab deren Geschäftssitz."
+    ],
+    [
+     "p",
+     "Der Versand der Ware und der Reparaturgeräte erfolgt auf Gefahr (Untergang, Verschlechterung, Verzögerung) des Kunden. Dies gilt auch dann, wenn ausnahmsweise mit dem Kunden der frachtfreie Versand vereinbart wurde. Verzögert sich der Versand aus von scopeREPAIR nicht zu vertretenden Umständen, geht die Gefahr im Zeitpunkt der Anzeige der Versandbereitschaft auf den Kunden über."
+    ],
+    [
+     "p",
+     "Der Kunde haftet in vollem Umfang für entstehende Schäden und Mehraufwände aus einem möglichen Annahmeverzug und sonstiger, schuldhaft verletzter Mitwirkungspflichten."
+    ],
+    [
+     "p",
+     "Lieferfristen und Liefertermine sind unverbindlich, wenn sie nicht in der schriftlichen Auftragsbestätigung von scopeREPAIR ausdrücklich als verbindlich bestätigt wurden. Kann scopeREPAIR eine Lieferfrist oder einen Liefertermin aus von ihr nicht zu vertretenden Gründen nicht einhalten (z.B. in Fällen höherer Gewalt, behördlicher Maßnahmen, unverschuldeter Ereignisse wie Streik, Aussperrung, Pandemien. fehlender Selbstbelieferung durch Zulieferer o.ä.), wird scopeREPAIR den Kunden unverzüglich informieren und eine nach den Umständen angemessene neue Lieferfrist oder einen angemessenen neuen Liefertermin bestimmen. Der Kunde kann scopeREPAIR 6 Wochen nach Überschreitung einer unverbindlichen Lieferfrist oder eines unverbindlichen Liefertermin unter Setzung einer angemessenen Nachfrist auffordern zu liefern. Mit Ablauf der Nachfrist gerät scopeREPAIR in Lieferverzug. Die in S. 2 bezeichneten Umstände sind auch dann von scopeREPAIR nicht zu vertreten, wenn sie während einer vom Kunden gesetzten Nachfrist oder eines bereits vorliegenden Verzuges entstehen."
+    ],
+    [
+     "p",
+     "Hat der Kunde Anspruch auf Ersatz eines Verzugsschadens, beschränkt sich dieser bei leichter Fahrlässigkeit von scopeREPAIR für jede vollendete Woche des Verzuges auf 0,5 %, insgesamt jedoch höchstens auf 5 % des Preises (ohne Mehrwertsteuer) für den Teil der Lieferung und/oder Leistung, hinsichtlich derer Verzug besteht. Ferner steht dem Kunden nach Ablauf der gesetzten Frist das Rücktrittsrecht vom Vertrag zu. Im Falle seines Rücktritts werden dem Kunden gegebenenfalls bereits erbrachte Gegenleistungen rückerstattet. Schadensersatz statt der Leistung kann der Kunde bei leichter Fahrlässigkeit von scopeREPAIR nicht verlangen."
+    ],
+    [
+     "h2",
+     "Eigentums­vorbehalt, Pfandrecht"
+    ],
+    [
+     "p",
+     "scopeREPAIR behält sich das Eigentum an auf der Grundlage eines Kaufvertrages gelieferter Waren bis zur vollständigen Tilgung sämtlicher Forderungen aus dem Geschäftsverhältnis mit dem Kunden vor. Bei laufender Rechnung gilt das vorbehaltene Eigentum als Sicherung für die Saldoforderung von scopeREPAIR."
+    ],
+    [
+     "p",
+     "Solange sich der Kunde gegenüber scopeREPAIR nicht im Zahlungsverzug befindet oder eine sonstige erhebliche Verschlechterung seiner Vermögensverhältnisse oder seine Kreditunwürdigkeit eintritt, darf er die im Eigentum von scopeREPAIR stehende Vorbehaltsware im gewöhnlichen Geschäftsverkehr zu üblichen Bedingungen veräußern. Zur Sicherung sämtlicher Forderungen von scopeREPAIR aus der Geschäftsbeziehung zu dem Kunden tritt dieser bereits jetzt alle Forderungen in Höhe des Faktura-Endbetrages (einschließlich Mehrwertsteuer) an scopeREPAIR ab, die ihm aus der Weiterveräußerung gegen seine Abnehmer oder gegen Dritte erwachsen. ScopeREPAIR nimmt diese Abtretung an. Zur Einziehung dieser Forderungen ist der Kunde auch nach deren Abtretung ermächtigt. Die Befugnis von scopeREPAIR, die Forderungen selbst einzuziehen, bleibt hiervon unberührt; jedoch verpflichtet sich scopeREPAIR, die Forderungen nicht einzuziehen, solange sich der Kunde nicht im Zahlungsverzug befindet oder eine sonstige erhebliche Verschlechterung seiner Vermögensverhältnisse oder seiner Kreditwürdigkeit nicht eintritt. Ansonsten kann scopeREPAIR in diesen Fällen verlangen, dass der Kunde die an scopeREPAIR abgetretenen Forderungen und deren Schuldner bekanntgibt, alle zum Einzug erforderlichen Angaben macht, die dazugehörigen Unterlagen aushändigt und den Schuldnern (Dritten) die Abtretung bekanntgibt."
+    ],
+    [
+     "p",
+     "Die Verpfändung, Sicherungsübertragung oder sonstige Verfügungen hinsichtlich der Vorbehaltsware bleiben dem Kunden untersagt."
+    ],
+    [
+     "p",
+     "Zugriffe Dritter auf die Vorbehaltsware hat der Kunde scopeREPAIR unverzüglich nach Bekanntwerden schriftlich mitzuteilen. Der Kunde haftet für alle Kosten, die für die Aufhebung solcher Zugriffe anfallen, insbesondere durch Erhebung einer Drittwiderspruchsklage, soweit die Erstattung der Kosten nicht von dem betreffenden Dritten zu erlangen ist."
+    ],
+    [
+     "p",
+     "scopeREPAIR verpflichtet sich, nach eigener Wahl auf Verlangen des Kunden die ihr zustehenden Sicherheiten insoweit freizugeben, als ihr Wert die zu sichernden Forderungen um mehr als 20 % übersteigt."
+    ],
+    [
+     "p",
+     "scopeREPAIR behält sich das Pfandrecht am auf der Grundlage eines Reparaturauftrages eingelieferten Gerät bis zur vollständigen Tilgung sämtlicher Forderungen aus dem Geschäftsverhältnis mit dem Kunden vor."
+    ],
+    [
+     "h2",
+     "Gewährleistung"
+    ],
+    [
+     "p",
+     "Im Rahmen von Kaufverträgen setzen Gewährleistungsansprüche des Kunden voraus, dass dieser seinen gesetzlichen Untersuchungs- und Rügeobliegenheiten gemäß § 377 HGB nachgekommen ist."
+    ],
+    [
+     "p",
+     "Hinsichtlich Art, Umfang und Beschaffenheit der Ware sind ausschließlich die in der Auftragsbestätigung gemachten Angaben maßgeblich. Anderweitige öffentliche Äußerungen von scopeREPAIR sind für die vereinbarte Beschaffenheit der Ware unbeachtlich. Subjektive Farbeindrücke bei der Endoskopie an einem Video-Kamera-System/Video-Endoskop stellen keinen Mangel dar. Die von scopeREPAIR verwendeten Ersatzteile sind auf die jeweiligen Gerätetypen und deren Funktion abgestimmt, auch wenn es sich hierbei nicht ausschließlich um Originalersatzteile des Geräteherstellers handelt. Ihre Verwendung stellt somit ebenfalls keinen Mangel dar."
+    ],
+    [
+     "p",
+     "Für von scopeREPAIR anerkannte Mängel leistet scopeREPAIR nach eigener Wahl Nacherfüllung durch Beseitigung des Mangels (Nachbesserung) oder durch Lieferung einer mangelfreien Sache (Ersatzlieferung). Das gesetzliche Verweigerungsrecht von scopeREPAIR bleibt unberührt."
+    ],
+    [
+     "p",
+     "Schlagen insgesamt 3 Nachbesserungen bzw. Ersatzlieferungen einfiel, so kann der Kunde von dem Vertrag zurücktreten oder die Minderung des Kaufpreises/der Vergütung verlangen sowie bei Vorliegen eines Werkvertrages den Mangel selbst beseitigen und Ersatz der hierfür erforderlichen Aufwendungen verlangen. Die Rügeobliegenheit gemäß § 8 Abs. 1 bleibt bei Kaufverträgen über Waren für den Fall des Fehlschlagens der Nacherfüllung bestehen."
+    ],
+    [
+     "p",
+     "Für die zur Mängelbeseitigung eingebauten Teile kann der Kunde bis zum Ablauf der Gewährleistungsfrist auf der Grundlage des Kaufvertrages für die Ware bzw. des Werkvertrages für das Reparaturgerät Gewährleistungsansprüche geltend machen. Ein Neubeginn der Verjährung ist mit der Durchführung einer Mängelgewährleistungsmaßnahme für die Ware bzw. das Reparaturgerät nicht verbunden."
+    ],
+    [
+     "p",
+     "Ersetzte Teile gehen in das Eigentum von scopeREPAIR über."
+    ],
+    [
+     "p",
+     "Die Gewährleistungsfrist beträgt zwölf Monate ab Übergabe des Kaufgegenstandes bzw. 6 Monate Gewährleistung ab Abnahme des Reparaturgerätes. Die Verjährungsverkürzung gilt nicht für die nachfolgenden Ansprüche gemäß § 9."
+    ],
+    [
+     "li",
+     "Schäden infolge unsachgemäßer Bedienung, Verwendung, Lagerung, Aufbereitung, Reinigung, Sterilisation oder Desinfektion;"
+    ],
+    [
+     "li",
+     "Transport-, Stoß-, Fall-, Zug-, Knick-, Feuchtigkeits- oder sonstige mechanische Beschädigungen nach Übergabe;"
+    ],
+    [
+     "li",
+     "gebrauchs- und verschleißbedingte Abnutzungserscheinungen, insbesondere an Schläuchen, Kabeln, Steckverbindungen, Dichtungen, Ummantelungen, Gummierungen und sonstigen Verschleißteilen;"
+    ],
+    [
+     "li",
+     "Schäden durch äußere Einwirkungen, Spannungsschwankungen, Flüssigkeitseintritt oder höhere Gewalt;"
+    ],
+    [
+     "li",
+     "Schäden, die auf Veränderungen, Modifikationen, Reparaturversuche oder sonstige Eingriffe durch nicht autorisierte Dritte zurückzuführen sind;"
+    ],
+    [
+     "li",
+     "Mängel, die durch kundenseitig bereitgestellte Komponenten, Zubehörteile oder Verbrauchsmaterialien verursacht werden."
+    ],
+    [
+     "h2",
+     "Haftung"
+    ],
+    [
+     "p",
+     "Auf Schadensersatz haftet scopeREPAIR – gleich aus welchem Rechtsgrund – nur bei Vorsatz und grober Fahrlässigkeit. ScopeREPAIR haftet jedoch auch bei einfacher Fahrlässigkeit für Schäden aus"
+    ],
+    [
+     "p",
+     "der Verletzung des Lebens, des Körpers oder der Gesundheit;"
+    ],
+    [
+     "p",
+     "der Verletzung einer wesentlichen Vertragspflicht; in diesem Fall ist die Haftung von scopeREPAIR jedoch auf den Ersatz des vorhersehbaren, typischerweise eintretenden Schadens begrenzt."
+    ],
+    [
+     "p",
+     "Vorstehende Haftungsbeschränkungen gelten nicht, wenn scopeREPAIR einen Mangel arglistig verschwiegen oder eine Garantie übernommen hat. Das gleiche gilt für Ansprüche des Kunden nach dem Produkthaftungsgesetz"
+    ],
+    [
+     "p",
+     "Soweit die Haftung von scopeREPAIR ausgeschlossen oder beschränkt ist, gilt dieses auch für die Haftung von deren gesetzlichen Vertretern, Mitarbeitern und Erfüllungsgehilfen."
+    ],
+    [
+     "h2",
+     "Allgemeines, Erfüllungsort, Gerichtsstand, anzu­wendendes Recht"
+    ],
+    [
+     "p",
+     "Die vorstehenden Regelungen geben die getroffenen Vereinbarungen vollständig wieder. Nebenabreden gibt es nicht. Änderungen und Ergänzungen bedürfen der Schriftform. Dieses gilt auch für die Änderung dieser Schriftformklausel."
+    ],
+    [
+     "p",
+     "Sollten einzelne Bestimmungen ganz oder teilweise nichtig oder unwirksam sein oder werden, so wird dadurch die Wirksamkeit der übrigen Bestimmungen nicht berührt. An die Stelle von nicht in den Vertrag einbezogenen oder unwirksamen Bestimmungen tritt das Gesetzesrecht (§ 306 Abs. 2 BGB). Sofern solches Gesetzesrecht für den jeweiligen Fall nicht zur Verfügung steht (Regelungslücke) oder zu einem untragbaren Ergebnis führen würde, werden die Parteien in Verhandlungen darüber eintreten, anstelle der nicht einbezogenen oder unwirksamen Bestimmung eine wirksame Regelung zu treffen, die ihr wirtschaftlich möglichst nahekommt. Beide Parteien verpflichten sich, die insoweit erforderlichen Willenserklärungen abzugeben."
+    ],
+    [
+     "p",
+     "Erfüllungsort für alle Vertragspflichten ist Müssen."
+    ],
+    [
+     "p",
+     "Gerichtsstand für Kaufleute, juristische Personen des öffentlichen Rechts oder öffentlich-rechtlich Sondervermögen ist Hamburg. Sollte ein Rechtsstreit in die Zuständigkeit der Amtsgerichte fallen, wird die Zuständigkeit des Amtsgerichts Hamburg-Mitte vereinbart."
+    ],
+    [
+     "p",
+     "Es gilt das Recht der Bundesrepublik Deutschland unter Ausschluss aller internationalen und supranationalen (Vertrags-) Rechtsordnungen, insbesondere des UN-Kaufrechts."
+    ],
+    [
+     "p",
+     "Stand: Juni 2026"
+    ]
+   ],
+   "en": [
+    [
+     "h1",
+     "Terms of service"
+    ],
+    [
+     "p",
+     "framework for a contract with us"
+    ],
+    [
+     "h2",
+     "General, scope"
+    ],
+    [
+     "p",
+     "The following terms and conditions (conditions of sale and repair) represent the exclusive basis for all legal relationships between scopeREPAIR GmbH, managing director: Maik Nissen (hereinafter referred to as “scopeREPAIR”), and their contractual partners (hereinafter referred to as “customer”)."
+    ],
+    [
+     "p",
+     "Customers within the meaning of these terms and conditions are exclusively entrepreneurs within the meaning of § 14 BGB, legal entities under public law or special funds under public law."
+    ],
+    [
+     "p",
+     "The version valid at the time the contract is concluded is decisive of these terms and conditions. This can be accessed free of charge at “www.scoperepair.de” in a storable and printable version."
+    ],
+    [
+     "p",
+     "Conflicting, deviating or additional general terms and conditions of the customer only apply if scopeREPAIR expressly agrees to them in writing."
+    ],
+    [
+     "h2",
+     "Placing an order / conclusion of the contract"
+    ],
+    [
+     "p",
+     "Every order placed by the customer – also via the Internet – or the delivery of a device to be repaired by him represents a binding offer. The delivery is at your own risk and Invoice from the customer at scopeREPAIR’s place of business. scopeREPAIR can choose to accept the offer within 10 working days by sending an order confirmation or by sending the device back to the customer for repair repaired or by sending the ordered goods within this period."
+    ],
+    [
+     "p",
+     "Offers are made by scopeREPAIR subject to change, unless expressly stated otherwise in writing."
+    ],
+    [
+     "p",
+     "The documents pertaining to this when a contract is concluded, such as images, drawings, details of weight and dimensions as well as the information in publications by scopeREPAIR are only authoritative if they are expressly designated as binding. Description of properties, for example in the context of preliminary discussions, brochures or advertisements as well as information contained on the Internet, do not constitute a guarantee of quality or durability without an express and binding commitment by scopeREPAIR."
+    ],
+    [
+     "h2",
+     "Repair orders"
+    ],
+    [
+     "p",
+     "By submitting a device to be repaired, the customer agrees to the creation of a cost estimate by scopeREPAIR for the repair. For this, scopeREPAIR assumes a workload of at least 1.5 working hours, which will be billed separately if the repair is not carried out plus any shipping costs."
+    ],
+    [
+     "p",
+     "If scopeREPAIR decides to prepare a cost estimate in accordance with Section 3, Paragraph 1 above, before carrying out the repair , the customer can finally decide on the basis of the cost estimate whether he wishes to have the device repaired. The cost estimate is binding for scopeREPAIR for 10 working days."
+    ],
+    [
+     "p",
+     "If the customer does not place an express repair order within the 10 working days in accordance with § 3 Paragraph 2, scopeREPAIR will not carry out a repair, return the device to the customer unrepaired and carry out the billing according to § 3 Paragraph 1."
+    ],
+    [
+     "p",
+     "If a repair cannot be carried out at the estimated costs or if scopeREPAIR considers additional work to be necessary after the start of the repair, the customer’s consent must be obtained if the previously estimated or agreed costs are exceeded by more than 10%."
+    ],
+    [
+     "h2",
+     "Rental of replacement devices"
+    ],
+    [
+     "h2",
+     "Prices"
+    ],
+    [
+     "p",
+     "All prices are in euros and plus the respective statutory value added tax."
+    ],
+    [
+     "p",
+     "Unless otherwise expressly agreed in writing, the prices apply from scopeREPAIR’s place of business and thus plus the applicable packaging and transport costs. The transport costs include transport insurance up to a value of EUR 500.00. Any additional transport insurance will only be taken out at the express and written request of the customer. The additional costs associated with this will be billed to the customer."
+    ],
+    [
+     "p",
+     "The invoices from scopeREPAIR are due for payment immediately without deduction."
+    ],
+    [
+     "p",
+     "scopeREPAIR is entitled to request a reasonable advance payment upon conclusion of the contract."
+    ],
+    [
+     "p",
+     "If scopeREPAIR receives knowledge of insufficient financial circumstances of the customer for the execution of the contract before accepting the offer of a customer according to § 2 Paragraph 1, scopeREPAIR reserves the right to deliver only against cash on delivery (immediate payment on delivery) or full prepayment (immediate payment before delivery)."
+    ],
+    [
+     "p",
+     "The customer is only entitled to set-off rights with claims that are undisputed by scopeREPAIR or that have been legally established against scopeREPAIR. The customer is only authorized to exercise a right of retention if his counterclaim is based on the same contractual relationship."
+    ],
+    [
+     "h2",
+     "Transfer of risk, delivery"
+    ],
+    [
+     "p",
+     "scopeREPAIR is entitled to make partial deliveries to a reasonable extent."
+    ],
+    [
+     "p",
+     "Delivery by scopeREPAIR takes place from their place of business."
+    ],
+    [
+     "p",
+     "The dispatch of the goods and the repair devices is at risk (loss, deterioration, delay) of the customer. This also applies if, as an exception, carriage paid shipping has been agreed with the customer. If the dispatch is delayed due to circumstances beyond scopeREPAIR’s control, the risk is transferred to the customer at the time of notification of readiness for dispatch."
+    ],
+    [
+     "p",
+     "The customer is fully liable for any damage and additional expenses resulting from a possible delay in acceptance and other , culpably violated duty to cooperate."
+    ],
+    [
+     "p",
+     "Delivery times and dates are non-binding unless they have been expressly confirmed as binding by scopeREPAIR in the written order confirmation. If scopeREPAIR cannot meet a delivery deadline or a delivery date for reasons beyond its control (e.g. in cases of force majeure, official measures, events through no fault of its own such as strikes, lockouts, pandemics, lack of self-delivery by suppliers, etc.), scopeREPAIR will notify the customer immediately inform and determine a new delivery period or an appropriate new delivery date that is reasonable in the circumstances. The customer can request scopeREPAIR to deliver 6 weeks after a non-binding delivery period or a non-binding delivery date has been exceeded, setting a reasonable grace period. When the grace period expires, scopeREPAIR is in default of delivery. scopeREPAIR is also not responsible for the circumstances described if they arise during a grace period set by the customer or an already existing delay."
+    ],
+    [
+     "p",
+     "If the customer is entitled to compensation for damage caused by delay, this is limited in the case of slight negligence on the part of scopeREPAIR to 0.5% for each full week of delay, but no more than 5% of the price (excluding VAT) for the part of the delivery and / or performance in respect of which there is a delay. Furthermore, the customer has the right to withdraw from the contract after the set deadline. In the event of his withdrawal, the customer will be reimbursed any payments already made. In the event of slight negligence, the customer cannot demand compensation instead of performance from scopeREPAIR."
+    ],
+    [
+     "h2",
+     "Retention of title, lien"
+    ],
+    [
+     "p",
+     "scopeREPAIR reserves this Ownership of goods delivered on the basis of a sales contract until all claims from the business relationship with the customer have been paid in full. In the case of a current account, the reserved property serves as security for the balance claim by scopeREPAIR."
+    ],
+    [
+     "p",
+     "As long as the customer is not in default of payment towards scopeREPAIR or any other significant deterioration in his financial situation or his credit unworthiness occurs, he may own the property of sell scopeREPAIR reserved goods in the normal course of business under normal conditions. To secure all claims of scopeREPAIR from the business relationship with the customer, the customer already now assigns to scopeREPAIR all claims in the amount of the final invoice amount (including VAT) that arise from the resale to its customers or third parties. ScopeREPAIR accepts this assignment. The customer is authorized to collect these claims even after they have been assigned. scopeREPAIR’s authority to collect the claims itself remains unaffected by this; however, scopeREPAIR undertakes not to collect the claims as long as the customer is not in default of payment or any other significant deterioration in his financial situation or his creditworthiness does not occur. Otherwise, scopeREPAIR can, in these cases, demand that the customer disclose the claims assigned to scopeREPAIR and their debtors, provide all information required for collection, hand over the associated documents and notify the debtors (third parties) of the assignment."
+    ],
+    [
+     "p",
+     "The customer is prohibited from pledging, transferring by way of security or other dispositions of the reserved goods."
+    ],
+    [
+     "p",
+     "The customer must notify scopeREPAIR in writing of any third-party access to the reserved goods. The customer is liable for all costs incurred for the cancellation of such access, in particular by filing a third party objection action, insofar as the reimbursement of the costs cannot be obtained from the third party concerned."
+    ],
+    [
+     "p",
+     "scopeREPAIR undertakes to choose at its own discretion The customer’s request to release the securities to which it is entitled insofar as their value exceeds the claims to be secured by more than 20%."
+    ],
+    [
+     "p",
+     "scopeREPAIR retains the right of lien on the device delivered on the basis of a repair order until all claims have been paid in full from the business relationship with the customer."
+    ],
+    [
+     "h2",
+     "Warranty"
+    ],
+    [
+     "p",
+     "In the context of sales contracts, warranty claims of the customer require that he comply with his statutory inspection and complaint obligations according to § 377 HGB."
+    ],
+    [
+     "p",
+     "With regard to the type, scope and condition of the goods, only the information given in the order confirmation is applicable en decisive. Other public statements by scopeREPAIR are irrelevant for the agreed quality of the goods. Subjective color impressions during endoscopy on a video camera system / video endoscope do not represent a defect. The spare parts used by scopeREPAIR are matched to the respective device types and their function, even if these are not exclusively original spare parts from the device manufacturer. Their use therefore does not constitute a defect either."
+    ],
+    [
+     "p",
+     "For defects recognized by scopeREPAIR, scopeREPAIR provides supplementary performance at its own discretion by removing the defect (subsequent improvement) or by delivering a defect-free item (replacement delivery). scopeREPAIR’s statutory right of refusal remains unaffected."
+    ],
+    [
+     "p",
+     "If a total of three subsequent improvements or replacement deliveries fail, the customer can withdraw from the contract or demand a reduction in the purchase price / remuneration and, if there is a contract for work, remove the defect himself and demand reimbursement of the necessary expenses. The obligation to notify in accordance with § 8 Paragraph 1 remains in the case of purchase contracts for goods in the event that the subsequent performance fails."
+    ],
+    [
+     "p",
+     "For the parts installed to remedy the defect, the customer can assert warranty claims on the basis of the purchase contract for the goods or the work contract for the repair device until the expiry of the warranty period. A new start of the limitation period is not associated with the implementation of a warranty measure for the goods or the repair device."
+    ],
+    [
+     "p",
+     "Replaced parts become the property of scopeREPAIR."
+    ],
+    [
+     "p",
+     "The warranty period is twelve months from the date of delivery of the purchased item or six months from the date of acceptance of the repaired item. The shortened limitation period does not apply to the following claims under Section 9."
+    ],
+    [
+     "li",
+     "Damage resulting from improper operation, use, storage, processing, cleaning, sterilization, or disinfection;"
+    ],
+    [
+     "li",
+     "Damage caused by transport, impact, dropping, pulling, bending, moisture, or other mechanical factors after delivery;"
+    ],
+    [
+     "li",
+     "Signs of wear and tear resulting from normal use, particularly on hoses, cables, connectors, seals, sheathing, rubber coatings, and other wear parts;"
+    ],
+    [
+     "li",
+     "Damage caused by external influences, voltage fluctuations, liquid ingress, or force majeure;"
+    ],
+    [
+     "li",
+     "Damage attributable to alterations, modifications, attempted repairs, or other interventions by unauthorized third parties;"
+    ],
+    [
+     "li",
+     "Defects caused by components, accessories, or consumables provided by the customer."
+    ],
+    [
+     "h2",
+     "Liability"
+    ],
+    [
+     "p",
+     "scopeREPAIR is only liable for damages – regardless of the legal reason – in the event of willful intent and gross negligence. However, ScopeREPAIR is also liable in the event of simple negligence for damage resulting from"
+    ],
+    [
+     "p",
+     "injury to life, body or health;"
+    ],
+    [
+     "p",
+     "the breach of an essential contractual obligation; in this case, however, scopeREPAIR’s liability is limited to the replacement of the foreseeable, typically occurring damage."
+    ],
+    [
+     "p",
+     "The above limitations of liability do not apply if scopeREPAIR has fraudulently concealed a defect or has assumed a guarantee. The same applies to customer claims under the Product Liability Act"
+    ],
+    [
+     "p",
+     "Insofar as scopeREPAIR’s liability is excluded or limited, this also applies to the liability of its legal representatives, employees and vicarious agents."
+    ],
+    [
+     "h2",
+     "General, place of fulfillment, place of jurisdiction, applicable law"
+    ],
+    [
+     "p",
+     "The above provisions fully reflect the agreements made. There are no side agreements. Changes and additions must be in writing. This also applies to changes to this written form requirement."
+    ],
+    [
+     "p",
+     "Should individual provisions be or become wholly or partially void or ineffective, this shall not affect the validity of the remaining provisions. Statutory law (Section 306 (2) BGB) replaces provisions that are not included in the contract or are ineffective. If such statutory law is not available for the respective case (loophole) or would lead to an intolerable result, the parties will enter into negotiations to replace the non-included or ineffective provision with an effective provision that comes as close as possible economically to it. Both parties undertake to make the necessary declarations of intent."
+    ],
+    [
+     "p",
+     "The place of performance for all contractual obligations is Müssen."
+    ],
+    [
+     "p",
+     "The place of jurisdiction for merchants, legal entities under public law or special funds under public law is Hamburg. If a legal dispute falls within the jurisdiction of the local courts, the jurisdiction of the Hamburg-Mitte district court is agreed."
+    ],
+    [
+     "p",
+     "The law of the Federal Republic of Germany applies to the exclusion of all international and supranational (contractual) legal systems, in particular the UN Sales law."
+    ],
+    [
+     "p",
+     "Status: June 2026"
+    ]
+   ]
+  },
+  "rechtliches": {
+   "de": [
+    [
+     "h1",
+     "Text- und Bildrechte"
+    ],
+    [
+     "p",
+     "Was Sie wissen müssen!"
+    ],
+    [
+     "h2",
+     "Urheberrecht"
+    ],
+    [
+     "p",
+     "Alle veröffentlichen Inhalte unterliegen dem deutschen Urheberrecht und dem Copyright © der scopeREPAIR GmbH. Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der Grenzen des Urheberrechtes bedürfen der schriftlichen Zustimmung. Downloads und Kopien dieser Seite sind nur für den privaten, nicht kommerziellen Gebrauch gestattet."
+    ],
+    [
+     "p",
+     "Alle besonders gekennzeichneten Inhalte, genannten Marken und Markenzeichen unterliegen dem jeweiligen Copyright © Ihrer Inhaber. Sollten Sie trotzdem auf eine Urheberrechtsverletzung aufmerksam werden, bitten wir um einen entsprechenden Hinweis. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Inhalte umgehend entfernen."
+    ],
+    [
+     "h2",
+     "Haftung für Links"
+    ],
+    [
+     "p",
+     "Auf den Inhalt etwaig verlinkter Websites Dritter haben wir keinen Einfluss, hierfür sind alleinig die Anbieter und Betreiber verantwortlich; wir geben keine Gewähr. Die verlinkten Seiten wurden zum Zeitpunkt der Verlinkung auf mögliche Rechtsverstöße überprüft. Rechtswidrige Inhalte waren zum Zeitpunkt der Verlinkung nicht erkennbar."
+    ],
+    [
+     "p",
+     "Eine permanente inhaltliche Kontrolle der verlinkten Seiten ist jedoch ohne konkrete Anhaltspunkte einer Rechtsverletzung nicht zumutbar. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Links umgehend entfernen."
+    ]
+   ],
+   "en": [
+    [
+     "h1",
+     "Copyright"
+    ],
+    [
+     "p",
+     "What you need to know!"
+    ],
+    [
+     "h2",
+     "Copyright"
+    ],
+    [
+     "p",
+     "All published content is subject to German copyright law and the copyright © of scopeREPAIR GmbH. Duplication, processing, distribution and any kind of exploitation outside the limits of copyright law require written consent. Downloads and copies of this site are only permitted for private, non-commercial use."
+    ],
+    [
+     "p",
+     "All specially marked contents, named brands and trademarks are subject to the respective copyright © of their owners. Should you nevertheless become aware of a copyright infringement, we would ask you to notify us accordingly. If we become aware of legal violations, we will remove such content immediately."
+    ],
+    [
+     "h2",
+     "Liability for links"
+    ],
+    [
+     "p",
+     "We have no influence on the content of any linked third-party websites; the providers and operators are solely responsible for this; we give no guarantee. The linked pages were checked for possible legal violations at the time they were linked. No illegal content was found at the time the link was created."
+    ],
+    [
+     "p",
+     "A permanent control of the content of the linked pages is, however, without concrete evidence of a Infringement unreasonable. If we become aware of legal violations, we will use such links remove immediately."
+    ]
+   ]
+  }
+ },
+ "models": {
+  "Fujinon|Bronchoskop": [
+   "EB-530H",
+   "EB-530P",
+   "EB-530S",
+   "EB-530T",
+   "EB-530XT"
+  ],
+  "Fujinon|Koloskop": [
+   "EC-530DL",
+   "EC-530LP",
+   "EC-530WL3",
+   "EC-530Wi3",
+   "EC-590WL4",
+   "EC-590Wi4",
+   "EC-600WL",
+   "EC-600WM",
+   "EC-600Wi",
+   "EC-760R-V/L",
+   "EC-760R-V/M",
+   "EC-760R-V/i"
+  ],
+  "Fujinon|Duodenoskop": [
+   "ED-530XT",
+   "ED-530XT8",
+   "ED-580XT"
+  ],
+  "Fujinon|Gastroskop": [
+   "EG-530CT",
+   "EG-530D",
+   "EG-530FP",
+   "EG-530N",
+   "EG-530NP",
+   "EG-530WR",
+   "EG-590WR",
+   "EG-600WR",
+   "EG-720R",
+   "EG-740N",
+   "EG-760CT",
+   "EG-760R"
+  ],
+  "Olympus|Bronchoskop": [
+   "BF-1T160",
+   "BF-1T180",
+   "BF-1TH190",
+   "BF-1TQ180",
+   "BF-H190",
+   "BF-P180",
+   "BF-P190",
+   "BF-Q180",
+   "BF-Q190"
+  ],
+  "Olympus|Koloskop": [
+   "CF-H180Ai",
+   "CF-H185L",
+   "CF-H185i",
+   "CF-H190L",
+   "CF-H190i",
+   "CF-HQ190L",
+   "CF-HQ190i",
+   "CF-Q165L",
+   "CF-Q165i",
+   "CF-Q180AL",
+   "CF-Q180Ai",
+   "Olympus CF-H180AL",
+   "PCF-H180AL",
+   "PCF-H180Ai",
+   "PCF-H190DL",
+   "PCF-H190Di",
+   "PCF-H190L",
+   "PCF-H190TL",
+   "PCF-H190Ti",
+   "PCF-H190i",
+   "PCF-HQ190L",
+   "PCF-HQ190i",
+   "PCF-PH190L",
+   "PCF-PH190i",
+   "PCF-Q180AL",
+   "PCF-Q180Ai"
+  ],
+  "Olympus|Zystoskop": [
+   "CYF-5",
+   "CYF-V2"
+  ],
+  "Olympus|Gastroskop": [
+   "GIF-1TH190",
+   "GIF-1TQ160",
+   "GIF-2T160",
+   "GIF-2TH180",
+   "GIF-H180",
+   "GIF-H180J",
+   "GIF-H185",
+   "GIF-H190",
+   "GIF-H190N",
+   "GIF-HQ190",
+   "GIF-N180",
+   "GIF-Q165",
+   "GIF-Q180",
+   "GIF-XP160",
+   "GIF-XP180N",
+   "GIF-XP190N"
+  ],
+  "Olympus|Duodenoskop": [
+   "TJF-160VR",
+   "TJF-Q180V",
+   "TJF-Q190V"
+  ],
+  "Pentax|Bronchoskop": [
+   "EB-1170K",
+   "EB-1570K",
+   "EB-1575K",
+   "EB-1970K",
+   "EB-1975K",
+   "EB15-j10",
+   "EB19-j10"
+  ],
+  "Pentax|Koloskop": [
+   "EC-2990Fi",
+   "EC-2990Li",
+   "EC-3490FK",
+   "EC-3490Fi",
+   "EC-3490LK",
+   "EC-3490Li",
+   "EC-380FK2p",
+   "EC-380LKp",
+   "EC-3890FK",
+   "EC-3890FK2",
+   "EC-3890FZi",
+   "EC-3890Fi",
+   "EC-3890Fi2",
+   "EC-3890LK",
+   "EC-3890LZi",
+   "EC-3890Li",
+   "EC-3890TFK",
+   "EC-3890TLK",
+   "EC34-i10F",
+   "EC34-i10L",
+   "EC38-i10F",
+   "EC38-i10F2",
+   "EC38-i10L"
+  ],
+  "Pentax|Duodenoskop": [
+   "ED-3280K",
+   "ED-3470TK",
+   "ED-3480TK",
+   "ED-3490TK",
+   "ED-3680TK",
+   "ED34-i10T",
+   "ED34-i10T2"
+  ],
+  "Pentax|Gastroskop": [
+   "EG-1580K",
+   "EG-1690K",
+   "EG-1870K",
+   "EG-2490K",
+   "EG-2790K",
+   "EG-290Kp",
+   "EG-2990K",
+   "EG-2990Zi",
+   "EG-2990i",
+   "EG-3490K",
+   "EG-3890TK",
+   "EG16-K10",
+   "EG17-j10",
+   "EG27-i10",
+   "EG29-i10",
+   "EG34-i10"
+  ]
+ },
+ "images": {
+  "hero-endoscopes": {
+   "800": "/img/hero-endoscopes-800.webp?v=bf8dd35e",
+   "1600": "/img/hero-endoscopes-1600.webp?v=bf8dd35e",
+   "2400": "/img/hero-endoscopes-2400.webp?v=bf8dd35e",
+   "ratio": 1.7768331562167907
+  },
+  "banner-repair": {
+   "800": "/img/banner-repair-800.webp?v=e08989e0",
+   "1600": "/img/banner-repair-1600.webp?v=e08989e0",
+   "2400": "/img/banner-repair-2400.webp?v=e08989e0",
+   "ratio": 2.1064814814814814
+  },
+  "banner-buy": {
+   "800": "/img/banner-buy-800.webp?v=c3c4cad0",
+   "1600": "/img/banner-buy-1600.webp?v=c3c4cad0",
+   "2400": "/img/banner-buy-2400.webp?v=c3c4cad0",
+   "ratio": 3.0
+  },
+  "banner-systems": {
+   "800": "/img/banner-systems-800.webp?v=0eee9891",
+   "1600": "/img/banner-systems-1600.webp?v=0eee9891",
+   "2400": "/img/banner-systems-2400.webp?v=0eee9891",
+   "ratio": 2.9931034482758623
+  },
+  "banner-pickup": {
+   "800": "/img/banner-pickup-800.webp?v=4bf5b472",
+   "1600": "/img/banner-pickup-1600.webp?v=4bf5b472",
+   "2400": "/img/banner-pickup-2400.webp?v=4bf5b472",
+   "ratio": 3.0
+  },
+  "banner-about": {
+   "800": "/img/banner-about-800.webp?v=e6a82415",
+   "1600": "/img/banner-about-1600.webp?v=e6a82415",
+   "2400": "/img/banner-about-2400.webp?v=e6a82415",
+   "ratio": 3.0
+  },
+  "banner-contact": {
+   "800": "/img/banner-contact-800.webp?v=5908df68",
+   "1600": "/img/banner-contact-1600.webp?v=5908df68",
+   "2400": "/img/banner-contact-2400.webp?v=5908df68",
+   "ratio": 3.0
+  },
+  "banner-calc": {
+   "800": "/img/banner-calc-800.webp?v=37662246",
+   "1600": "/img/banner-calc-1600.webp?v=37662246",
+   "2400": "/img/banner-calc-2400.webp?v=37662246",
+   "ratio": 3.0
+  },
+  "team-maik-nissen": {
+   "480": "/img/team-maik-nissen-480.webp?v=ce666e2c",
+   "960": "/img/team-maik-nissen-960.webp?v=ce666e2c",
+   "1600": "/img/team-maik-nissen-1600.webp?v=ce666e2c"
+  },
+  "team-werkstatt-reparatur": {
+   "480": "/img/team-werkstatt-reparatur-480.webp?v=9d3b7fdf",
+   "960": "/img/team-werkstatt-reparatur-960.webp?v=9d3b7fdf",
+   "1600": "/img/team-werkstatt-reparatur-1600.webp?v=9d3b7fdf"
+  }
+ }
+}

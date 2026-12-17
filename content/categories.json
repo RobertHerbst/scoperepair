@@ -1,0 +1,42 @@
+{
+ "olympus": {
+  "de": {
+   "h1": "Gebrauchte Olympus Endoskope",
+   "lead": "Die scopeREPAIR GmbH bietet Ihnen hochwertige, gebrauchte Olympus Endoskope, Prozessoren und Zubehör als kosteneffiziente Alternative zum Kauf von Neugeräten – ohne Kompromisse bei Funktionalität, Sicherheit und Qualität."
+  },
+  "en": {
+   "h1": "second hand Olympus endoscopes",
+   "lead": "scopeREPAIR GmbH offers you high-quality, used Olympus endoscopes, processors and accessories as a cost-effective alternative to buying new equipment – without compromising on functionality, safety and quality."
+  }
+ },
+ "pentax": {
+  "de": {
+   "h1": "Gebrauchte Pentax Endoskope",
+   "lead": "Die scopeREPAIR GmbH bietet hochwertig gebrauchte Pentax-Endoskope, Prozessoren und Zubehör als kostengünstige Alternative zu Neugeräten."
+  },
+  "en": {
+   "h1": "second hand Pentax endoscopes",
+   "lead": "scopeREPAIR GmbH offers you high-quality, used Pentax endoscopes, processors and accessories as a cost-effective alternative to buying new equipment – without compromising on functionality, safety and quality."
+  }
+ },
+ "fujinon": {
+  "de": {
+   "h1": "Gebrauchte Fujinon Endoskope",
+   "lead": "Die Anschaffung medizinischer Geräte muss nicht teuer sein – mit den gebrauchten Fujinon-Endoskopen von scopeREPAIR GmbH profitieren Sie von hochwertiger Medizintechnik zu einem Bruchteil der Kosten für Neugeräte."
+  },
+  "en": {
+   "h1": "second hand Fujinon endoscopes",
+   "lead": "Purchasing medical equipment does not have to be expensive – with used Fujinon endoscopes from scopeREPAIR GmbH you benefit from high-quality medical technology at a fraction of the cost of new equipment."
+  }
+ },
+ "zubehoer": {
+  "de": {
+   "h1": "Gebrauchtes Endoskopie-Zubehör",
+   "lead": "Wir bieten Ihnen ein breites Sortiment an hochwertigem Medizintechnik-Zubehör für Praxen und Kliniken. Sämtliche gebrauchten Komponenten werden technisch geprüft, sind sofort einsatzbereit und stellen eine kosteneffiziente Alternative zum Neukauf dar."
+  },
+  "en": {
+   "h1": "Second hand endoscopy accessories",
+   "lead": "We offer a wide range of high-quality medical technology accessories for medical practices and clinics. All used components are technically tested, ready for immediate use, and represent a cost-effective alternative to buying new."
+  }
+ }
+}

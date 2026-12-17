@@ -1,4 +1,12 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.env*
+.vercel
 __pycache__/
 *.pyc
 .DS_Store
-node_modules/
+prototype/site/
+qa/

@@ -1,16 +1,30 @@
-# scopeREPAIR – Website-Prototyp
+# scopeREPAIR – Website
 
-Statischer Prototyp (Python + Jinja2), deployed auf Vercel aus `site/`.
+Next.js (App Router) + TypeScript, deployed on Vercel (Robert, Pro, region fra1).
+Design = variant 01 „Klar“ from the approved prototype, 1:1.
 
 ```
-pip install jinja2 pillow
-python3 build.py          # baut site/ (Hub, v1, v2, Bilder, Foto-ZIP)
-python3 -m http.server -d site 8765
-python3 tools/qa.py v1 de # Screenshots 1440/390, Overflow, verdeckte Klicks
-python3 tools/flows.py v1 de  # Interaktionstests
+npm install
+npm run dev                 # http://localhost:3000
+npm run build && npm start
+python3 tests/flows.py      # interaction tests (needs a running build on :3000, pip install playwright)
 ```
 
-- `content.py` – einzige Quelle für Texte (DE/EN von scoperepair.de, FR/RU übersetzt) und Katalogdaten (`data/`).
-- `templates/v1`, `templates/v2` – Varianten; `templates/shared` – Wizards und Formular-Makros.
-- `static/js/proto.js` – gemeinsames Verhalten (Menüs, Dropdowns, Wizards, Fake-Formulare, Galerie, Filter).
-- `assets/photos/` – alle Fotos von scoperepair.de, nach Seiten/Hersteller/Typ/Modell sortiert, mit `manifest.csv` (Quelle je Datei). Als ZIP unter `/downloads/scoperepair-fotos.zip`.
+## Structure
+- `app/(site)/[[...slug]]/` – all public pages (one route table, see `lib/routes.ts`), `app/api/send` – forms → e-mail (Resend).
+- `lib/routes.ts` – URL scheme = the live scoperepair.de: DE at the root, EN under `/en/`, product URLs unchanged.
+- `content/` – texts and catalogue exported from the prototype (`npm run export-content`); `seo.json` = titles/descriptions of the live site.
+- `components/` – page components; `public/js/proto.js` – site behaviour (menus, filters, wizards, forms), loaded after hydration.
+- `styles/v1.css` – design system from the prototype (unchanged), `styles/site.css` – production additions.
+- `prototype/` – the old Python/Jinja prototype (reference only).
+
+## Environment variables (Vercel)
+| Name | Purpose |
+|---|---|
+| `RESEND_API_KEY` | e-mail sending |
+| `MAIL_TO` | recipient(s) of form submissions |
+| `MAIL_FROM` | sender, e.g. `scopeREPAIR Website <website@scoperepair.de>` (domain verified in Resend) |
+| `NEXT_PUBLIC_SITE_URL` | default `https://scoperepair.de` (canonical, sitemap) |
+| `SITE_INDEX` | set to `1` only when scoperepair.de points here; otherwise everything is `noindex` |
+
+Next: Neon (Postgres) + Vercel Blob → CMS (requests, catalogue, settings).

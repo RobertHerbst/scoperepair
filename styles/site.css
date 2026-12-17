@@ -1,0 +1,5 @@
+/* Additions for the production site (v1.css stays identical to the approved prototype) */
+.announce{background:var(--navy-900);color:#fff;font-size:15px;line-height:22px;text-align:center;padding:10px 0}
+.announce .wrap{display:block}
+.map.is-loaded{padding:0;display:block}
+.map.is-loaded iframe{position:absolute;inset:0;height:100%}
