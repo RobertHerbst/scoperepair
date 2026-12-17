@@ -1,4 +1,17 @@
 {
+  "name": "scoperepair",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "tsc --noEmit",
+    "export-content": "python3 prototype/tools/export_next.py"
+  },
+  "engines": {
+    "node": ">=20"
+  },
   "dependencies": {
     "next": "^16.5.3",
     "react": "^19.3.1",
