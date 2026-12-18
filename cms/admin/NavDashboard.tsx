@@ -23,6 +23,9 @@ export function NavDashboard() {
   const inner = (<>{active && <div className="nav__link-indicator" />}<span className="nav__link-label">{label}</span></>);
   return (
     <div className="nav-dashboard">
+      <Link className="nav-brand" href="/admin" prefetch={false} aria-label={label}>
+        <img src="/img/scopeREPAIR-Logo2025-300small.webp" alt="scopeREPAIR" width={132} height={50} />
+      </Link>
       {active
         ? <div className="nav__link" id="nav-dashboard">{inner}</div>
         : <Link className="nav__link" id="nav-dashboard" href="/admin" prefetch={false}>{inner}</Link>}
