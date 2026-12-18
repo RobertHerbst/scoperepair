@@ -29,6 +29,7 @@ export default buildConfig({
     components: {
       graphics: { Logo: '@/cms/admin/Brand#Logo', Icon: '@/cms/admin/Brand#Icon' },
       views: { dashboard: { Component: '@/cms/admin/dashboard/Dashboard#Dashboard' } },
+      beforeNavLinks: ['@/cms/admin/NavDashboard#NavDashboard'],
     },
   },
   // interface language per user (Konto → Sprache): German for the client, Russian for Alex
