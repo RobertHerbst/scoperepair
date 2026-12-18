@@ -41,7 +41,7 @@ async function save(d: { kind: string; title: string; page: string; lang: string
     data: {
       status: 'new', type: (KINDS.includes(d.kind) ? d.kind : 'other') as never, subject: d.title, lang: d.lang, page: d.page,
       name, company: by('firma'), email: d.email || by('email') || undefined, phone: by('telefon', 'cb_telefon'),
-      fields: d.fields.map((f) => ({ label: f.label, value: f.value })), files: fileIds, mailed: false,
+      fields: d.fields.map((f) => ({ label: f.label, value: f.value, key: f.name })), files: fileIds, mailed: false,
       filesSkipped: d.skipped || null, filesError: errors.length ? errors.join(' · ').slice(0, 500) : null,
     },
   });

@@ -151,6 +151,7 @@ export interface Inquiry {
     | {
         label?: string | null;
         value?: string | null;
+        key?: string | null;
         id?: string | null;
       }[]
     | null;
@@ -467,6 +468,7 @@ export interface InquiriesSelect<T extends boolean = true> {
     | {
         label?: T;
         value?: T;
+        key?: T;
         id?: T;
       };
   files?: T;

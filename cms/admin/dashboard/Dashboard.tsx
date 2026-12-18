@@ -193,7 +193,7 @@ function WeekChart({ weeks, loc, T }: { weeks: { start: string; count: number }[
   const yMax = step * 4;
   const slot = (W - L) / weeks.length, bw = Math.min(28, slot * 0.56);
   const y = (v: number) => top + (H - top - B) * (1 - v / yMax);
-  const fmt = (iso: string) => new Date(iso).toLocaleDateString(loc, { day: '2-digit', month: '2-digit' });
+  const fmt = (iso: string) => new Date(iso).toLocaleDateString(loc, { day: '2-digit', month: '2-digit', timeZone: 'Europe/Berlin' });
   return (
     <svg className="sr-chart" viewBox={`0 0 ${W} ${H}`} role="img" aria-label={T.perWeek}>
       {[0, 1, 2, 3, 4].map((i) => (

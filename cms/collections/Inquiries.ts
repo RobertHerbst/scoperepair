@@ -40,7 +40,7 @@ export const Inquiries: CollectionConfig = {
     { name: 'email', type: 'email', label: L('E-Mail', 'E-mail'), admin: { hidden: true } },
     { name: 'phone', type: 'text', label: L('Telefon', 'Телефон'), admin: { hidden: true } },
     { name: 'fields', type: 'array', label: L('Angaben aus dem Formular', 'Данные из формы'), admin: { hidden: true },
-      fields: [{ name: 'label', type: 'text' }, { name: 'value', type: 'textarea' }] },
+      fields: [{ name: 'label', type: 'text' }, { name: 'value', type: 'textarea' }, { name: 'key', type: 'text' }] },
     { name: 'files', type: 'upload', relationTo: 'inquiry-files', hasMany: true, label: L('Fotos', 'Фото'), admin: { hidden: true } },
     { name: 'filesSkipped', type: 'number', label: L('Nicht angehängte Fotos', 'Неприкреплённые фото'), admin: { hidden: true } },
     { name: 'filesError', type: 'text', label: L('Fehler beim Speichern der Fotos', 'Ошибка сохранения фото'), admin: { hidden: true } },

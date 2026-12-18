@@ -5,7 +5,7 @@ import { INQUIRY_TYPES } from '@/cms/collections/Inquiries';
 type Data = {
   id?: number | string; type?: string; subject?: string; lang?: string; page?: string; mailed?: boolean;
   name?: string; company?: string; email?: string; phone?: string; createdAt?: string;
-  fields?: { label?: string; value?: string }[]; files?: (number | string | { id: number | string })[];
+  fields?: { label?: string; value?: string; key?: string | null }[]; files?: (number | string | { id: number | string })[];
   filesSkipped?: number | null; filesError?: string | null;
 };
 type FileDoc = { id: number | string; url?: string; filename?: string; mimeType?: string; filesize?: number };
@@ -34,9 +34,12 @@ export async function InquiryView({ data, payload, i18n }: { data: Data; payload
   let pagePath = data.page || '';
   try { pagePath = new URL(pagePath).pathname; } catch { /* keep as is */ }
 
-  // Contact values are shown above, so skip form rows that only repeat them
-  const repeats = new Set([data.email, data.phone, data.company, ...(data.name || '').split(' ')].filter(Boolean).map((s) => String(s).trim().toLowerCase()));
-  const rows = (data.fields || []).filter((f) => f.label && f.value && !repeats.has(String(f.value).trim().toLowerCase()));
+  // The contact block above already shows these form fields
+  const CONTACT_KEYS = ['vorname', 'nachname', 'name', 'cb_name', 'email', 'cb_email', 'telefon', 'cb_telefon', 'firma'];
+  const same = (a?: string | null, b?: string | null) => Boolean(a && b && a.trim().toLowerCase() === b.trim().toLowerCase());
+  const rows = (data.fields || []).filter((f) => f.label && f.value && (f.key
+    ? !CONTACT_KEYS.includes(f.key)
+    : !(same(f.value, data.email) || same(f.value, data.phone) || same(f.value, data.company) || same(f.value, data.name))));
 
   return (
     <div className="sr-inq">
@@ -46,7 +49,7 @@ export async function InquiryView({ data, payload, i18n }: { data: Data; payload
           <h2 className="sr-inq__subject">{data.subject}</h2>
         </div>
         <dl className="sr-inq__meta">
-          {created && <div><dt>{t.received}</dt><dd>{created.toLocaleString(loc, { dateStyle: 'medium', timeStyle: 'short' })}</dd></div>}
+          {created && <div><dt>{t.received}</dt><dd>{created.toLocaleString(loc, { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Europe/Berlin' })}</dd></div>}
           {pagePath && <div><dt>{t.page}</dt><dd>{data.page ? <a href={data.page} target="_blank" rel="noreferrer">{pagePath} ↗</a> : pagePath}</dd></div>}
           {data.lang && <div><dt>{t.lang}</dt><dd>{data.lang.toUpperCase()}</dd></div>}
           <div><dt>{t.mail}</dt><dd className={data.mailed ? '' : 'is-warn'}>{data.mailed ? t.mailOk : t.mailNo}</dd></div>
