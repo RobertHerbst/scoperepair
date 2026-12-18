@@ -1,5 +1,7 @@
 /*
- * Theme "Tiesen" (tweakcn.com, by Tiến Trần) mapped onto the Payload admin.
+ * Theme "Tiesen" (tweakcn.com, by Tiến Trần) mapped onto the Payload admin,
+ * with its blue replaced by the scopeREPAIR brand blues from styles/v1.css
+ * (--blue #25aae3, --blue-600 #1b8cc7, --blue-700 #0d6a9a, --blue-50 #e8f6fc, --navy-900 #193854).
  * Source tokens: shadcn/ui CSS variables (OKLCH). To use another tweakcn/shadcn theme,
  * replace the tokens in the first two blocks; the mapping below stays the same.
  */
@@ -9,22 +11,22 @@
   --tw-background: oklch(0.985 0 0);
   --tw-foreground: oklch(0.205 0 0);
   --tw-card: oklch(1 0 0);
-  --tw-primary: oklch(0.46 0.22 266);
-  --tw-primary-foreground: oklch(0.985 0 0);
+  --tw-primary: #0d6a9a;            /* --blue-700 */
+  --tw-primary-foreground: #ffffff;
   --tw-secondary: oklch(0.94 0 0);
   --tw-muted: oklch(0.97 0 0);
   --tw-muted-foreground: oklch(0.44 0 0);
-  --tw-accent: oklch(0.92 0.04 272);
-  --tw-accent-foreground: oklch(0.21 0.06 268);
+  --tw-accent: #e8f6fc;             /* --blue-50 */
+  --tw-accent-foreground: #193854;  /* --navy-900 */
   --tw-destructive: oklch(0.63 0.19 23.03);
   --tw-border: oklch(0.92 0 0);
   --tw-input: oklch(0.94 0 0);
-  --tw-ring: oklch(0.46 0.22 266);
+  --tw-ring: #1b8cc7;               /* --blue-600 */
   --tw-radius: 0.5rem;
-  --tw-shadow-xs: 0.25px 1px 3px 0px hsl(236.58 64.23% 21.44% / 0.07);
-  --tw-shadow-sm: 0.25px 1px 3px 0px hsl(236.58 64.23% 21.44% / 0.15), 0.25px 1px 2px -1px hsl(236.58 64.23% 21.44% / 0.15);
-  --tw-shadow-md: 0.25px 1px 3px 0px hsl(236.58 64.23% 21.44% / 0.15), 0.25px 2px 4px -1px hsl(236.58 64.23% 21.44% / 0.15);
-  --tw-shadow-lg: 0.25px 1px 3px 0px hsl(236.58 64.23% 21.44% / 0.15), 0.25px 4px 6px -1px hsl(236.58 64.23% 21.44% / 0.15);
+  --tw-shadow-xs: 0.25px 1px 3px 0px hsl(209 54% 21% / 0.07);
+  --tw-shadow-sm: 0.25px 1px 3px 0px hsl(209 54% 21% / 0.15), 0.25px 1px 2px -1px hsl(209 54% 21% / 0.15);
+  --tw-shadow-md: 0.25px 1px 3px 0px hsl(209 54% 21% / 0.15), 0.25px 2px 4px -1px hsl(209 54% 21% / 0.15);
+  --tw-shadow-lg: 0.25px 1px 3px 0px hsl(209 54% 21% / 0.15), 0.25px 4px 6px -1px hsl(209 54% 21% / 0.15);
   --tw-font-sans: 'Geist Variable', 'Geist', system-ui, sans-serif;
   --tw-font-mono: 'Geist Mono Variable', 'Geist Mono', ui-monospace, monospace;
 }
@@ -32,13 +34,14 @@ html[data-theme='dark'] {
   --tw-background: oklch(0 0 0);
   --tw-foreground: oklch(0.946 0 0);
   --tw-card: oklch(0.145 0 0);
-  --tw-primary: oklch(0.46 0.22 266);
-  --tw-primary-foreground: oklch(0.985 0 0);
+  --tw-primary: #25aae3;            /* --blue */
+  --tw-primary-foreground: #0f2538; /* --navy-950, white on this blue is too weak */
+  --tw-ring: #25aae3;
   --tw-secondary: oklch(0.25 0 0);
   --tw-muted: oklch(0.23 0 0);
   --tw-muted-foreground: oklch(0.72 0 0);
-  --tw-accent: oklch(0.32 0 0);
-  --tw-accent-foreground: oklch(0.92 0.04 272);
+  --tw-accent: #193854;             /* --navy-900 */
+  --tw-accent-foreground: #bfe6f7;  /* --blue-200 */
   --tw-destructive: oklch(0.69 0.2 23.91);
   --tw-border: oklch(0.26 0 0);
   --tw-input: oklch(0.32 0 0);
@@ -101,25 +104,25 @@ html[data-theme='dark'] {
 }
 html[data-theme] {
   /* "success" = Payload's accent (links, selected states, toasts) → primary blue */
-  --theme-success-50: oklch(0.975 0.031 266);
-  --theme-success-100: oklch(0.950 0.040 266);
-  --theme-success-150: oklch(0.920 0.051 266);
-  --theme-success-200: oklch(0.880 0.066 266);
-  --theme-success-250: oklch(0.830 0.084 266);
-  --theme-success-300: oklch(0.770 0.106 266);
-  --theme-success-350: oklch(0.710 0.128 266);
-  --theme-success-400: oklch(0.640 0.154 266);
-  --theme-success-450: oklch(0.570 0.180 266);
-  --theme-success-500: oklch(0.510 0.202 266);
-  --theme-success-550: oklch(0.460 0.220 266);
-  --theme-success-600: oklch(0.420 0.205 266);
-  --theme-success-650: oklch(0.390 0.194 266);
-  --theme-success-700: oklch(0.350 0.180 266);
-  --theme-success-750: oklch(0.320 0.169 266);
-  --theme-success-800: oklch(0.290 0.158 266);
-  --theme-success-850: oklch(0.260 0.147 266);
-  --theme-success-900: oklch(0.240 0.139 266);
-  --theme-success-950: oklch(0.220 0.132 266);
+  --theme-success-50: oklch(0.975 0.050 238);
+  --theme-success-100: oklch(0.950 0.057 238);
+  --theme-success-150: oklch(0.920 0.065 238);
+  --theme-success-200: oklch(0.880 0.076 238);
+  --theme-success-250: oklch(0.830 0.089 238);
+  --theme-success-300: oklch(0.770 0.105 238);
+  --theme-success-350: oklch(0.710 0.122 238);
+  --theme-success-400: oklch(0.640 0.130 238);
+  --theme-success-450: oklch(0.570 0.111 238);
+  --theme-success-500: oklch(0.510 0.095 238);
+  --theme-success-550: oklch(0.460 0.081 238);
+  --theme-success-600: oklch(0.420 0.070 238);
+  --theme-success-650: oklch(0.390 0.062 238);
+  --theme-success-700: oklch(0.350 0.051 238);
+  --theme-success-750: oklch(0.320 0.043 238);
+  --theme-success-800: oklch(0.290 0.035 238);
+  --theme-success-850: oklch(0.260 0.027 238);
+  --theme-success-900: oklch(0.240 0.022 238);
+  --theme-success-950: oklch(0.220 0.016 238);
   --theme-error-50: oklch(0.975 0.027 23);
   --theme-error-100: oklch(0.950 0.035 23);
   --theme-error-150: oklch(0.920 0.044 23);
@@ -299,3 +302,8 @@ html[data-theme] .nav-dashboard { width: 100%; margin-bottom: 14px; }
 html[data-theme] .nav-brand { display: block; width: max-content; padding: 4px 8px; margin: 0 0 18px; border-radius: var(--style-radius-m); }
 html[data-theme] .nav-brand img { display: block; width: 132px; height: auto; }
 html[data-theme='dark'] .nav-brand img { filter: invert(1) hue-rotate(180deg) saturate(1.3); }
+/* List header: title on the left, "Create" on the right of the content area */
+html[data-theme] .list-header__title-and-actions { justify-content: space-between; align-items: center; }
+html[data-theme] .list-header__title-actions { margin-bottom: 0; }
+html[data-theme] .list-create-new-doc__create-new-button.btn { --btn-padding-block-start: 8px; --btn-padding-block-end: 8px; --btn-padding-inline-start: 14px; --btn-padding-inline-end: 16px; }
+html[data-theme] .list-create-new-doc__create-new-button .btn__label::before { content: '+'; margin-right: 6px; font-weight: 400; }
