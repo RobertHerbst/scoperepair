@@ -19,6 +19,7 @@ import { AccRowLabel as AccRowLabel_54ab3b10390a373341a6cd243cbeb3bc } from '@/c
 import { HiddenCell as HiddenCell_d8a7bbf994b0ebaeae39555164ec961b } from '@/cms/admin/Cells'
 import { Icon as Icon_cbce226e6b44cd430d750067edeca5e2 } from '@/cms/admin/Brand'
 import { Logo as Logo_cbce226e6b44cd430d750067edeca5e2 } from '@/cms/admin/Brand'
+import { Dashboard as Dashboard_e4e732717b3a3dd7c3946c880015a069 } from '@/cms/admin/dashboard/Dashboard'
 import { CollectionCards as CollectionCards_f9c02e79a4aed9a3924487c0cd4cafb1 } from '@payloadcms/next/rsc'
 import { VercelBlobClientUploadHandler as VercelBlobClientUploadHandler_16c82c5e25f430251a3e3ba57219ff4e } from '@payloadcms/storage-vercel-blob/client'
 
@@ -45,6 +46,7 @@ export const importMap = {
   "@/cms/admin/Cells#HiddenCell": HiddenCell_d8a7bbf994b0ebaeae39555164ec961b,
   "@/cms/admin/Brand#Icon": Icon_cbce226e6b44cd430d750067edeca5e2,
   "@/cms/admin/Brand#Logo": Logo_cbce226e6b44cd430d750067edeca5e2,
+  "@/cms/admin/dashboard/Dashboard#Dashboard": Dashboard_e4e732717b3a3dd7c3946c880015a069,
   "@payloadcms/next/rsc#CollectionCards": CollectionCards_f9c02e79a4aed9a3924487c0cd4cafb1,
   "@payloadcms/storage-vercel-blob/client#VercelBlobClientUploadHandler": VercelBlobClientUploadHandler_16c82c5e25f430251a3e3ba57219ff4e
 }

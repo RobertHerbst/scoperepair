@@ -1,4 +1,5 @@
 /* scopeREPAIR CMS – admin theme. Swap the import to use another theme. */
 @import '../../cms/theme/tiesen.css';
+@import '../../cms/theme/dashboard.css';
 
 .rich-text-lexical { --font-serif: var(--font-body); }

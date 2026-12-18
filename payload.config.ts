@@ -26,7 +26,10 @@ export default buildConfig({
     meta: { titleSuffix: ' – scopeREPAIR CMS', icons: [{ rel: 'icon', url: '/img/Favicon_Scoperepair_neu_2024_transparent.png' }], robots: 'noindex, nofollow' },
     dateFormat: 'dd.MM.yyyy HH:mm',
     avatar: 'default', // no Gravatar requests (GDPR)
-    components: { graphics: { Logo: '@/cms/admin/Brand#Logo', Icon: '@/cms/admin/Brand#Icon' } },
+    components: {
+      graphics: { Logo: '@/cms/admin/Brand#Logo', Icon: '@/cms/admin/Brand#Icon' },
+      views: { dashboard: { Component: '@/cms/admin/dashboard/Dashboard#Dashboard' } },
+    },
   },
   // interface language per user (Konto → Sprache): German for the client, Russian for Alex
   i18n: {
