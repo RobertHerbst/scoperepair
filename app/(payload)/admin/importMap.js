@@ -1,3 +1,4 @@
+import { InquiryView as InquiryView_660a88f3dc095f2ed34f01dacdc54d70 } from '@/cms/admin/InquiryView'
 import { StatusCell as StatusCell_d8a7bbf994b0ebaeae39555164ec961b } from '@/cms/admin/Cells'
 import { PriceCell as PriceCell_d8a7bbf994b0ebaeae39555164ec961b } from '@/cms/admin/Cells'
 import { LegacyImage as LegacyImage_078d569abdcd7ab6cd9c9171a77d5b53 } from '@/cms/admin/LegacyImage'
@@ -26,6 +27,7 @@ import { VercelBlobClientUploadHandler as VercelBlobClientUploadHandler_16c82c5e
 
 /** @type import('payload').ImportMap */
 export const importMap = {
+  "@/cms/admin/InquiryView#InquiryView": InquiryView_660a88f3dc095f2ed34f01dacdc54d70,
   "@/cms/admin/Cells#StatusCell": StatusCell_d8a7bbf994b0ebaeae39555164ec961b,
   "@/cms/admin/Cells#PriceCell": PriceCell_d8a7bbf994b0ebaeae39555164ec961b,
   "@/cms/admin/LegacyImage#LegacyImage": LegacyImage_078d569abdcd7ab6cd9c9171a77d5b53,

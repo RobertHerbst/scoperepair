@@ -14,21 +14,27 @@ const MAX_ATTACH_BYTES = 3.6 * 1024 * 1024;
 const KINDS = ['repair', 'loaner', 'buy', 'product', 'contact', 'callback'];
 
 type Field = { label: string; value: string; name?: string };
-type File = { name: string; data: string };
+type File = { name: string; data: string; type?: string };
+const MIME: Record<string, string> = { jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png', webp: 'image/webp', gif: 'image/gif', heic: 'image/heic', heif: 'image/heif' };
+const mimeOf = (f: File) => (f.type && /^image\//.test(f.type) ? f.type : MIME[(f.name.split('.').pop() || '').toLowerCase()] || 'image/jpeg');
 const esc = (s: string) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c] as string));
 const json = (body: unknown, status = 200) => Response.json(body, { status });
 
-async function save(d: { kind: string; title: string; page: string; lang: string; email: string; fields: Field[]; files: File[] }) {
+async function save(d: { kind: string; title: string; page: string; lang: string; email: string; fields: Field[]; files: File[]; skipped: number }) {
   const payload = await payloadClient();
   const by = (...names: string[]) => d.fields.find((f) => f.name && names.includes(f.name))?.value || '';
   const name = [by('vorname'), by('nachname')].filter(Boolean).join(' ') || by('name', 'cb_name');
   const fileIds: number[] = [];
+  const errors: string[] = [];
   for (const f of d.files) {
     try {
       const buf = Buffer.from(f.data, 'base64');
-      const doc = await payload.create({ collection: 'inquiry-files', data: {}, file: { data: buf, mimetype: 'image/jpeg', name: f.name, size: buf.length }, overrideAccess: true });
+      const doc = await payload.create({ collection: 'inquiry-files', data: {}, file: { data: buf, mimetype: mimeOf(f), name: f.name, size: buf.length }, overrideAccess: true });
       fileIds.push(doc.id as number);
-    } catch (e) { console.error('inquiry file', e); }
+    } catch (e) {
+      console.error('inquiry file', e);
+      errors.push(`${f.name}: ${e instanceof Error ? e.message : String(e)}`.slice(0, 200));
+    }
   }
   const doc = await payload.create({
     collection: 'inquiries', overrideAccess: true, context: { disableRevalidate: true },
@@ -36,6 +42,7 @@ async function save(d: { kind: string; title: string; page: string; lang: string
       status: 'new', type: (KINDS.includes(d.kind) ? d.kind : 'other') as never, subject: d.title, lang: d.lang, page: d.page,
       name, company: by('firma'), email: d.email || by('email') || undefined, phone: by('telefon', 'cb_telefon'),
       fields: d.fields.map((f) => ({ label: f.label, value: f.value })), files: fileIds, mailed: false,
+      filesSkipped: d.skipped || null, filesError: errors.length ? errors.join(' · ').slice(0, 500) : null,
     },
   });
   return doc.id;
@@ -93,11 +100,11 @@ export async function POST(req: Request) {
     if (!f || !f.data || !f.name) return false;
     size += f.data.length * 0.75;
     return size <= MAX_ATTACH_BYTES;
-  }).slice(0, 10).map((f: File) => ({ name: String(f.name).slice(0, 120), data: String(f.data) }));
+  }).slice(0, 10).map((f: File) => ({ name: String(f.name).slice(0, 120), data: String(f.data), type: f.type ? String(f.type).slice(0, 40) : undefined }));
   const skipped = raw.length - files.length + (Number(body.filesSkipped) || 0);
 
   let id: number | string | null = null;
-  try { id = await save({ kind, title, page, lang, email, fields, files }); } catch (e) { console.error('save inquiry', e); }
+  try { id = await save({ kind, title, page, lang, email, fields, files, skipped }); } catch (e) { console.error('save inquiry', e); }
   const mailed = await mail({ title, page, lang, replyTo: email, fields, files, skipped, id });
   if (id && mailed) {
     try { await (await payloadClient()).update({ collection: 'inquiries', id, data: { mailed: true }, overrideAccess: true, context: { disableRevalidate: true } }); } catch { /* not critical */ }

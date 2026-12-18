@@ -136,6 +136,10 @@ export interface UserAuthOperations {
 export interface Inquiry {
   id: number;
   status: 'new' | 'progress' | 'done';
+  /**
+   * Nur im CMS sichtbar.
+   */
+  note?: string | null;
   type: 'repair' | 'loaner' | 'buy' | 'product' | 'contact' | 'callback' | 'other';
   lang?: string | null;
   subject?: string | null;
@@ -151,7 +155,8 @@ export interface Inquiry {
       }[]
     | null;
   files?: (number | InquiryFile)[] | null;
-  note?: string | null;
+  filesSkipped?: number | null;
+  filesError?: string | null;
   page?: string | null;
   mailed?: boolean | null;
   updatedAt: string;
@@ -449,6 +454,7 @@ export interface PayloadMigration {
  */
 export interface InquiriesSelect<T extends boolean = true> {
   status?: T;
+  note?: T;
   type?: T;
   lang?: T;
   subject?: T;
@@ -464,7 +470,8 @@ export interface InquiriesSelect<T extends boolean = true> {
         id?: T;
       };
   files?: T;
-  note?: T;
+  filesSkipped?: T;
+  filesError?: T;
   page?: T;
   mailed?: T;
   updatedAt?: T;

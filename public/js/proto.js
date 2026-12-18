@@ -324,15 +324,26 @@
   }
   function shrink(file) {
     return new Promise(function (res) {
-      if (!/^image\/(jpeg|png|webp|gif)$/i.test(file.type)) { res(null); return; }
+      // A photo the browser can't draw (e.g. iPhone HEIC in Chrome) goes as the original, up to 3 MB
+      function original() {
+        if (!/^image\//i.test(file.type) && !/\.(hei[cf]|jpe?g|png|webp|gif)$/i.test(file.name)) { res(null); return; }
+        if (file.size > 3 * 1024 * 1024) { res(null); return; }
+        var fr = new FileReader();
+        fr.onload = function () { res({ name: file.name, type: file.type || '', data: String(fr.result).split(',')[1] }); };
+        fr.onerror = function () { res(null); };
+        fr.readAsDataURL(file);
+      }
+      if (!/^image\/(jpeg|png|webp|gif)$/i.test(file.type)) {
+        if (!/^image\/hei[cf]$/i.test(file.type) && !/\.hei[cf]$/i.test(file.name)) { original(); return; }
+      }
       var img = new Image(), url = URL.createObjectURL(file);
       img.onload = function () {
         var k = Math.min(1, 1600 / Math.max(img.width, img.height)), c = document.createElement('canvas');
         c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
         c.getContext('2d').drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(url);
-        res({ name: file.name.replace(/\.[^.]+$/, '') + '.jpg', data: c.toDataURL('image/jpeg', 0.82).split(',')[1] });
+        res({ name: file.name.replace(/\.[^.]+$/, '') + '.jpg', type: 'image/jpeg', data: c.toDataURL('image/jpeg', 0.82).split(',')[1] });
       };
-      img.onerror = function () { res(null); };
+      img.onerror = function () { URL.revokeObjectURL(url); original(); };
       img.src = url;
     });
   }
