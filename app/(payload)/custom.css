@@ -1,2 +1,4 @@
-/* scopeREPAIR CMS: small brand touches on top of the Payload admin theme */
+/* scopeREPAIR CMS – admin theme. Swap the import to use another theme. */
+@import '../../cms/theme/tiesen.css';
+
 .rich-text-lexical { --font-serif: var(--font-body); }

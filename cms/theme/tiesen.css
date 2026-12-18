@@ -1,0 +1,199 @@
+/*
+ * Theme "Tiesen" (tweakcn.com, by Tiến Trần) mapped onto the Payload admin.
+ * Source tokens: shadcn/ui CSS variables (OKLCH). To use another tweakcn/shadcn theme,
+ * replace the tokens in the first two blocks; the mapping below stays the same.
+ */
+
+/* ---------- 1. Theme tokens (copied from tweakcn) ---------- */
+:root {
+  --tw-background: oklch(0.985 0 0);
+  --tw-foreground: oklch(0.205 0 0);
+  --tw-card: oklch(1 0 0);
+  --tw-primary: oklch(0.46 0.22 266);
+  --tw-primary-foreground: oklch(0.985 0 0);
+  --tw-secondary: oklch(0.94 0 0);
+  --tw-muted: oklch(0.97 0 0);
+  --tw-muted-foreground: oklch(0.44 0 0);
+  --tw-accent: oklch(0.92 0.04 272);
+  --tw-accent-foreground: oklch(0.21 0.06 268);
+  --tw-destructive: oklch(0.63 0.19 23.03);
+  --tw-border: oklch(0.92 0 0);
+  --tw-input: oklch(0.94 0 0);
+  --tw-ring: oklch(0.46 0.22 266);
+  --tw-radius: 0.5rem;
+  --tw-shadow-xs: 0.25px 1px 3px 0px hsl(236.58 64.23% 21.44% / 0.07);
+  --tw-shadow-sm: 0.25px 1px 3px 0px hsl(236.58 64.23% 21.44% / 0.15), 0.25px 1px 2px -1px hsl(236.58 64.23% 21.44% / 0.15);
+  --tw-shadow-md: 0.25px 1px 3px 0px hsl(236.58 64.23% 21.44% / 0.15), 0.25px 2px 4px -1px hsl(236.58 64.23% 21.44% / 0.15);
+  --tw-shadow-lg: 0.25px 1px 3px 0px hsl(236.58 64.23% 21.44% / 0.15), 0.25px 4px 6px -1px hsl(236.58 64.23% 21.44% / 0.15);
+  --tw-font-sans: 'Geist Variable', 'Geist', system-ui, sans-serif;
+  --tw-font-mono: 'Geist Mono Variable', 'Geist Mono', ui-monospace, monospace;
+}
+html[data-theme='dark'] {
+  --tw-background: oklch(0 0 0);
+  --tw-foreground: oklch(0.946 0 0);
+  --tw-card: oklch(0.145 0 0);
+  --tw-primary: oklch(0.46 0.22 266);
+  --tw-primary-foreground: oklch(0.985 0 0);
+  --tw-secondary: oklch(0.25 0 0);
+  --tw-muted: oklch(0.23 0 0);
+  --tw-muted-foreground: oklch(0.72 0 0);
+  --tw-accent: oklch(0.32 0 0);
+  --tw-accent-foreground: oklch(0.92 0.04 272);
+  --tw-destructive: oklch(0.69 0.2 23.91);
+  --tw-border: oklch(0.26 0 0);
+  --tw-input: oklch(0.32 0 0);
+}
+
+/* ---------- 2. Mapping onto Payload's design tokens ---------- */
+html[data-theme='light'] {
+  --theme-elevation-0: oklch(1.000 0 0);
+  --theme-elevation-50: oklch(0.985 0 0);
+  --theme-elevation-100: oklch(0.970 0 0);
+  --theme-elevation-150: oklch(0.920 0 0);
+  --theme-elevation-200: oklch(0.890 0 0);
+  --theme-elevation-250: oklch(0.850 0 0);
+  --theme-elevation-300: oklch(0.800 0 0);
+  --theme-elevation-350: oklch(0.750 0 0);
+  --theme-elevation-400: oklch(0.700 0 0);
+  --theme-elevation-450: oklch(0.650 0 0);
+  --theme-elevation-500: oklch(0.600 0 0);
+  --theme-elevation-550: oklch(0.550 0 0);
+  --theme-elevation-600: oklch(0.500 0 0);
+  --theme-elevation-650: oklch(0.440 0 0);
+  --theme-elevation-700: oklch(0.380 0 0);
+  --theme-elevation-750: oklch(0.320 0 0);
+  --theme-elevation-800: oklch(0.250 0 0);
+  --theme-elevation-850: oklch(0.205 0 0);
+  --theme-elevation-900: oklch(0.170 0 0);
+  --theme-elevation-950: oklch(0.120 0 0);
+  --theme-elevation-1000: oklch(0.000 0 0);
+  --theme-bg: var(--tw-background);
+  --theme-input-bg: var(--tw-card);
+  --theme-text: var(--tw-foreground);
+  --theme-border-color: var(--tw-border);
+}
+html[data-theme='dark'] {
+  --theme-elevation-0: oklch(0.000 0 0);
+  --theme-elevation-50: oklch(0.145 0 0);
+  --theme-elevation-100: oklch(0.200 0 0);
+  --theme-elevation-150: oklch(0.260 0 0);
+  --theme-elevation-200: oklch(0.320 0 0);
+  --theme-elevation-250: oklch(0.370 0 0);
+  --theme-elevation-300: oklch(0.420 0 0);
+  --theme-elevation-350: oklch(0.470 0 0);
+  --theme-elevation-400: oklch(0.520 0 0);
+  --theme-elevation-450: oklch(0.570 0 0);
+  --theme-elevation-500: oklch(0.620 0 0);
+  --theme-elevation-550: oklch(0.670 0 0);
+  --theme-elevation-600: oklch(0.720 0 0);
+  --theme-elevation-650: oklch(0.770 0 0);
+  --theme-elevation-700: oklch(0.810 0 0);
+  --theme-elevation-750: oklch(0.850 0 0);
+  --theme-elevation-800: oklch(0.880 0 0);
+  --theme-elevation-850: oklch(0.910 0 0);
+  --theme-elevation-900: oklch(0.930 0 0);
+  --theme-elevation-950: oklch(0.940 0 0);
+  --theme-elevation-1000: oklch(0.946 0 0);
+  --theme-bg: var(--tw-background);
+  --theme-input-bg: var(--tw-card);
+  --theme-text: var(--tw-foreground);
+  --theme-border-color: var(--tw-border);
+}
+html[data-theme] {
+  /* "success" = Payload's accent (links, selected states, toasts) → primary blue */
+  --theme-success-50: oklch(0.975 0.031 266);
+  --theme-success-100: oklch(0.950 0.040 266);
+  --theme-success-150: oklch(0.920 0.051 266);
+  --theme-success-200: oklch(0.880 0.066 266);
+  --theme-success-250: oklch(0.830 0.084 266);
+  --theme-success-300: oklch(0.770 0.106 266);
+  --theme-success-350: oklch(0.710 0.128 266);
+  --theme-success-400: oklch(0.640 0.154 266);
+  --theme-success-450: oklch(0.570 0.180 266);
+  --theme-success-500: oklch(0.510 0.202 266);
+  --theme-success-550: oklch(0.460 0.220 266);
+  --theme-success-600: oklch(0.420 0.205 266);
+  --theme-success-650: oklch(0.390 0.194 266);
+  --theme-success-700: oklch(0.350 0.180 266);
+  --theme-success-750: oklch(0.320 0.169 266);
+  --theme-success-800: oklch(0.290 0.158 266);
+  --theme-success-850: oklch(0.260 0.147 266);
+  --theme-success-900: oklch(0.240 0.139 266);
+  --theme-success-950: oklch(0.220 0.132 266);
+  --theme-error-50: oklch(0.975 0.027 23);
+  --theme-error-100: oklch(0.950 0.035 23);
+  --theme-error-150: oklch(0.920 0.044 23);
+  --theme-error-200: oklch(0.880 0.057 23);
+  --theme-error-250: oklch(0.830 0.073 23);
+  --theme-error-300: oklch(0.770 0.092 23);
+  --theme-error-350: oklch(0.710 0.111 23);
+  --theme-error-400: oklch(0.640 0.133 23);
+  --theme-error-450: oklch(0.600 0.146 23);
+  --theme-error-500: oklch(0.540 0.165 23);
+  --theme-error-550: oklch(0.490 0.181 23);
+  --theme-error-600: oklch(0.450 0.187 23);
+  --theme-error-650: oklch(0.420 0.177 23);
+  --theme-error-700: oklch(0.380 0.165 23);
+  --theme-error-750: oklch(0.350 0.155 23);
+  --theme-error-800: oklch(0.320 0.146 23);
+  --theme-error-850: oklch(0.290 0.136 23);
+  --theme-error-900: oklch(0.270 0.130 23);
+  --theme-error-950: oklch(0.250 0.123 23);
+  --font-body: var(--tw-font-sans);
+  --font-mono: var(--tw-font-mono);
+  --style-radius-s: calc(var(--tw-radius) - 2px);
+  --style-radius-m: var(--tw-radius);
+  --style-radius-l: calc(var(--tw-radius) + 4px);
+  --accessibility-outline: 2px solid var(--tw-ring);
+}
+
+/* ---------- 3. A few component touches so it reads like shadcn ---------- */
+/* Primary buttons in the theme's primary colour instead of near-black */
+html[data-theme] .btn--style-primary {
+  --bg-color: var(--tw-primary);
+  --color: var(--tw-primary-foreground);
+  --hover-bg: color-mix(in oklch, var(--tw-primary) 90%, black);
+  --hover-color: var(--tw-primary-foreground);
+  box-shadow: var(--tw-shadow-xs);
+}
+html[data-theme] .btn--style-secondary {
+  --btn-border: 1px solid var(--tw-border);
+  --hover-btn-border: 1px solid var(--tw-border);
+  --bg-color: var(--tw-card);
+  --hover-bg: var(--tw-muted);
+  --hover-color: var(--tw-foreground);
+  box-shadow: var(--tw-shadow-xs);
+}
+/* Inputs: hairline border, soft shadow, ring on focus */
+html[data-theme] .field-type input:not([type='checkbox']):not([type='radio']),
+html[data-theme] .field-type textarea,
+html[data-theme] .rs__control {
+  border-color: var(--tw-input);
+  box-shadow: var(--tw-shadow-xs);
+}
+html[data-theme] .field-type input:focus,
+html[data-theme] .field-type textarea:focus,
+html[data-theme] .rs__control--is-focused {
+  border-color: var(--tw-ring);
+  box-shadow: 0 0 0 3px color-mix(in oklch, var(--tw-ring) 25%, transparent);
+}
+/* Tables: no zebra stripes, hairline row borders like shadcn's DataTable */
+html[data-theme] .table tbody tr:nth-child(odd) { background: transparent; }
+html[data-theme] .table tbody td { border-bottom: 1px solid var(--tw-border); }
+html[data-theme] .table tbody tr:hover { background: var(--tw-muted); }
+/* Cards (dashboard, collapsibles, array rows) */
+html[data-theme] .card,
+html[data-theme] .collapsible {
+  background: var(--tw-card);
+  border: 1px solid var(--tw-border);
+  box-shadow: var(--tw-shadow-xs);
+}
+html[data-theme] .popup__content, html[data-theme] .rs__menu { box-shadow: var(--tw-shadow-lg); border: 1px solid var(--tw-border); }
+/* Active navigation item in the accent tone */
+html[data-theme] .nav__link--active, html[data-theme] .nav a[aria-current='page'] {
+  background: var(--tw-accent);
+  color: var(--tw-accent-foreground);
+  border-radius: var(--style-radius-m);
+}
+/* Status badges in lists (cms/admin/Cells.tsx) */
+html[data-theme] { --badge-ok-bg: var(--tw-accent); --badge-ok-fg: var(--tw-accent-foreground); --badge-off-bg: color-mix(in oklch, var(--tw-destructive) 14%, transparent); --badge-off-fg: var(--tw-destructive); --badge-mid-bg: color-mix(in oklch, var(--theme-warning-400) 18%, transparent); --badge-mid-fg: var(--theme-warning-700); --badge-done-bg: var(--tw-muted); --badge-done-fg: var(--tw-muted-foreground); }

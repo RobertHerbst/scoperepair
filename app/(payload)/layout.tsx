@@ -7,6 +7,8 @@ import { handleServerFunctions, RootLayout } from '@payloadcms/next/layouts'
 import React from 'react'
 
 import { importMap } from './admin/importMap.js'
+import '@fontsource-variable/geist';
+import '@fontsource-variable/geist-mono';
 import './custom.css'
 
 type Args = {
