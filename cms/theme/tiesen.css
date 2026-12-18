@@ -307,3 +307,14 @@ html[data-theme] .list-header__title-and-actions { justify-content: space-betwee
 html[data-theme] .list-header__title-actions { margin-bottom: 0; }
 html[data-theme] .list-create-new-doc__create-new-button.btn { --btn-padding-block-start: 8px; --btn-padding-block-end: 8px; --btn-padding-inline-start: 14px; --btn-padding-inline-end: 16px; }
 html[data-theme] .list-create-new-doc__create-new-button .btn__label::before { content: '+'; margin-right: 6px; font-weight: 400; }
+/* Desktop: sidebar always open, no collapse button; logo and menu start at the top.
+   Below 1025px Payload's own toggle stays, the menu has to open and close there. */
+@media (min-width: 1025px) {
+  html[data-theme] .template-default,
+  html[data-theme] .template-default--nav-hydrated { grid-template-columns: var(--nav-width) auto; }
+  html[data-theme] .template-default .nav { display: unset; opacity: 1; }
+  html[data-theme] .template-default__nav-toggler-wrapper,
+  html[data-theme] .nav__header { display: none; }
+  html[data-theme] .nav { --nav-padding-block-start: 22px; }
+  html[data-theme] .nav-brand { margin-bottom: 22px; }
+}
