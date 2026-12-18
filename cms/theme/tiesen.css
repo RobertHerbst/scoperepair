@@ -147,53 +147,131 @@ html[data-theme] {
   --accessibility-outline: 2px solid var(--tw-ring);
 }
 
-/* ---------- 3. A few component touches so it reads like shadcn ---------- */
-/* Primary buttons in the theme's primary colour instead of near-black */
-html[data-theme] .btn--style-primary {
+/* ---------- 3. Components restyled to read like shadcn/ui ----------
+ * Payload ships its CSS in @layer payload-default, so these unlayered rules win
+ * without !important. Class names are Payload 3.97's own. */
+
+html[data-theme] { --tw-sidebar: color-mix(in oklch, var(--tw-muted) 60%, var(--tw-background)); }
+html[data-theme] body { font-feature-settings: 'cv11', 'ss01'; letter-spacing: -0.005em; }
+
+/* Buttons. Primary: solid theme blue. Pill (Create, Columns, Filters, header
+   actions): shadcn "outline". The list's Create button is primary like in shadcn. */
+html[data-theme] .btn { border-radius: var(--style-radius-m); font-weight: 500; }
+html[data-theme] .btn--style-primary,
+html[data-theme] .list-create-new-doc__create-new-button.btn,
+html[data-theme] .list-header__create-new-button.btn {
   --bg-color: var(--tw-primary);
   --color: var(--tw-primary-foreground);
-  --hover-bg: color-mix(in oklch, var(--tw-primary) 90%, black);
+  --hover-bg: color-mix(in oklch, var(--tw-primary) 88%, black);
   --hover-color: var(--tw-primary-foreground);
+  --btn-border: 1px solid transparent;
+  --hover-btn-border: 1px solid transparent;
   box-shadow: var(--tw-shadow-xs);
 }
-html[data-theme] .btn--style-secondary {
+html[data-theme] .btn--style-secondary,
+html[data-theme] .btn--style-pill:not(.list-create-new-doc__create-new-button),
+html[data-theme] .btn--style-subtle {
+  --bg-color: var(--tw-card);
+  --color: var(--tw-foreground);
+  --hover-bg: var(--tw-accent);
+  --hover-color: var(--tw-accent-foreground);
   --btn-border: 1px solid var(--tw-border);
   --hover-btn-border: 1px solid var(--tw-border);
-  --bg-color: var(--tw-card);
-  --hover-bg: var(--tw-muted);
-  --hover-color: var(--tw-foreground);
   box-shadow: var(--tw-shadow-xs);
 }
+html[data-theme] .btn--size-small { --btn-padding-block-start: 4px; --btn-padding-block-end: 4px; --btn-padding-inline-start: 10px; --btn-padding-inline-end: 10px; }
+html[data-theme] .btn--withPopup .popup-button { border-radius: 0 var(--style-radius-m) var(--style-radius-m) 0; }
+
+/* Sidebar: shadcn sidebar — tinted panel, compact rows, accent for the active page */
+html[data-theme] .nav { background: var(--tw-sidebar); border-inline-end: 1px solid var(--tw-border); border-inline-start: 0; }
+html[data-theme] .nav__scroll { --nav-padding-inline-start: 12px; --nav-padding-inline-end: 12px; }
+html[data-theme] .nav-group { margin-bottom: 14px; }
+html[data-theme] .nav-group__toggle { padding: 0 8px; margin-bottom: 4px; color: var(--tw-muted-foreground); font-size: 12px; font-weight: 500; line-height: 24px; }
+html[data-theme] .nav-group__content, html[data-theme] .nav__wrap > * { width: 100%; }
+html[data-theme] .nav__link {
+  width: 100%; padding: 0 8px; font-size: 14px; line-height: 32px; font-weight: 400;
+  border-radius: var(--style-radius-m); color: var(--tw-foreground);
+}
+html[data-theme] .nav__link:hover { text-decoration: none; background: var(--tw-accent); color: var(--tw-accent-foreground); }
+html[data-theme] .nav__link:has(.nav__link-indicator),
+html[data-theme] .nav__link.active { font-weight: 500; padding-left: 8px; background: var(--tw-accent); color: var(--tw-accent-foreground); }
+html[data-theme] .nav__link-indicator { display: none; }
+
+/* Page titles a notch smaller and tighter, like shadcn headings */
+html[data-theme] .list-header__title,
+html[data-theme] .doc-header__title,
+html[data-theme] .render-title { font-weight: 600; letter-spacing: -0.025em; }
+html[data-theme] .list-header__title { font-size: 30px; line-height: 36px; }
+html[data-theme] .list-header__after-header-content,
+html[data-theme] .view-description { color: var(--tw-muted-foreground); }
+
+/* Search bar: one bordered input holding the icon, the field and the
+   Columns/Filters buttons (Payload draws it as a grey slab) */
+html[data-theme] .search-bar {
+  --search-bg: var(--tw-card); background: var(--tw-card); min-height: 44px;
+  border: 1px solid var(--tw-input); border-radius: var(--style-radius-m); box-shadow: var(--tw-shadow-xs);
+}
+html[data-theme] .search-bar:focus-within { border-color: var(--tw-ring); box-shadow: 0 0 0 3px color-mix(in oklch, var(--tw-ring) 22%, transparent); }
+html[data-theme] .search-bar .icon--search { color: var(--tw-muted-foreground); }
+html[data-theme] .search-bar .search-filter__input { font-size: 14px; box-shadow: none; }
+html[data-theme] .search-bar__actions { padding: 5px; gap: 6px; }
+
+/* Pills (Columns, Filters, list chips): shadcn outline buttons */
+html[data-theme] .pill { border-radius: var(--style-radius-m); font-size: 13px; font-weight: 500; }
+html[data-theme] .pill--style-light {
+  background: var(--tw-card); color: var(--tw-foreground);
+  border: 1px solid var(--tw-border); box-shadow: var(--tw-shadow-xs); padding: 3px 6px 3px 10px;
+}
+html[data-theme] .pill--style-light.pill--has-action:hover,
+html[data-theme] .pill--style-light.pill--has-action:active { background: var(--tw-accent); color: var(--tw-accent-foreground); }
+
 /* Inputs: hairline border, soft shadow, ring on focus */
 html[data-theme] .field-type input:not([type='checkbox']):not([type='radio']),
 html[data-theme] .field-type textarea,
 html[data-theme] .rs__control {
-  border-color: var(--tw-input);
-  box-shadow: var(--tw-shadow-xs);
+  border-color: var(--tw-input); border-radius: var(--style-radius-m); box-shadow: var(--tw-shadow-xs);
 }
 html[data-theme] .field-type input:focus,
 html[data-theme] .field-type textarea:focus,
 html[data-theme] .rs__control--is-focused {
   border-color: var(--tw-ring);
-  box-shadow: 0 0 0 3px color-mix(in oklch, var(--tw-ring) 25%, transparent);
+  box-shadow: 0 0 0 3px color-mix(in oklch, var(--tw-ring) 22%, transparent);
 }
-/* Tables: no zebra stripes, hairline row borders like shadcn's DataTable */
+html[data-theme] label.field-label:not(.unstyled) { font-weight: 500; color: var(--tw-foreground); }
+
+/* Checkboxes: shadcn style, solid primary when checked */
+html[data-theme] .checkbox-input__input { width: 16px; height: 16px; border-radius: 4px; border-color: color-mix(in oklch, var(--tw-foreground) 25%, transparent); box-shadow: var(--tw-shadow-xs); }
+html[data-theme] .checkbox-input--checked .checkbox-input__input,
+html[data-theme] .checkbox-input .checkbox-input__icon.partial { color: var(--tw-primary-foreground); }
+html[data-theme] .checkbox-input--checked .checkbox-input__input { background: var(--tw-primary); border-color: var(--tw-primary); }
+html[data-theme] .checkbox-input__icon svg { width: 14px; height: 14px; }
+
+/* Tables: shadcn DataTable — bordered card, muted header, hairline rows */
+html[data-theme] .table {
+  background: var(--tw-card); border: 1px solid var(--tw-border);
+  border-radius: var(--style-radius-l); box-shadow: var(--tw-shadow-xs);
+}
+html[data-theme] .table table { border-collapse: collapse; }
+html[data-theme] .table thead { background: var(--tw-muted); color: var(--tw-muted-foreground); }
+html[data-theme] .table thead th { font-weight: 500; font-size: 13px; border-bottom: 1px solid var(--tw-border); padding-block: 8px; }
+html[data-theme] .table th, html[data-theme] .table td { padding: 10px 12px; vertical-align: middle; font-size: 14px; }
 html[data-theme] .table tbody tr:nth-child(odd) { background: transparent; }
-html[data-theme] .table tbody td { border-bottom: 1px solid var(--tw-border); }
-html[data-theme] .table tbody tr:hover { background: var(--tw-muted); }
+html[data-theme] .table tbody tr + tr td { border-top: 1px solid var(--tw-border); }
+html[data-theme] .table tbody tr:hover { background: color-mix(in oklch, var(--tw-muted) 70%, transparent); }
+html[data-theme] .table td a { text-decoration: none; font-weight: 500; }
+html[data-theme] .table td a:hover { text-decoration: underline; }
+
 /* Cards (dashboard, collapsibles, array rows) */
 html[data-theme] .card,
 html[data-theme] .collapsible {
   background: var(--tw-card);
   border: 1px solid var(--tw-border);
+  border-radius: var(--style-radius-l);
   box-shadow: var(--tw-shadow-xs);
 }
-html[data-theme] .popup__content, html[data-theme] .rs__menu { box-shadow: var(--tw-shadow-lg); border: 1px solid var(--tw-border); }
-/* Active navigation item in the accent tone */
-html[data-theme] .nav__link--active, html[data-theme] .nav a[aria-current='page'] {
-  background: var(--tw-accent);
-  color: var(--tw-accent-foreground);
-  border-radius: var(--style-radius-m);
-}
+html[data-theme] .card:hover { border-color: color-mix(in oklch, var(--tw-primary) 35%, var(--tw-border)); box-shadow: var(--tw-shadow-sm); }
+html[data-theme] .popup__content, html[data-theme] .rs__menu { box-shadow: var(--tw-shadow-lg); border: 1px solid var(--tw-border); border-radius: var(--style-radius-m); }
+html[data-theme] .popup__caret { display: none; }
+
 /* Status badges in lists (cms/admin/Cells.tsx) */
 html[data-theme] { --badge-ok-bg: var(--tw-accent); --badge-ok-fg: var(--tw-accent-foreground); --badge-off-bg: color-mix(in oklch, var(--tw-destructive) 14%, transparent); --badge-off-fg: var(--tw-destructive); --badge-mid-bg: color-mix(in oklch, var(--theme-warning-400) 18%, transparent); --badge-mid-fg: var(--theme-warning-700); --badge-done-bg: var(--tw-muted); --badge-done-fg: var(--tw-muted-foreground); }
