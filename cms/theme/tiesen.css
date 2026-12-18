@@ -275,3 +275,7 @@ html[data-theme] .popup__caret { display: none; }
 
 /* Status badges in lists (cms/admin/Cells.tsx) */
 html[data-theme] { --badge-ok-bg: var(--tw-accent); --badge-ok-fg: var(--tw-accent-foreground); --badge-off-bg: color-mix(in oklch, var(--tw-destructive) 14%, transparent); --badge-off-fg: var(--tw-destructive); --badge-mid-bg: color-mix(in oklch, var(--theme-warning-400) 18%, transparent); --badge-mid-fg: var(--theme-warning-700); --badge-done-bg: var(--tw-muted); --badge-done-fg: var(--tw-muted-foreground); }
+
+/* Header icon: Payload's slot is 18x18 and squeezed our square logo; make it square at 26px */
+html[data-theme] .step-nav__home { width: 26px; height: 26px; flex-shrink: 0; }
+@media (max-width: 1024px) { html[data-theme] .step-nav .step-nav__home { width: 22px; height: 22px; } }
