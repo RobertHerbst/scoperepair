@@ -15,6 +15,7 @@ import json
 import datetime
 import hashlib
 import os
+import re
 import shutil
 import sys
 import zipfile
@@ -362,8 +363,28 @@ def render_hub():
     screens = [{'id': s, 'label': l, 'path': ('endoskop/' + DEMO_PRODUCT + '.html') if s == 'produkt' else ('index.html' if s == 'index' else s + '.html')} for s, l in SCREENS]
     for name in ('index.html', 'mobile.html'):
         html = env.get_template(name).render(variants=variants, screens=screens, screens_json=Markup(json.dumps(screens, ensure_ascii=False)),
-                                             variants_json=Markup(json.dumps(variants, ensure_ascii=False)), langs=C.LANGS, av=AV)
+                                             variants_json=Markup(json.dumps(variants, ensure_ascii=False)), langs=C.LANGS, av=AV, base=BASE)
         write(os.path.join(SITE, name), html)
+
+
+BASE = os.environ.get('PROTO_BASE', '').rstrip('/')   # e.g. /varianten when served under a sub-path
+
+
+def rebase():
+    """Prefix root-absolute links with BASE (images stay at /img, the form API at /api)."""
+    if not BASE:
+        return
+    pat = re.compile(r'(?<=[\s"\'(,=])/(v1|v2|static|mobile\.html|preloader\.html)(?=[/"\'?#)\s])')
+    for root, dirs, files in os.walk(SITE):
+        dirs[:] = [d for d in dirs if d not in ('img', 'downloads')]
+        for fn in files:
+            if not fn.endswith(('.html', '.css', '.js')):
+                continue
+            fp = os.path.join(root, fn)
+            t = open(fp, encoding='utf-8').read()
+            n = pat.sub(BASE + r'/\1', t).replace('href="/"', f'href="{BASE}/"')
+            if n != t:
+                open(fp, 'w', encoding='utf-8').write(n)
 
 
 def write(path, html):
@@ -402,7 +423,8 @@ def main():
         if os.path.isdir(os.path.join(ROOT, 'templates', v)):
             render_variant(v, images)
     render_hub()
-    write(os.path.join(SITE, '404.html'), '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=/">')
+    write(os.path.join(SITE, '404.html'), '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=' + (BASE or '') + '/">')
+    rebase()
 
 
 if __name__ == '__main__':

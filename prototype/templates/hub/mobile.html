@@ -35,9 +35,10 @@
   var q = new URLSearchParams(location.search);
   var v = q.get('v') || 'v1', p = q.get('p') || 'de/index.html';
   var frame = document.querySelector('[data-frame]'), langSel = document.querySelector('[data-lang]');
+  var base = '{{ base }}';
   function lang() { return p.split('/')[0]; }
   function rest() { return p.split('/').slice(1).join('/'); }
-  function src() { var r = rest(); return '/' + v + '/' + lang() + '/' + (r === 'index.html' ? '' : r); }
+  function src() { var r = rest(); return base + '/' + v + '/' + lang() + '/' + (r === 'index.html' ? '' : r); }
   function allowed() { var vv = variants.filter(function (x) { return x.id === v; })[0]; return vv && vv.screens; }
   function sync(push) {
     var ok = allowed();
@@ -58,7 +59,7 @@
   document.querySelectorAll('[data-p]').forEach(function (b) { b.onclick = function () { p = lang() + '/' + b.dataset.p; sync(true); }; });
   langSel.onchange = function () { p = langSel.value + '/' + rest(); sync(true); };
   frame.addEventListener('load', function () {
-    try { var path = frame.contentWindow.location.pathname.split('/').filter(Boolean); if (path.length >= 2) { v = path[0]; p = path.slice(1).join('/') || 'index.html'; if (p === path[1]) p += '/index.html'; sync(true); } } catch (e) {}
+    try { var path = frame.contentWindow.location.pathname.slice(base.length).split('/').filter(Boolean); if (path.length >= 2) { v = path[0]; p = path.slice(1).join('/') || 'index.html'; if (p === path[1]) p += '/index.html'; sync(true); } } catch (e) {}
   });
   sync(false);
 })();
